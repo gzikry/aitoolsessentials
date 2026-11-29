@@ -1,8 +1,8 @@
 {
   "site": "AIToolsEssentials",
   "domain": "https://aitoolsessentials.com",
-  "generated": "2026-11-28",
-  "tools_count": 141,
+  "generated": "2026-11-29",
+  "tools_count": 142,
   "core_pages": [
     {
       "title": "Stack Builder",
@@ -1022,6 +1022,13 @@
       "category": "Automation",
       "price": "Free: 3 saved automations, 300 one-time AI credits valid 12 months, one 10-minute cloud trial. Starter $12/month or $120/year: 1,000 AI credits and 3 cloud hours monthly. Pro $29/month or $290/year: 3,000 credits and 15 cloud hours monthly. Business $39/seat/month or $390/seat/year, minimum 3 seats: 3,000 credits and 10 cloud hours per seat monthly. Enterprise by quote. One-time AI credit packs: $10/1,000, $25/2,500, $50/5,000; cloud packs $8/10 hours, $35/50 hours (eligible paid plan). Extra devices $10/month or $120/year each. USD before applicable tax; checked 2026-11-28.",
       "url": "https://aitoolsessentials.com/tools/aivane/"
+    },
+    {
+      "name": "Grass Identifier (grassid.app)",
+      "slug": "grass-identifier",
+      "category": "Productivity",
+      "price": "Free app on iPhone and Android with limited free scans, plus a free web identifier at grassid.app/tools/grass-identifier capped at one scan per visitor every 24 hours and no sign-up. More scans and AI chat messages need an in-app Premium subscription billed by Apple or Google; no price, trial or tier name is published on grassid.app or on the operator's site savuko.com - the vendor's terms say prices and options are shown only in the app paywall or store purchase sheet and vary by region. No figure is stated in this listing because none was verifiable on a vendor-owned page; checked 2026-11-29.",
+      "url": "https://aitoolsessentials.com/tools/grass-identifier/"
     }
   ],
   "editorial_note": "AIToolsEssentials separates editorial scoring from affiliate and sponsor relationships."

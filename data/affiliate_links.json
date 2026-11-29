@@ -1274,6 +1274,15 @@
       "public_href": "/go/aivane/",
       "partner": false
     },
+    "grass-identifier": {
+      "name": "Grass Identifier (grassid.app)",
+      "slug": "grass-identifier",
+      "official": "https://grassid.app/",
+      "destination": "https://grassid.app/?utm_source=aitoolsessentials&utm_medium=calculator&utm_campaign=keep_test_cut",
+      "affiliate_url": "",
+      "public_href": "/go/grass-identifier/",
+      "partner": false
+    },
     "windsurf": {
       "name": "Windsurf",
       "slug": "windsurf",

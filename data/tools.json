@@ -9233,5 +9233,74 @@
     "hands_on_status": "not_tested",
     "hands_on_priority": "standard",
     "rating_rationale": "Job fit 4.2/5: several documented browser and desktop automation paths, but no execution tested. Transparency 3.8/5: public operator, law/forum, purchase reseller and prices are clear; hosted task retention, replay exposure, pack expiry and untested installer/checkout temper confidence. Overall 4.0/5 based on source review, not hands-on testing."
+  },
+  {
+    "slug": "grass-identifier",
+    "name": "Grass Identifier (grassid.app)",
+    "category": "Productivity",
+    "best_for": "Homeowners, gardeners and lawn pros who want to know what is actually growing in a patch of grass from one photo, then get care steps that fit that grass. The free web identifier (one scan a day, no sign-up) and the free app tier are enough to judge it. Not a fit if you need a certain species ID - it returns candidates and an estimate by design, fine grasses and mixed lawns are explicitly hard, and it is not a soil test or a lab diagnosis. Also a poor fit if you will not upload lawn photos to unnamed 'AI services'.",
+    "price": "Free app on iPhone and Android with limited free scans, plus a free web identifier at grassid.app/tools/grass-identifier capped at one scan per visitor every 24 hours and no sign-up. More scans and AI chat messages need an in-app Premium subscription billed by Apple or Google; no price, trial or tier name is published on grassid.app or on the operator's site savuko.com - the vendor's terms say prices and options are shown only in the app paywall or store purchase sheet and vary by region. No figure is stated in this listing because none was verifiable on a vendor-owned page; checked 2026-11-29.",
+    "rating": 3.9,
+    "official": "https://grassid.app/",
+    "summary": "Grass Identifier (Grass Identifier: Lawn ID) is a photo-based lawn identification app for iPhone and Android plus a free web identifier: upload one photo of grass, a weed or a problem patch and it returns the likely species or problem with a confidence read and the look-alikes worth ruling out, then gives mowing, watering and fertilizing steps for that grass, with an AI chat for follow-up questions and a saved scan history. The marketing site is light on the word AI, but the product's own privacy policy and terms describe AI image analysis and an AI chat, and the operator's app studio lists it under AI Identifier. Documentation is product-specific and current (both policies updated 13 November 2026, Polish governing law) and the analytics are named accurately (cookieless PostHog, self-hosted Umami), while photo processing is handed to unnamed 'AI services'. What it lacks: no registered company or postal address is published, the free web tool is capped at one scan a day and blocks VPNs and Private Relay, and no Premium price or tier name appears anywhere outside the Apple or Google purchase sheet.",
+    "use_cases": [
+      "Identifying what grass is growing in a lawn from one photo",
+      "Checking whether a patch is a weed, a disease or drought stress before treating it",
+      "Getting mowing, watering and fertilizing ranges that fit a specific grass type",
+      "Keeping a photo history of one problem spot across a season",
+      "Reading plain-English lawn guides that cite university extension sources"
+    ],
+    "pros": [
+      "The free web identifier needs no sign-up and the app creates no account either - one scan a day, and the photo, result and chat history stay in a scan history you can delete in-app",
+      "The legal set is product-specific rather than a template: both policies describe photo identification, the AI chat and saved history, were updated 13 November 2026, and set Polish governing law - the jurisdiction the operator's studio also names in its portfolio terms",
+      "Analytics are named accurately (cookieless PostHog on the site, self-hosted Umami for tool interactions) and the policy says uploaded photos and entered text are not sent to them",
+      "Honest about its own limits: the terms call a result an estimate rather than a diagnosis, name what breaks identification (lighting, distance, wet grass, mixed lawns, seasonal dormancy) and point to a soil test or extension office before any chemical",
+      "Live and free to start in both stores - the App Store and Google Play listings are linked from the site, and Google Play names Savuko as the developer"
+    ],
+    "cons": [
+      "No registered company, trading name or postal address is published on grassid.app or on the operator's site savuko.com; the operator is identifiable only as the brand Savuko, the App Store seller field reads 'Constantin Ginga', and Google Play names Savuko - so the seller name differs between the two stores",
+      "No price appears outside the store: neither grassid.app nor savuko.com publishes a subscription price, trial or tier name, so the Premium cost is only visible in the Apple or Google purchase sheet",
+      "Photo and note processing goes to unnamed 'AI services' - the policy names no provider, gives no retention period beyond 'removed from our active systems' where in-app deletion controls exist, and makes no statement about model training or output reuse",
+      "The free web tool is limited to one scan per visitor every 24 hours and is blocked over a VPN, proxy, Tor or Private Relay - the site tells you to turn those off first",
+      "'Grass Identifier' is a crowded App Store name - at least six other apps ship under near-identical titles (Grasscan; Lawn Care ID by East Frisia LLC; LawnLens; Grass AI; AI Scan; and a plain 'Grass Identifier'), so check you installed grassid.app's own app, whose Play id is com.refined.grassid",
+      "Classification is a photo estimate by design: fine grasses and mixed lawns are explicitly hard, and the result names candidates rather than one certain species"
+    ],
+    "key_features": [
+      "Photo-based identification of grass, weeds and lawn problems",
+      "Confidence level and a look-alike list with each scan",
+      "AI chat for follow-up questions about a scan",
+      "Care guidance (mowing height, watering, feeding) per grass type",
+      "Saved scan history with the photo for tracking a spot over a season",
+      "Free web identifier - one scan a day, no sign-up",
+      "Plain-English lawn guides citing Purdue, UF/IFAS and University of Illinois extension sources"
+    ],
+    "faq": [
+      [
+        "Is Grass Identifier free?",
+        "Yes to start. The app is free on the App Store and Google Play with limited free scans, and the website's free identifier gives you one scan a day with no sign-up. More scans and AI chat messages need the Premium in-app subscription, and its price is shown only in the Apple or Google purchase sheet - no price list is published on the site."
+      ],
+      [
+        "Does Grass Identifier use AI?",
+        "Yes. Despite a marketing site that rarely says 'AI', the product's own privacy policy and terms describe AI-generated results, image analysis and an AI chat, and the operator's studio lists the app under AI Identifier. Photos and notes are sent to unnamed 'AI services' for analysis; the policy names no provider and gives no retention period or training position."
+      ],
+      [
+        "Where does my photo go?",
+        "The policy says your grass, weed and problem photos, any notes, the scan results and your chat messages are stored to give you a history, and that they may be sent to contracted 'AI services' to run the analysis. It names no AI vendor, gives no retention period, and says data deleted in-app is removed from active systems. The website analytics (cookieless PostHog and self-hosted Umami) are named and receive neither uploaded photos nor entered text."
+      ],
+      [
+        "Who runs Grass Identifier?",
+        "The app is published by the mobile-app studio Savuko (savuko.com), which lists Grass Identifier: Lawn ID in its portfolio; the site's About page names the same team and gives contact@savuko.com. Both the app's terms and the studio's terms set Polish governing law. No registered company or address is published, and the App Store seller field reads an individual's name while Google Play names Savuko."
+      ]
+    ],
+    "trial_checklist": [
+      "Start with the free web identifier at grassid.app/tools/grass-identifier - one scan a day needs no account; turn off any VPN or Private Relay first",
+      "Shoot one close, well-lit photo of a few blades with the tips in focus, then compare it against the named look-alikes before trusting the result",
+      "Read the privacy policy and terms before uploading a photo, and decide whether unnamed 'AI services' processing your lawn photos is acceptable",
+      "Run a week of scans on one problem spot and use the site's three confirm checks (dig a small plug, check the blade tip, check the collar) before treating anything",
+      "Check the Premium price inside the App Store or Google Play sheet yourself, since no price is published on the website"
+    ],
+    "hands_on_status": "not_tested",
+    "hands_on_priority": "standard",
+    "rating_rationale": "Job fit 4.2/5: a free, no-signup photo identifier plus per-grass care guidance, a saved scan history and a real free web route does exactly the job, and the operator's legal pages are product-specific and current (updated 13 November 2026, Polish governing law). Transparency holds it at 3.9: no registered company or postal address is published, the subscription price and tier names appear nowhere outside the store, photo processing is handed to unnamed 'AI services' with no retention period and no training statement, and the App Store seller field diverges from the developer name Google Play shows."
   }
 ]

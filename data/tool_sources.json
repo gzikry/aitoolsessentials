@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-11-28",
+  "checked_at": "2026-11-29",
   "source_policy": "Official vendor sources only. Missing values remain null or unresolved; no inference.",
   "tools": [
     {
@@ -1894,6 +1894,16 @@
       "privacy_url": "https://aivane.net/privacy/",
       "rights_url": "https://aivane.net/terms/",
       "verification_notes": "Submitted via form by vendor; editorial entry written independently. Rechecked home, pricing, About, Terms (cache-busted after the Nov 28 remedy), privacy, desktop notice, refunds, documentation and downloads on 2026-11-28. Public operator Sam Luo; product law and forum mainland China, Creem separately resells purchases. No automation, installer, signup or purchase tested. INITE Atlas incorrectly attributes operator to PostHog; not adopted."
+    },
+    {
+      "slug": "grass-identifier",
+      "pricing_checked_date": "2026-11-29",
+      "pricing_summary": "No price list is published on grassid.app or on the operator's site savuko.com. The app is free to download on the App Store (id6783345477, 'Grass Identifier: Lawn ID', free, seller field 'Constantin Ginga', released 2026-06-30, version 1.1.0, updated 2026-11-14) and on Google Play (com.refined.grassid, developer 'Savuko'), with limited free scans. Beyond the free allowance, more scans and AI chat messages require an in-app Premium subscription billed by Apple or Google, and the price, trial and tier names appear only in the store purchase sheet - the vendor's terms state that 'prices, trials, features, and subscription options are displayed in the app paywall or store purchase sheet and may vary by region'. The website's free identifier (https://grassid.app/tools/grass-identifier) is capped at one scan per visitor every 24 hours with no sign-up and blocks VPN, proxy, Tor and Private Relay. No numeric price was verifiable on any vendor-owned page, so none is stated here rather than invented. Checked 2026-11-29.",
+      "pricing_url": "https://grassid.app/",
+      "docs_url": "https://grassid.app/tools/grass-identifier",
+      "privacy_url": "https://grassid.app/privacy",
+      "rights_url": "https://grassid.app/terms",
+      "verification_notes": "Submitted via form by vendor (contact@grassid.app) 2026-11-29 07:35 UTC as 'Grass Identifier'; editorial entry written independently from live pages on the site's Pacific working date 2026-11-29. Fetched and read in full: https://grassid.app/ , /about , /privacy (updated 13 November 2026), /terms (updated 13 November 2026), /tools/grass-identifier and /sitemap.xml. Operator cross-checked in both directions: grassid.app/about names 'Savuko, the small team that builds Grass Identifier: Lawn ID' and gives contact@savuko.com, while savuko.com lists 'Grass Identifier: Lawn ID' in its app portfolio under AI Identifier - a published cross-link each way, which is the ownership evidence; the site's own cross-link (not shared infrastructure) is what supports one operator, and shared Migadu MX (aspmx1/aspmx2.migadu.com on both grassid.app and savuko.com) is corroboration only. savuko.com/privacy and /terms are portfolio-level (effective 10 July 2026) and name Poland in their governing-law clause, matching the app's own terms. Store presence verified: App Store id6783345477 'Grass Identifier: Lawn ID' (seller field 'Constantin Ginga', free, released 2026-06-30, updated 2026-11-14) and Google Play com.refined.grassid, whose developer block names Savuko (play.google.com/store/apps/developer?id=Savuko); the site links both, so liveness is confirmed at the store, not inferred. Nameservers: grassid.app leo/paris.ns.cloudflare.com, savuko.com dns1/dns2.registrar-servers.com. Name checked: 'Grass Identifier' is a crowded App Store name - at least six other apps ship under near-identical titles (Grasscan, id6747844028; Lawn Care ID by East Frisia LLC, id6756789274; LawnLens, id6801838533; Grass AI, id6774034896; AI Scan by Manuel Worlitzer, id6748553668; and 'Grass Identifier' by Kawaii, Incorporated, id6759986205) - none is listed or asserted as related here; the review prints the domain to distinguish this product. No price is published by the vendor on any owned page, so no figure is stated in the listing or the pricing summary."
     }
   ]
 }
