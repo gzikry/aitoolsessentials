@@ -3502,32 +3502,6 @@
       "affiliate_status": null,
       "affiliate": false,
       "sponsored": false
-    },
-    {
-      "slug": "grass-identifier",
-      "name": "Grass Identifier (grassid.app)",
-      "category": "Productivity",
-      "official_url": "https://grassid.app/",
-      "review_url": "/tools/grass-identifier/",
-      "price_label": "Free app on iPhone and Android with limited free scans, plus a free web identifier at grassid.app/tools/grass-identifier capped at one scan per visitor every 24 hours and no sign-up. More scans and AI chat messages need an in-app Premium subscription billed by Apple or Google; no price, trial or tier name is published on grassid.app or on the operator's site savuko.com - the vendor's terms say prices and options are shown only in the app paywall or store purchase sheet and vary by region. No figure is stated in this listing because none was verifiable on a vendor-owned page; checked 2026-11-29.",
-      "pricing_summary": "No price list is published on grassid.app or on the operator's site savuko.com. The app is free to download on the App Store (id6783345477, 'Grass Identifier: Lawn ID', free, seller field 'Constantin Ginga', released 2026-06-30, version 1.1.0, updated 2026-11-14) and on Google Play (com.refined.grassid, developer 'Savuko'), with limited free scans. Beyond the free allowance, more scans and AI chat messages require an in-app Premium subscription billed by Apple or Google, and the price, trial and tier names appear only in the store purchase sheet - the vendor's terms state that 'prices, trials, features, and subscription options are displayed in the app paywall or store purchase sheet and may vary by region'. The website's free identifier (https://grassid.app/tools/grass-identifier) is capped at one scan per visitor every 24 hours with no sign-up and blocks VPN, proxy, Tor and Private Relay. No numeric price was verifiable on any vendor-owned page, so none is stated here rather than invented. Checked 2026-11-29.",
-      "pricing_url": "https://grassid.app/",
-      "pricing_checked_date": "2026-11-29",
-      "price_confidence": "official_summary",
-      "numeric_list_price_usd": null,
-      "promotion_mentioned": false,
-      "suggested_use_cases": [
-        "coding",
-        "design",
-        "marketing",
-        "email",
-        "data"
-      ],
-      "capability_confidence": "keyword",
-      "capabilities_known": true,
-      "affiliate_status": null,
-      "affiliate": false,
-      "sponsored": false
     }
   ]
 }

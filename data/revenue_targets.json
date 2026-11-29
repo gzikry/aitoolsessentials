@@ -2633,27 +2633,5 @@
     "status": "not_started",
     "next_action": "Email vendor about affiliate/partner terms separately; do not apply or use a link until commercial review.",
     "notes": "Vendor publishes 35% affiliate terms but approval, Creem participation and attribution are separate; no affiliate URL verified or published."
-  },
-  {
-    "tool_slug": "grass-identifier",
-    "tool_name": "Grass Identifier (grassid.app)",
-    "priority": "low",
-    "category": "Productivity",
-    "recommended_networks_to_check": [
-      "Direct vendor partnership",
-      "Apple/Google app affiliate programmes"
-    ],
-    "search_queries": [],
-    "target_pages": [
-      "/tools/grass-identifier/"
-    ],
-    "best_audiences": [
-      "homeowners with a patch of lawn that looks different from the rest",
-      "gardeners diagnosing weeds and brown patches before treating",
-      "first-time lawn owners who want plain-English care steps"
-    ],
-    "status": "not_started",
-    "next_action": "Email contact@savuko.com (the studio address published on grassid.app/about; the submission route was contact@grassid.app) about affiliate or partner terms. No affiliate, partner or referral page exists on grassid.app or savuko.com, so a direct ask is the only route, and the same email should carry the documentation asks: a published Premium price and tier list, the registered entity behind the Savuko brand together with a postal address, the store-seller name reconciliation, and the name of the AI processing provider with its retention and training position.",
-    "notes": "Revenue is an in-app subscription billed by Apple and Google, so a percentage commission would be small per conversion and the store takes its cut first. Audience relevance with lawn and garden content is the stronger angle. No tracking URL exists and none should be invented."
   }
 ]
