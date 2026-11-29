@@ -13,8 +13,11 @@ Two defences are built in:
   * a POSITIVE CONTROL is run first and must return at least one message from a sender we know has
     written to us (jan@jansuski.com, ledger reply_status 2026-09-18 and 2026-10-11). If the control
     returns nothing, the script exits non-zero and prints BROKEN rather than "no replies";
-  * the folder is named explicitly ([Gmail]/All Mail by default), because a sweep of INBOX alone
-    misses any reply that was filed, archived or read on a phone.
+  * MULTIPLE FOLDERS are swept, not INBOX alone. A reply that was filed, archived or read on a
+    phone lives in [Gmail]/All Mail, and — the 2026-11-29 failure — All Mail EXCLUDES Trash and
+    Spam, so a control or a reply that was later moved to Trash is invisible to an All-Mail-only
+    sweep. That run found the jan@jansuski.com control in [Gmail]/Trash and nowhere else, which
+    the old single-folder check reported as a broken control and therefore an unusable zero.
 
 Usage:
     python3 scripts/check_pitch_replies.py
@@ -47,6 +50,12 @@ KNOWN = [
     "linkedin.com",            # DMs, never email — kept so a notification email is not missed
 ]
 
+# Default sweep set. All Mail holds anything filed or archived; INBOX holds the unseen; Trash and
+# Spam are swept because Gmail's "All Mail" view EXCLUDES both, so a control or a reply that was
+# moved there after arrival (exactly what happened to the jan@jansuski.com control before the
+# 2026-11-29 run) is otherwise missed — the silent-zero failure this script exists to prevent.
+FOLDERS = ["[Gmail]/All Mail", "INBOX", "[Gmail]/Trash", "[Gmail]/Spam"]
+
 
 def envelopes(folder: str, pattern: str, size: int = 20) -> list[str]:
     """Envelope rows from `himalaya envelope list`, one string per message.
@@ -72,20 +81,32 @@ def envelopes(folder: str, pattern: str, size: int = 20) -> list[str]:
     return rows
 
 
+def across(folders: list[str], pattern: str, size: int = 20) -> list[tuple[str, str]]:
+    """(folder, row) for every folder that holds a message from `pattern`."""
+    out: list[tuple[str, str]] = []
+    for f in folders:
+        for row in envelopes(f, pattern, size=size):
+            out.append((f, row))
+    return out
+
+
 def main() -> int:
     ap = argparse.ArgumentParser()
-    ap.add_argument("--folder", default="[Gmail]/All Mail")
+    ap.add_argument("--folder", default=None,
+                    help="sweep only this folder (default: the multi-folder set in FOLDERS)")
     ap.add_argument("--control", default="jansuski.com")
     a = ap.parse_args()
 
-    ctl = envelopes(a.folder, a.control, size=5)
-    print(f"positive control ({a.control}) in {a.folder}: {len(ctl)} message(s)")
+    folders = [a.folder] if a.folder else list(FOLDERS)
+
+    ctl = across(folders, a.control, size=5)
+    print(f"positive control ({a.control}) across {len(folders)} folder(s): {len(ctl)} message(s)")
     if not ctl:
         print("BROKEN: the control sender returned nothing, so every zero below is meaningless.")
-        print("Check the folder name and the query shape before reading any result as 'no replies'.")
+        print("Check the folder names and the query shape before reading any result as 'no replies'.")
         return 2
-    for row in ctl:
-        print("   ", row)
+    for f, row in ctl:
+        print(f"    [{f}] {row}")
 
     domains = list(dict.fromkeys(KNOWN))
     try:
@@ -98,22 +119,27 @@ def main() -> int:
         if m and m.group(1).lower() not in domains:
             domains.append(m.group(1).lower())
 
-    print(f"\nsweeping {len(domains)} recipient domain(s) in {a.folder}")
+    print(f"\nsweeping {len(domains)} recipient domain(s) across {len(folders)} folder(s)")
     total = 0
     for d in domains:
-        rows = envelopes(a.folder, d, size=20)
-        hit = len(rows) if d != a.control else len(rows)
-        total += 0 if d == a.control else hit
+        hits = across(folders, d, size=20)
+        hit = len(hits)
+        if d != a.control:
+            total += hit
+        by_folder: dict[str, list[str]] = {}
+        for f, row in hits:
+            by_folder.setdefault(f, []).append(row)
         label = f"{hit} message(s)" if hit else "no messages"
         print(f"  {d:<32} {label}")
-        if hit and d != a.control:
-            for row in rows:
-                print("        ", row)
+        if d != a.control:
+            for f, rows in by_folder.items():
+                for row in rows:
+                    print(f"        [{f}] {row}")
 
     print(f"\nnon-control inbound found: {total}")
     if total == 0:
-        print("ZERO REPLIES — measured against a working control, so this is a real zero and not a "
-              "broken query.")
+        print("ZERO REPLIES — measured against a working control across all folders, so this is a "
+              "real zero and not a broken query.")
     return 0
 
 
