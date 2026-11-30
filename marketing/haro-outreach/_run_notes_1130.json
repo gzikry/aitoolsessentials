@@ -1,0 +1,23 @@
+{
+  "_note": "2026-11-30: 31 request bodies fetched from today's sitemap window (1 AI-token slug, 0 AI+spend slugs, 1 spend-only slug). The single AI-token row is a documentary casting call for AI product founders who launched in stealth — off our pricing beat and with no reply route. No pitch sent this run; sends remain George's lane.",
+  "new_rows": {
+    "early-ai-product-founders-launched-in-stealth-documentary": {
+      "who": "Not named on the page - Sourcee's author field reads only 'mcp'; no outlet, no byline.",
+      "category": "AI / Documentary / Founder Testimony",
+      "contact": "The body says 'Reply or DM'; the page publishes no address, handle or link of its own.",
+      "relevance": "low",
+      "notes": "A producer casting a documentary about AI product founders who 'built something in the dark before anyone was watching' - a first-person stealth-launch story. We are a tool-pricing publisher and hold no founder stealth-launch testimony.",
+      "template": "None; not an AI product founder and no route published on the page."
+    }
+  },
+  "new_this_run": [
+    "No new core-beat request this run: today's 31-slug sitemap window carried 1 AI-token slug (early-ai-product-founders-launched-in-stealth-documentary) and 0 AI-plus-spend slugs. The single AI hit is a documentary casting call off our dated tool-price beat and publishes no reply route, so it is tracked at low relevance rather than drafted."
+  ],
+  "why_not_drafted": [
+    "A stealth-launch founder documentary asks for a first-person founder story we do not hold, and the page publishes no pitchable route."
+  ],
+  "defects": [],
+  "extra_actions": [
+    "Two previously drafted pricing-context pitches remain live and routable by reporter email (HR Professionals / Personnel Today, route jo.faragher@personneltoday.com; Brits Using AI / Telegraph Money, route katiestrickwrites@gmail.com); both pages re-verified live today, send is George's lane, not automated."
+  ]
+}
