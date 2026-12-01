@@ -1,0 +1,88 @@
+{
+  "_note": "2026-12-01: 97 request bodies fetched from today's sitemap window (9 AI-token slugs, 0 AI+spend slugs, 9 spend-only slugs). Every one of the nine AI-token rows is off our dated tool-price beat: author-payment reactions, a game-dev storefront call, an adult-content legal story, an ANZ leaders feature, an encryption-breakthrough opinion piece, workplace-privacy war stories, a beauty-chargeback story, a Business Insider 'dream job' source call, and a Business Insider AI-doom life-changes call. None asks what an AI tool costs and none publishes a reply route that resolves to our site's standing. No pitch sent this run; sends remain George's lane.",
+  "new_rows": {
+    "authors-who-received-anthropic-settlement-checks-reactions": {
+      "who": "Elissa Malespina, for the AI School Librarians Newsletter.",
+      "category": "AI / Author Compensation / Newsletter",
+      "contact": "The body says 'Please comment or message me privately'; the page publishes no address, handle or link of its own.",
+      "relevance": "low",
+      "notes": "Wants book authors who have received an Anthropic copyright-settlement payment to react on the record. We are a tool-pricing publisher and hold no author-settlement testimony.",
+      "template": "None; not an author and no route published on the page."
+    },
+    "game-developers-valve-storefront-saturation-and-genai-submissions": {
+      "who": "Chris Kerr, Vertical Slice News.",
+      "category": "AI / Games Industry / Opinion",
+      "contact": "Address redacted by Sourcee; 'DMs open', Signal: kerrblimey.43.",
+      "relevance": "low",
+      "notes": "A games-press call for developers/publishers on Valve storefront saturation and genAI submissions. Off our beat and wants studio insider testimony we do not hold.",
+      "template": "None; no games-industry standing and the email is platform-redacted."
+    },
+    "adult-content-creators-nonconsensual-ai-contract-clauses": {
+      "who": "Nolan Golden, for Observe The Work.",
+      "category": "AI / Adult Content / Legal Policy",
+      "contact": "The page publishes no address, handle or link of its own.",
+      "relevance": "low",
+      "notes": "A legal-policy story on non-consensual AI contract clauses affecting adult creators. Off beat and no route published.",
+      "template": "None; no standing on adult-content contracts and no route published on the page."
+    },
+    "australia-and-new-zealand-ai-and-martech-leaders-disruptive-innovators": {
+      "who": "Rahul B., KARV Tech Insider.",
+      "category": "AI / MarTech / Self-Promo Feature",
+      "contact": "The body says 'Drop us a DM or fill out the submission form on our website'; the page publishes no address or handle of its own.",
+      "relevance": "low",
+      "notes": "A paid-style 'feature 5 leaders' solicitation for ANZ AI/MarTech executives. A company-spotlight ask, not a pricing story, and it wants a founder/exec profile we do not hold.",
+      "template": "None; a leader-profile solicitation, off beat and route unresolved."
+    },
+    "cybersecurity-experts-and-analysts-anthropic-mlkem-breakthrough": {
+      "who": "Sarah A., TechTarget.",
+      "category": "AI / Cybersecurity / Opinion",
+      "contact": "The page publishes no address, handle or link of its own.",
+      "relevance": "low",
+      "notes": "TechTarget wants cybersecurity experts to write an opinion piece on an Anthropic ML-KEM post-quantum-encryption claim. Off beat (security research) and no route published.",
+      "template": "None; no cryptography/security standing and no route published on the page."
+    },
+    "office-workers-workplace-privacy-stories-and-ai-recap-risks": {
+      "who": "Kate Taylor.",
+      "category": "AI / Workplace Privacy / First-Person",
+      "contact": "The page publishes no address, handle or link of its own.",
+      "relevance": "low",
+      "notes": "Wants first-person office-worker stories about workplace surveillance and AI meeting-recap misfires. Off beat and no route published.",
+      "template": "None; wants employee testimony we do not hold and no route published."
+    },
+    "beauty-brand-founders-and-ai-tool-builders-retailer-chargebacks": {
+      "who": "Tatiana Pile.",
+      "category": "AI / Retail Ops / Chargebacks",
+      "contact": "The body says 'Please shoot me a DM'; the page publishes no address, handle or link of its own.",
+      "relevance": "low",
+      "notes": "A story about beauty brands managing retailer chargebacks, and AI tools that automate chargeback/deduction management. Mentions AI tooling but asks about retail deductions, not tool pricing; we hold no chargeback-automation tool data and no route published.",
+      "template": "None; adjacent to AI tooling but not our dated price beat and no route published on the page."
+    },
+    "ai-engineers-and-researchers-dream-tech-jobs-series": {
+      "who": "Charissa Cheong, Business Insider.",
+      "category": "AI / Careers / Source Call",
+      "contact": "Address redacted by Sourcee; the body says 'please pitch me at' (email redacted).",
+      "relevance": "low",
+      "notes": "An ongoing Business Insider 'dream tech jobs' series asking people who HOLD the listed titles (AI engineer, ML engineer, etc.) to pitch themselves. We are a publisher, not an AI engineer, so we have no standing.",
+      "template": "None; requires a job title we do not hold and the address is platform-redacted."
+    },
+    "tech-workers-and-ai-researchers-life-changes-from-ai-doomsday-fears": {
+      "who": "Thibault Spirlet, Business Insider.",
+      "category": "AI / Culture / First-Person",
+      "contact": "Address redacted by Sourcee; the body says 'DM me or email' (email redacted).",
+      "relevance": "low",
+      "notes": "A follow-up to Spirlet's AI-apocalypse story, asking tech workers/researchers who made concrete life changes out of AI-doom fears to speak. Off beat (personal testimony, not tool spend) and the address is platform-redacted.",
+      "template": "None; wants personal doom-fear testimony we do not hold and the address is platform-redacted."
+    }
+  },
+  "new_this_run": [
+    "No new core-beat request this run: today's 97-slug sitemap window carried 9 AI-token slugs (up from 1 yesterday) and 0 AI-plus-spend slugs. Body-level scan agrees with the slug scan - 9 AI hits, and the single row whose body carries a real spend token (tech-workers-and-ai-researchers-life-changes-from-ai-doomsday-fears, tokens 'spend'/'credits') is a personal-testimony call, not a tool-cost question. Not one of the nine asks what an AI tool costs, so none is drafted."
+  ],
+  "why_not_drafted": [
+    "All nine new rows are off the dated tool-price beat: author-settlement reactions, a game-storefront call, an adult-content contract story, an ANZ leader feature, an encryption-breakthrough opinion piece, workplace-privacy war stories, a beauty-chargeback story, a 'dream job' source call, and an AI-doom life-changes call. None asks what an AI tool costs and none has a route we can use."
+  ],
+  "defects": [],
+  "extra_actions": [
+    "Carried routes re-probed today (route-checks-2026-12-01.json, 18 routes). The three known dead ends are unchanged and must not be retried as routes: muckrack.com/christopher-mims HTTP 403, raconteur.net/author/simon-chandler HTTP 404 (the live byline is /contributors/simon-chandler), wsj.com/news/author/christopher-mims HTTP 401.",
+    "Pricing-context pitches with a live reporter route and a draft behind them remain unsent from earlier runs (e.g. Business Insider / Thibault Spirlet, route tspirlet@businessinsider.com; Personnel Today / Jo Faragher, route jo.faragher@personneltoday.com; Telegraph Money / Katie Strick, route katiestrickwrites@gmail.com). Every one of these pages re-verified live today. The send is George's lane, not automated."
+  ]
+}
