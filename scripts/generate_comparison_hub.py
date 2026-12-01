@@ -43,6 +43,9 @@ def collect_pages(root: Path) -> list[dict]:
     for path in sorted((root / "comparisons").glob("*.html")):
         if path.name in EXCLUDED:
             continue
+        from index_allowlist import is_indexed_path
+        if not is_indexed_path(root, f"/comparisons/{path.name}"):
+            continue
         source = path.read_text()
         title = extract(r"<title>(.*?)</title>", source, path.stem.replace("-", " ").title())
         title = re.sub(r"\s+[—|-]\s+AIToolsEssentials.*$", "", title).strip()

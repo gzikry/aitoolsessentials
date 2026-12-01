@@ -1,6 +1,5 @@
 #!/usr/bin/env python3
 """Generator-driven static comparison pages from tools.json/tool_sources.json."""
-import itertools
 import json
 import re
 from pathlib import Path
@@ -310,23 +309,6 @@ def _wrap(title, description, kicker, body, canonical_name):
 </body></html>'''
 
 
-def _covered_pairs(root: Path) -> set:
-    """Collect tool pairs already covered by any existing comparison page."""
-    alias = {'zapier': 'zapier-ai', 'otter': 'otter-ai', 'copilot': 'github-copilot'}
-    covered = set()
-    for p in (root / 'comparisons').glob('*.html'):
-        parts = p.stem.split('-vs-')
-        if len(parts) < 2:
-            continue
-        slugs = [alias.get(s, s) for s in parts]
-        if not all(s in TOOLS for s in slugs):
-            continue
-        for i in range(len(slugs)):
-            for j in range(i + 1, len(slugs)):
-                covered.add(frozenset((slugs[i], slugs[j])))
-    return covered
-
-
 def sync_gamma_category_labels(root: Path) -> int:
     """Gamma card labels follow data/tools.json, matching the Productivity redirect."""
     tools = json.loads((root / "data/tools.json").read_text())
@@ -357,50 +339,30 @@ def sync_gamma_category_labels(root: Path) -> int:
 
 
 def generate_all(root: Path):
-    made = []
-    made.append(generate_best_ai_tools(root))
-    versus = {
-        'chatgpt-vs-claude.html': ('chatgpt', 'claude'),
-        'chatgpt-vs-grok.html': ('chatgpt', 'grok'),
-        'chatgpt-vs-perplexity.html': ('chatgpt', 'perplexity'),
-        'claude-vs-cursor.html': ('claude', 'cursor'),
-        'claude-vs-grok.html': ('claude', 'grok'),
-        'grok-vs-chatgpt.html': ('grok', 'chatgpt'),
-        'jasper-vs-copy-ai.html': ('jasper', 'copy-ai'),
-        'midjourney-vs-canva-ai.html': ('midjourney', 'canva-ai'),
-        'perplexity-vs-chatgpt.html': ('perplexity', 'chatgpt'),
-        'perplexity-vs-gemini.html': ('perplexity', 'gemini'),
-        'runway-vs-pika.html': ('runway', 'pika'),
-        'gemini-vs-grok.html': ('gemini', 'grok'),
-        'grok-vs-deepseek.html': ('grok', 'deepseek'),
-        'claude-vs-deepseek.html': ('claude', 'deepseek'),
-        'v0-vs-lovable.html': ('v0', 'lovable'),
-        'bolt-new-vs-lovable.html': ('bolt-new', 'lovable'),
-        'v0-vs-bolt-new.html': ('v0', 'bolt-new'),
-        'fathom-vs-otter-ai.html': ('fathom', 'otter-ai'),
-        'midjourney-vs-ideogram.html': ('midjourney', 'ideogram'),
-        'descript-vs-riverside-fm.html': ('descript', 'riverside-fm'),
-        'perplexity-vs-notebooklm.html': ('perplexity', 'notebooklm'),
-        'ollama-vs-lm-studio.html': ('ollama', 'lm-studio'),
-        'suno-vs-udio.html': ('suno', 'udio'),
-    }
-    covered = _covered_pairs(root)
-    for pair in versus.values():
-        covered.add(frozenset(pair))
-    by_cat = {}
-    for slug, tool in TOOLS.items():
-        by_cat.setdefault(tool.get('category', 'Other'), []).append(slug)
-    auto_added = 0
-    for cat, slugs in sorted(by_cat.items()):
-        for a, b in itertools.combinations(sorted(slugs), 2):
-            if frozenset((a, b)) in covered:
-                continue
-            versus[f'{a}-vs-{b}.html'] = (a, b)
-            auto_added += 1
-    for fname, (a, b) in versus.items():
-        if a in TOOLS and b in TOOLS:
-            made.append(generate_versus(root, fname, a, b))
-    print(f'Auto-derived {auto_added} additional same-category matchups')
+    """Write new allowlisted comparisons only. Existing pages are left as published.
+
+    The old same-category pairing is gone. Regenerating an existing allowlisted
+    page from the thin template would replace the copy that earned the keep list.
+    """
+    from index_allowlist import comparison_pairs
+
+    made = [generate_best_ai_tools(root)]
+    for row in comparison_pairs(root):
+        fname = row["file"]
+        if fname == "best-ai-tools.html":
+            continue
+        dest = root / "comparisons" / fname
+        tools = [slug for slug in (row.get("tools") or []) if slug]
+        if dest.is_file():
+            made.append(fname)
+            continue
+        if len(tools) < 2 or any(slug not in TOOLS for slug in tools):
+            continue
+        if len(tools) == 2:
+            made.append(generate_versus(root, fname, tools[0], tools[1]))
+        else:
+            made.append(generate_versus(root, fname, tools[0], tools[1], tools[2]))
+    print(f'Allowlisted comparisons considered: {len(made) - 1}')
     return made
 
 

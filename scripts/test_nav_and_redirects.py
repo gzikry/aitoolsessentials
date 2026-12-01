@@ -56,7 +56,11 @@ def main() -> None:
     errors.extend(stub_link_errors(ROOT)[:8])
     errors.extend(header_label_errors(ROOT)[:8])
     errors.extend(duplicate_errors(ROOT)[:8])
+    from apply_index_policy import consolidation_rows
+    owned = {rel for rel, _target in consolidation_rows(ROOT)}
     for loser, winner, _title in PAIRS:
+        if loser in owned or winner in owned:
+            continue
         if loser in (ROOT / "index.html").read_text(encoding="utf-8"):
             errors.append(f"homepage still links {loser}")
         winner_html = (ROOT / winner).read_text(encoding="utf-8")

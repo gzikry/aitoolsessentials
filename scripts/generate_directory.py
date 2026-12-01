@@ -117,15 +117,18 @@ def generate(root: Path, tools: list[dict] | None = None, today: str | None = No
     except Exception:
         programs = {}
 
-    count = len(loaded)
-    categories = sorted({t.get("category", "") for t in loaded})
+    from index_allowlist import is_indexed_path
+
+    listed = [t for t in loaded if is_indexed_path(root, f"/tools/{t.get('slug', '')}/")]
+    count = len(listed)
+    categories = sorted({t.get("category", "") for t in listed})
     pills = "".join(
         f'<a class="guide-pill" href="/categories/{cat}/">{esc(cat)}</a>'
         for cat in categories
     )
     cards = "\n".join(
         tool_card(t, programs)
-        for t in sorted(loaded, key=lambda x: (x.get("category", ""), x.get("name", "")))
+        for t in sorted(listed, key=lambda x: (x.get("category", ""), x.get("name", "")))
     )
 
     html = f'''<!doctype html>
@@ -133,13 +136,13 @@ def generate(root: Path, tools: list[dict] | None = None, today: str | None = No
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="Browse all {count} AI tools we track by category, use case, price, and workflow fit. Every entry links to a full review with dated pricing evidence.">
-<title>AI Tools Directory — {count} Reviewed Tools | AIToolsEssentials</title>
+<meta name="description" content="The {count} tool reviews currently in the public directory, with dated pricing evidence. Search still reaches the wider catalog.">
+<title>AI Tools Directory — {count} published reviews | AIToolsEssentials</title>
 <link rel="canonical" href="{DOMAIN}/tools/">
 <link rel="stylesheet" href="../css/styles.css">
 <link rel="stylesheet" href="../css/share.css">
 <meta property="og:title" content="AI Tools Directory — AIToolsEssentials">
-<meta property="og:description" content="Browse all {count} AI tools we track by category, use case, price, and workflow fit.">
+<meta property="og:description" content="The {count} tool reviews currently in the public directory.">
 <meta property="og:url" content="{DOMAIN}/tools/">
 <meta property="og:image" content="{DOMAIN}/assets/og-ai-tools.jpg">
 <meta name="twitter:card" content="summary_large_image">
@@ -148,8 +151,8 @@ def generate(root: Path, tools: list[dict] | None = None, today: str | None = No
 {HEADER}
 <main>
 <section class="scene scene-dark hero compact-hero"><div class="hero-copy"><p class="kicker">AI tools directory</p>
-<h1>{count} AI tools organized by real workflows.</h1>
-<p class="subhead">A continuously maintained shortlist for AI assistants, search, creative production, automation, development, productivity, meetings, audio, and video. Every listing links to a dated review.</p>
+<h1>{count} published tool reviews.</h1>
+<p class="subhead">This directory lists the reviews that are in the index. Search still finds the rest of the catalog. Every card links to a dated review.</p>
 <p class="hero-secondary-links">Not sure where to start? <a href="/stack-audit.html">Run the free Stack Audit</a> · <a href="/tool-finder.html">Use the tool finder</a></p>
 </div></section>
 <section class="scene scene-light directory-section">

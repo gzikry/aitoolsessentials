@@ -117,7 +117,11 @@ def main() -> None:
     need(js, "sa-rec-links", errors, "audit-js")
     need(js, "scrollIntoView", errors, "audit-js")
     need(sitemap, "https://aitoolsessentials.com/pricing-watch/credit-traps/", errors, "sitemap")
-    need(sitemap, "https://aitoolsessentials.com/embed/credit-traps.html", errors, "sitemap")
+    embed = (ROOT / "embed" / "credit-traps.html").read_text(encoding="utf-8")
+    if 'name="robots" content="noindex' not in embed:
+        errors.append("embed credit traps should be noindex")
+    if "https://aitoolsessentials.com/embed/credit-traps.html" in sitemap:
+        errors.append("sitemap still lists the noindex credit-traps embed")
     if errors:
         raise SystemExit("\n".join(errors))
     print("wave 9 ok")

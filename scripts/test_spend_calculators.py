@@ -225,11 +225,18 @@ def main() -> None:
     ):
         if needle not in auto:
             raise SystemExit(f"automation hub missing {needle}")
-    # The Nov 2026 homepage is four sections; the calculators are reached from the hubs.
-    for page, label in ((best, "best"), (prices, "prices"), (sitemap, "sitemap")):
+    # The calculators stay live for readers and are noindexed, so the sitemap does not list them.
+    for page, label in ((best, "best"), (prices, "prices")):
         for href in ("/compare/ai-video-avatar-cost/", "/compare/automation-task-calculator/"):
             if href not in page:
                 raise SystemExit(f"{label} missing {href}")
+    for href in ("/compare/ai-video-avatar-cost/", "/compare/automation-task-calculator/"):
+        if href in sitemap:
+            raise SystemExit(f"sitemap still lists noindex {href}")
+        page_path = ROOT / href.strip("/") / "index.html"
+        html = page_path.read_text(encoding="utf-8")
+        if 'name="robots" content="noindex' not in html:
+            raise SystemExit(f"{href} should be noindex")
     if 'class="scene scene-dark ledger-mast"' not in audit:
         raise SystemExit("stack audit mast is not the newsprint ledger")
     if "button-ghost-dark" in audit:

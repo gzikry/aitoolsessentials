@@ -83,6 +83,9 @@ def collect(root: Path) -> list[dict]:
     def add(href: str, url_path: str, filename: str, title: str, description: str) -> None:
         if url_path in seen or "(moved)" in title or description.lower().startswith("this page has moved"):
             return
+        from index_allowlist import is_indexed_path
+        if not is_indexed_path(root, "/" + url_path.lstrip("/")):
+            return
         seen.add(url_path)
         pages.append(
             {
