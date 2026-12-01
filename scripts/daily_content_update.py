@@ -658,6 +658,9 @@ from freshness import ping_changed_allowlist, read_sitemap_before_refresh, stabi
 _sitemap_before = read_sitemap_before_refresh(root)
 print(f'Restored freshness stamps on {stabilize_freshness(root)} files')
 
+from revenue_surfaces import apply as _revenue_surfaces
+print('Revenue surfaces:', _revenue_surfaces(root))
+
 from generate_search_index import main as _build_search_index  # noqa: E402
 if _build_search_index() != 0:
     raise RuntimeError('Search index build failed (a catalog tool has no index entry)')

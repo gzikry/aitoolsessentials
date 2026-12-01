@@ -85,7 +85,7 @@ def _title_from_rel(rel: str) -> str:
     return name[:1].upper() + name[1:] if name else "This page"
 
 
-def _rewrite_stub_hrefs(html: str, stub_to_target: dict[str, str]) -> str:
+def _rewrite_stub_hrefs(html: str, stub_to_target: dict[str, str], page_url: str = "") -> str:
     """Point links at the kept URL instead of a consolidation stub."""
     for stub, target in stub_to_target.items():
         kept = "/" + target
@@ -98,6 +98,13 @@ def _rewrite_stub_hrefs(html: str, stub_to_target: dict[str, str]) -> str:
         html = html.replace(f'href="{stub}"', f'href="{kept}"')
         html = html.replace(f'href="{name}"', f'href="{kept}"')
         html = html.replace(f'href="./{name}"', f'href="{kept}"')
+    if page_url:
+        html = re.sub(
+            rf'<p[^>]*>\s*<a\b[^>]*href="{re.escape(page_url)}"[^>]*>.*?</a>\s*</p>',
+            "",
+            html,
+            flags=re.I | re.S,
+        )
     return html
 
 
@@ -124,8 +131,8 @@ def apply(root: Path) -> dict[str, int]:
         if rel_s in stub_rels:
             continue
         html = path.read_text(encoding="utf-8", errors="ignore")
-        updated = _rewrite_stub_hrefs(clean_index_hrefs(html), stub_to_target)
         url = page_url(rel)
+        updated = _rewrite_stub_hrefs(clean_index_hrefs(html), stub_to_target, url)
         if url in allowed:
             updated = _strip_noindex(updated)
             stats["indexed"] += 1
