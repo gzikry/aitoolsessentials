@@ -6,9 +6,9 @@
   "html_pages": 1806,
   "evidence_freshness": {
     "pricing_records": 141,
-    "latest_pricing_checked": "2026-11-28",
-    "pricing_checked_on_latest_date": 1,
-    "pricing_older_than_latest": 140,
+    "latest_pricing_checked": "2026-12-01",
+    "pricing_checked_on_latest_date": 31,
+    "pricing_older_than_latest": 110,
     "pricing_undated_or_invalid": 0
   },
   "hardware_records": 5,
