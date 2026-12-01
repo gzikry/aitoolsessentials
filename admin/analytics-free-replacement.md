@@ -1,12 +1,16 @@
-# Free replacement for Plausible (site analytics)
+# Site analytics
 
-Written 2026-10-21. Plausible has been unusable since its API began returning **HTTP 402 — "locked
-due to missing active subscription"**. The tracking script is still on **996 pages**, so every visit
-currently fires a request to an account that cannot read the result. That is roughly three weeks of
-traffic lost, on a site whose whole editorial argument is that dated, verifiable evidence beats
-vibes.
+Updated 2026-12-01. The public site loads Google Analytics 4 (`G-BZS7L3VVQE`) from the shared
+head snippet in `scripts/analytics_tag.py`. Plausible is no longer loaded. The notes below are the
+2026-10-21 survey that led here. The line that rejected Google Analytics is superseded: the privacy
+page now says Google Analytics sets cookies, and the tag does not send names, email addresses, or
+query strings.
 
-Plausible has no free tier (30-day trial only), so it is not a candidate for a zero-cost fix.
+Written 2026-10-21. Plausible had been unusable since its API began returning **HTTP 402, "locked
+due to missing active subscription"**. The tracking script was still on the public pages, so every
+visit fired a request to an account that could not read the result.
+
+Plausible has no free tier (30-day trial only), so it was not a candidate for a zero-cost fix.
 
 ## Verified options
 
@@ -19,7 +23,7 @@ change often; re-check before relying on one.
 | **Umami Cloud (Hobby)** | $0/mo — 100K events/mo, 1 website, **6-month retention** | None | Yes | Open source, self-hostable if we ever want to own it |
 | **Counter.dev** | Free, "for everyone" | None | Yes | Small independent project; thin docs, no SLA |
 | **GoatCounter** | Free for non-commercial; paid for commercial use | None | Yes | **Commercial use is not free** — this site is commercial |
-| **Google Analytics 4** | Free | Yes — needs a consent banner | Yes | Rejected: a consent banner and a Google tag contradict our published standard |
+| **Google Analytics 4** | Free | Yes, it sets cookies | Yes | In use since 2026-12-01. Measurement id `G-BZS7L3VVQE`. The tag sends the path only. |
 | **Matomo** | Free only if self-hosted | None | Yes (+ a server) | Needs a host we do not have; GitHub Pages cannot run it |
 | **Plausible CE** | Free self-hosted | None | Yes (+ a server) | Same hosting problem |
 
@@ -42,11 +46,11 @@ bytes, HTTP 200) and extracting the endpoint from it. Cloudflare's own get-start
 site → set up hostname → copy the JS snippet", and their FAQ covers adding it to a DNS-only
 (non-proxied) domain.
 
-What it gives up versus Plausible: **no custom conversion events**. Cloudflare's free tier reports
-page views, referrers, top paths, countries, and device class. It will not replace our
-`conversion_pricing` / `conversion_premium` goals. That is why the Plausible loader is left in place
-rather than deleted — if the subscription is ever paid for, the goal tracking starts working again
-with no code change.
+What Cloudflare gives up versus a full analytics tool: **no custom conversion events**. Its free
+tier reports page views, referrers, top paths, countries, and device class. Coarse click goals
+(`conversion_pricing`, `conversion_premium`, and the Stack Audit steps) are sent with
+`gtag('event', ...)` from `js/analytics.js` and `js/stack-audit.js`. Do not put the Plausible
+script back.
 
 ## What is already done (code side)
 

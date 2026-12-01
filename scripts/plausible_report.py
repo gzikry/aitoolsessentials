@@ -1,5 +1,9 @@
 #!/usr/bin/env python3
-"""Read real AIToolsEssentials traffic from the Plausible v2 API.
+"""Read historical AIToolsEssentials traffic from the Plausible v2 API.
+
+The public site no longer loads Plausible. This script is an admin query tool for
+the old account. It does not inject a script into any page.
+
 
 Token lives at ~/.hermes/profiles/aitools/plausible_token (chmod 600). The value is
 never printed. Use v2 (/api/v2/query); v1 returns stale/zero-filled data for this site.

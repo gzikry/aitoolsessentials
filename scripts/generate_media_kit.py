@@ -47,7 +47,7 @@ def generate(root: Path) -> int:
 </ul>
 
 <h2>Current stats</h2>
-<p>Traffic figures are published from our Plausible analytics once the reporting period is meaningful — we don't inflate numbers. Current status: <strong>early growth phase; founding-sponsor rates available now</strong>. Ask for the current snapshot.</p>
+<p>Traffic figures are published from Google Analytics once the reporting period is meaningful. We do not inflate numbers. Current status: <strong>early growth phase; founding-sponsor rates available now</strong>. Ask for the current snapshot.</p>
 <p><strong>Get in touch:</strong> <a href="mailto:contact@aitoolsessentials.com?subject=Sponsorship%20inquiry">contact@aitoolsessentials.com</a> — tell us your product and which placement interests you.</p>
 </div></section>
 

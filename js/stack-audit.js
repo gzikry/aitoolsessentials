@@ -537,7 +537,10 @@
 
   function track(name) {
     try {
-      if (typeof plausible === "function") plausible("stack_audit_" + name);
+      var host = location.hostname.replace(/^www\./, "");
+      if (host !== "aitoolsessentials.com") return;
+      if (name !== "started" && name !== "completed" && name !== "export" && name !== "cta") return;
+      if (typeof gtag === "function") gtag("event", "stack_audit_" + name);
     } catch (err) {}
   }
   function markStarted() {

@@ -13,7 +13,7 @@
     banner.setAttribute('role', 'dialog');
     banner.setAttribute('aria-label', 'Cookie consent');
     banner.innerHTML = '<div class="cookie-box">' +
-      '<span class="cookie-text">We use essential cookies for site operation and anonymous analytics (Plausible). No advertising cookies. ' +
+      '<span class="cookie-text">We use essential cookies for site operation and Google Analytics, which sets cookies. No advertising cookies. ' +
       '<a href="/legal/privacy.html">Privacy policy</a></span>' +
       '<div class="cookie-actions">' +
       '<button class="button button-blue" id="cookie-accept">Accept</button> ' +

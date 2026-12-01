@@ -435,7 +435,9 @@ def archive_index(root: Path, letters: list[Letter]) -> str:
     form = subscribe_form(_subscribe_endpoint(root))
     cards = cards_html(root, letters)
     description = "Past Keep, Test, Cut issues, with the keep, test, and cut line from each published letter."
-    return f'''<!doctype html>
+    from analytics_tag import ensure_ga_tag
+
+    return ensure_ga_tag(f'''<!doctype html>
 <html lang="en">
 <head>
 <meta charset="utf-8">
@@ -481,4 +483,4 @@ def archive_index(root: Path, letters: list[Letter]) -> str:
 <script src="/js/site.js" defer></script>
 </body>
 </html>
-'''
+''')

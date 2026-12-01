@@ -591,6 +591,10 @@ def main():
     analytics_text = (ROOT/'js/analytics.js').read_text()
     if 'window.plausibleQueue.add(n)' in analytics_text or '(function sendQueue()' in analytics_text:
         errors.append('Analytics pre-fires conversion events without a user click')
+    if 'plausible.io' in analytics_text or 'window.plausible' in analytics_text:
+        errors.append('js/analytics.js must not load Plausible')
+    if "gtag('event'" not in analytics_text:
+        errors.append('js/analytics.js must send conversion events with gtag')
     decoder_targets = [
         ROOT/'tools/zapier-ai/index.html', ROOT/'tools/make/index.html', ROOT/'tools/n8n/index.html',
         ROOT/'comparisons/zapier-vs-make-vs-n8n.html', ROOT/'categories/Automation/index.html',
@@ -1239,20 +1243,25 @@ def main():
         if "hasAttribute('data-outbound')" not in analytics_text:
             errors.append('js/analytics.js must exclude data-outbound affiliate links from goals')
 
-    # Every public page must load the analytics loader. Pages that skip it are live and
-    # sitemap-listed but invisible in traffic reports, which corrupts every editorial
-    # decision made from those numbers. admin/ paste packs and go/ redirect stubs are not
-    # public pages.
+    # Every public page must carry the GA4 tag in <head> and the click mapper.
+    # Pages that skip either are live and sitemap-listed but invisible in traffic
+    # reports. admin/ paste packs and go/ redirect stubs are not public pages.
     untracked_pages = []
     for page in ROOT.rglob('*.html'):
-        parts = page.relative_to(ROOT).parts
-        if 'admin' in parts or 'go' in parts or is_working_rel(page.relative_to(ROOT)):
+        rel = page.relative_to(ROOT)
+        if not is_public_rel(rel):
             continue
         text = page.read_text()
-        if 'js/analytics.js' not in text and 'plausible.io/js/script.js' not in text:
-            untracked_pages.append(str(page.relative_to(ROOT)))
+        head = text.split('</head>', 1)[0]
+        if (
+            'G-BZS7L3VVQE' not in head
+            or 'googletagmanager.com/gtag/js' not in head
+            or "gtag('config', 'G-BZS7L3VVQE'" not in head
+            or 'js/analytics.js' not in text
+        ):
+            untracked_pages.append(str(rel))
     if untracked_pages:
-        errors.append(f'Public pages missing analytics loader: {sorted(untracked_pages)[:10]}'
+        errors.append(f'Public pages missing the GA4 tag: {sorted(untracked_pages)[:10]}'
                       f' ({len(untracked_pages)} total)')
 
     sitemap = ROOT/'sitemap.xml'
