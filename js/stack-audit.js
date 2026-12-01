@@ -539,6 +539,7 @@
     try {
       var host = location.hostname.replace(/^www\./, "");
       if (host !== "aitoolsessentials.com") return;
+      if (typeof window._aitools_ga_allowed !== "function" || !window._aitools_ga_allowed()) return;
       if (name !== "started" && name !== "completed" && name !== "export" && name !== "cta") return;
       if (typeof gtag === "function") gtag("event", "stack_audit_" + name);
     } catch (err) {}

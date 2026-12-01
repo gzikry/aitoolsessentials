@@ -1,7 +1,7 @@
 # Site analytics
 
-Updated 2026-12-01. The public site loads Google Analytics 4 (`G-BZS7L3VVQE`) from the shared
-head snippet in `scripts/analytics_tag.py`. Plausible is no longer loaded. The notes below are the
+Updated 2026-12-01. The public site includes the Google Analytics 4 tag (`G-BZS7L3VVQE`) from the shared
+head snippet in `scripts/analytics_tag.py`. The script loads only after the visitor accepts cookies, and only on the production hostname. Plausible is no longer loaded. The notes below are the
 2026-10-21 survey that led here. The line that rejected Google Analytics is superseded: the privacy
 page now says Google Analytics sets cookies, and the tag does not send names, email addresses, or
 query strings.

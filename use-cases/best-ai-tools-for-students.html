@@ -8,28 +8,44 @@
 <!-- AIT KNOWLEDGE SCHEMA START -->
 <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://aitoolsessentials.com/#organization","name":"AIToolsEssentials","url":"https://aitoolsessentials.com","email":"contact@aitoolsessentials.com","logo":"https://aitoolsessentials.com/assets/aitools-bot-mark.svg"},{"@type":"WebSite","@id":"https://aitoolsessentials.com/#website","url":"https://aitoolsessentials.com","name":"AIToolsEssentials","publisher":{"@id":"https://aitoolsessentials.com/#organization"},"potentialAction":{"@type":"SearchAction","target":"https://aitoolsessentials.com/search/?q={search_term_string}","query-input":"required name=search_term_string"}}]}</script>
 <!-- AIT KNOWLEDGE SCHEMA END -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-BZS7L3VVQE"></script>
 <script>
 window.dataLayer = window.dataLayer || [];
 function gtag(){dataLayer.push(arguments);}
-gtag('js', new Date());
 (function () {
-  var host = location.hostname.replace(/^www\./, '');
-  if (host !== 'aitoolsessentials.com') return;
-  var path = location.pathname || '/';
-  var ref = '';
-  try {
-    if (document.referrer) {
-      var prev = new URL(document.referrer);
-      ref = prev.origin + prev.pathname;
-    }
-  } catch (err) {}
-  gtag('config', 'G-BZS7L3VVQE', {
-    page_location: location.origin + path,
-    page_referrer: ref,
-    allow_google_signals: false,
-    allow_ad_personalization_signals: false
-  });
+  var KEY = 'aitoolsessentials.cookie_consent.v1';
+  function allowed() {
+    try { return localStorage.getItem(KEY) === 'accepted'; }
+    catch (e) { return false; }
+  }
+  window._aitools_ga_allowed = allowed;
+  function start() {
+    if (window._aitools_ga_started) return;
+    if (!allowed()) return;
+    var host = location.hostname.replace(/^www\./, '');
+    if (host !== 'aitoolsessentials.com') return;
+    window._aitools_ga_started = true;
+    var s = document.createElement('script');
+    s.async = true;
+    s.src = 'https://www.googletagmanager.com/gtag/js?id=G-BZS7L3VVQE';
+    document.head.appendChild(s);
+    gtag('js', new Date());
+    var path = location.pathname || '/';
+    var ref = '';
+    try {
+      if (document.referrer) {
+        var prev = new URL(document.referrer);
+        ref = prev.origin + prev.pathname;
+      }
+    } catch (err) {}
+    gtag('config', 'G-BZS7L3VVQE', {
+      page_location: location.origin + path,
+      page_referrer: ref,
+      allow_google_signals: false,
+      allow_ad_personalization_signals: false
+    });
+  }
+  window._aitools_ga_start = start;
+  start();
 })();
 </script>
 </head><body><main><section class="scene scene-light"><div class="article-shell"><h1>Best AI tools for students</h1><p>This guide has been consolidated into our full best ai tools for students page, which is longer, dated, and kept current.</p><p><a class="button button-blue stub-fallback" href="/articles/best-ai-tools-for-students.html">Open the full guide</a></p></div></section>
@@ -37,6 +53,6 @@ gtag('js', new Date());
 <section class="score-card related-next-steps"><span>Related next steps</span><h2>Turn this page into a decision.</h2><p>See what you already pay for, what overlaps, and what to cut, then price the replacement.</p><p><a class="button button-blue" href="/stack-audit.html">Run the free Stack Audit</a><a class="button button-blue" href="/cost-calculator.html" style="margin-left:8px">Estimate cost</a><a class="button button-blue" href="/compare-shortlist.html" style="margin-left:8px">Compare shortlist</a></p></section>
 <!-- AIT RELATED NEXT STEPS END -->
 </main><script src="../js/site.js?v=505d3293d6b1" defer></script>
-<script src="../js/cookie-consent.js?v=4bc674d16462" defer></script>
-<script src="../js/analytics.js?v=89e1f32261b6" defer></script>
+<script src="../js/cookie-consent.js?v=a8c093f7dc7a" defer></script>
+<script src="../js/analytics.js?v=2a478e18c125" defer></script>
 </body></html>
