@@ -28,24 +28,6 @@ tool_source_age = (datetime.today().date() - datetime.fromisoformat(tool_source_
 print(f'Loaded {len(tools)} tools')
 
 
-def _sitemap_priority_changefreq(rel_path: str) -> tuple[str, str]:
-    """Return (priority, changefreq) for a sitemap URL based on page type."""
-    # Callers pass url.lstrip('/'), so the homepage arrives as '' or '/'.
-    if rel_path in ('', '/', 'index.html'):
-        return '1.0', 'daily'
-    if rel_path.startswith('tools/') and rel_path != 'tools/index.html':
-        return '0.9', 'weekly'
-    if rel_path.startswith('comparisons/') and rel_path != 'comparisons/index.html':
-        return '0.9', 'weekly'
-    if rel_path.startswith('categories/') and rel_path != 'categories/index.html':
-        return '0.8', 'weekly'
-    if rel_path.startswith('articles/') and rel_path != 'articles/index.html':
-        return '0.7', 'weekly'
-    if rel_path.endswith('index.html'):
-        return '0.8', 'weekly'
-    return '0.5', 'monthly'
-
-
 def refresh_sitemap(root: Path) -> list[str]:
     from html import unescape
     from urllib.parse import quote, unquote, urlparse
@@ -78,12 +60,15 @@ def refresh_sitemap(root: Path) -> list[str]:
                 continue
         sitemap_urls.append(url)
 
+    from freshness import lastmod_map, url_to_repo_path
+    lastmods = lastmod_map(root)
     sitemap = '''<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'''
     for url in sitemap_urls:
-        priority, changefreq = _sitemap_priority_changefreq(url.lstrip('/'))
         # Category paths contain spaces and ampersands; encode so the XML stays valid.
         loc = f'https://aitoolsessentials.com{quote(url, safe="/")}'
-        sitemap += f'  <url><loc>{loc}</loc><lastmod>{today}</lastmod><changefreq>{changefreq}</changefreq><priority>{priority}</priority></url>\n'
+        # lastmod is the last substantive edit, not the day the generator ran.
+        lastmod = lastmods.get(url_to_repo_path(url)) or today
+        sitemap += f'  <url><loc>{loc}</loc><lastmod>{lastmod}</lastmod></url>\n'
     sitemap += '</urlset>\n'
     (root / 'sitemap.xml').write_text(sitemap)
     return sitemap_urls
@@ -332,26 +317,9 @@ print(r.stdout.strip() or r.stderr.strip())
 from inject_article_schema import enhance_article_schema
 enhance_article_schema(root)
 
-def ping_indexnow(root):
-    """Ping IndexNow with the full sitemap URL set after each successful deploy."""
-    import json as _json, subprocess
-    try:
-        key = _json.loads((root / 'data' / 'integrations.json').read_text())['bing']['indexnow_key']
-        sm = (root / 'sitemap.xml').read_text()
-        urls = [u.strip() for u in __import__('re').findall(r'<loc>(https://aitoolsessentials\.com[^<]+)</loc>', sm)]
-        if not urls:
-            return
-        body = _json.dumps({"host": "aitoolsessentials.com", "key": key, "urlList": urls[:10000]})
-        r = subprocess.run(['curl', '-sS', '-o', '/dev/null', '-w', '%{http_code}',
-                            '-X', 'POST', 'https://api.indexnow.org/indexnow',
-                            '-H', 'Content-Type: application/json; charset=utf-8', '-d', body],
-                           capture_output=True, text=True, timeout=60)
-        print(f'IndexNow ping: {r.stdout} ({len(urls)} URLs)')
-    except Exception as e:
-        print(f'IndexNow ping skipped: {e}')
-
-# Auto-ping IndexNow with the fresh sitemap so search engines index new pages same-day
-ping_indexnow(root)
+# IndexNow runs once, after the final sitemap, and only for allowlisted URLs
+# whose lastmod actually changed. Pinging the full sitemap here used to notify
+# search engines about every page on every maintenance run.
 
 subprocess.run(['python3', str(root / 'scripts' / 'enhance_structured_data.py')], check=False, capture_output=True, text=True)
 # Apply approved affiliate tracking URLs last so regeneration cannot wipe them
@@ -681,4 +649,15 @@ print('Plain copy:', _plain_copy(root))
 from generate_search_index import main as _build_search_index  # noqa: E402
 if _build_search_index() != 0:
     raise RuntimeError('Search index build failed (a catalog tool has no index entry)')
+
+# Generators stamp today's date into "Updated" lines and dateModified even when
+# the review text did not change. Put those bytes back, then write lastmod from
+# the content-date store and tell IndexNow only about allowlisted URLs that moved.
+from freshness import ping_changed_allowlist, read_sitemap_before_refresh, stabilize_freshness, sync_lastmod_store
+_sitemap_before = read_sitemap_before_refresh(root)
+print(f'Restored freshness stamps on {stabilize_freshness(root)} files')
+sync_lastmod_store(root)
+_sitemap_urls_final = refresh_sitemap(root)
+print(f'Sitemap lastmod from content dates: {len(_sitemap_urls_final)} URLs')
+ping_changed_allowlist(root, _sitemap_before, (root / 'sitemap.xml').read_text(encoding='utf-8'))
 
