@@ -1,0 +1,48 @@
+KEEP, TEST, CUT · Issue 12 · Tue 1 Dec 2026
+
+Two price cards, one company
+Auteo and Magi2AI match each other line for line, and their vendor says one company runs both. Pick one, for a month, or neither.
+
+THIS WEEK'S CALL: AUTEO AND MAGI2AI
+KEEP: One of them, if you already use up 200 credits a month.
+TEST FIRST: Auteo Starter at $15 for one month, checked 27 Nov. Leave the $144 year alone until you've spent a month's credits.
+CUT: The second subscription. Magi2AI's card matches Auteo's to the dollar.
+
+Two AI studios landed in our queue two days apart last week. Auteo came first, Magi2AI second, and when we put their pricing pages side by side on 27 Nov they matched line for line. Starter is $15 a month for 200 credits, or $12 a month billed yearly at $144. Plus is $29 or $23. Ultra is $129 or $103. Even the one-time packs line up: $26 for 200 credits, $56 for 500, $276 for 3,000.
+
+You don't need a theory for that. The vendor told us by email that both run under one company, Sigmify LLC. Magi2AI's own terms say its main video model reaches you through a third-party API, and Auteo's credit chart prices other companies' models, Nano Banana, Seedance and Suno among them. So this isn't a choice between two engines. It's a choice between two shopfronts.
+
+A SECOND LOGIN ISN'T A SECOND TOOL
+
+This is how a stack quietly doubles. You sign up for one studio to make an image, a friend sends you another for video, and six weeks later you're paying $30 a month for two copies of the same menu. Neither one feels expensive. Together they cost about what Plus does on either site at $29, which gets you 500 credits instead of two separate 200s that reset on their own dates.
+
+The tell is rarely the price. It's the footer. Same company name in the terms, same refund wording, same credit chart, a different logo on top. When two tools you pay for share all of that, keep the one you open more and cancel the other before its next renewal, not after.
+
+THE REFUND WINDOW IS SHORTER THAN A REAL TEST
+
+Both refund rules are tight. Auteo's policy gives you three days from payment, and only if none of the purchase's credits were used. Magi2AI's subscription refund also turns on unused credits, and it excludes one-time packs and renewals. Read that as it's written: the moment you test the product, the refund is gone.
+
+That changes how you should try it. Your trial isn't the refund window. It's the first month at $15. Pay monthly, spend the credits on the work you'd really do, and count what's left on day 30. If you finished them and want more, the annual plan's 20% off is worth having. If half are still sitting there, you've found your answer for $15 instead of $144.
+
+Both sites ran a Black Friday offer through 1 Dec, 40% off the first payment. If it's gone by the time you read this, that's fine. The list price is the one you'd renew at, so it's the one to judge.
+
+PRICING WATCH
+- Auteo (https://aitoolsessentials.com/tools/auteo/) · Starter $15/mo, or $12/mo billed yearly ($144) · 27 Nov · New listing
+- Magi2AI (https://aitoolsessentials.com/tools/magi2ai/) · Starter $15/mo, or $12/mo billed yearly ($144) · 27 Nov · New listing
+- SharkFoto (https://aitoolsessentials.com/tools/sharkfoto/) · Personal $10/mo, or $9/mo billed yearly ($108) · 26 Nov · New listing
+- PoseLoop (https://aitoolsessentials.com/tools/poseloop/) · Basic $19.90/mo; packs from $9.99 for 200 credits · 24 Nov · New listing
+- Adobe Firefly Pro (https://aitoolsessentials.com/tools/adobe-firefly/) · $9.99/mo intro for six months, then $19.99/mo · 14 Nov · Promo ends 6 Dec
+Every row is from the vendor's own pricing page on the date shown. The full log is on Pricing Watch (https://aitoolsessentials.com/pricing-watch/).
+
+WORTH A LOOK
+SharkFoto (https://aitoolsessentials.com/tools/sharkfoto/) is an image and video studio with a toolbox of 243-plus free file converters bolted on, no sign-up needed. On our 26 Nov check, the Free plan gave 10 credits with no card. Personal is $10 a month, or $9 billed yearly at $108, for 500 credits. Professional is $30, or $27 yearly at $324, for 2,000. The per-credit price drops from $0.018 to $0.0135, so only move up if you'll spend it. Credits reset monthly. The catch: the refund policy is 7 days, voided after 50 credits used, and narrower than the pricing page's money-back line. Start with the free converters. They may cover what you were about to pay for.
+
+ONE THING TO DO THIS WEEK
+Open the terms or footer of every AI tool you pay for and write down the company name at the bottom. It takes ten minutes. If two names match, you're likely paying twice for one menu of models, so keep the one you use more and set a reminder to cancel the other before its renewal date. Then run the free Stack Audit (https://aitoolsessentials.com/stack-audit.html). It stays in your browser, needs no login, and groups what you pay for by job, so overlap shows up fast.
+
+Got a question about a tool on your card? Write to aitoolsessentials@gmail.com.
+— AIToolsEssentials
+
+You’re getting this because you subscribed to Keep, Test, Cut at aitoolsessentials.com. Past issues: https://aitoolsessentials.com/newsletter/  Get it free: https://aitoolsessentials.com/subscribe/
+Premium is a separate $12/month research membership: https://aitoolsessentials.com/premium/
+AIToolsEssentials, 1090 West Foothill, Claremont, CA 91711 · Unsubscribe: {{{RESEND_UNSUBSCRIBE_URL}}}
