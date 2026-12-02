@@ -92,7 +92,7 @@ def body(root: Path) -> str:
         '<section class="home-section home-founders" aria-labelledby="home-founders">'
         '<h2 id="home-founders">Launching an AI tool?</h2>'
         "<p>Send it through the free queue, which takes about 14 days, or pay $79 for the Verified fast lane "
-        "and get a written decision in one working day. Paying never changes a score.</p>"
+        "and get a written decision in one working day. The founder page describes the free queue and the paid review.</p>"
         '<p><a class="button" href="/founders/">See launch options</a> '
         '<a href="/submit/">Use the free queue</a> \u00b7 <a href="/sponsor/" rel="nofollow">Sponsor the site</a></p>'
         "</section>"
