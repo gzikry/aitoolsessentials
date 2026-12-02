@@ -2633,5 +2633,26 @@
     "status": "not_started",
     "next_action": "Email vendor about affiliate/partner terms separately; do not apply or use a link until commercial review.",
     "notes": "Vendor publishes 35% affiliate terms but approval, Creem participation and attribution are separate; no affiliate URL verified or published."
+  },
+  {
+    "tool_slug": "ai-game-makers",
+    "tool_name": "AI Game Makers",
+    "priority": "low",
+    "category": "Development",
+    "recommended_networks_to_check": [
+      "Direct vendor partnership"
+    ],
+    "search_queries": [
+      "AI Game Makers aigamemakers.com affiliate partner program"
+    ],
+    "target_pages": [
+      "/tools/ai-game-makers/"
+    ],
+    "best_audiences": [
+      "Roblox learners and prototype builders evaluating AI game generation"
+    ],
+    "status": "not_started",
+    "next_action": "Email vendor about affiliate/partner terms separately; do not use a link until terms are verified.",
+    "notes": "No affiliate program or tracking URL verified; editorial coverage is independent."
   }
 ]

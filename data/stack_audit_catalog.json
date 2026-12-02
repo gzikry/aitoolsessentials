@@ -3502,6 +3502,30 @@
       "affiliate_status": null,
       "affiliate": false,
       "sponsored": false
+    },
+    {
+      "slug": "ai-game-makers",
+      "name": "AI Game Makers",
+      "category": "Development",
+      "official_url": "https://aigamemakers.com/",
+      "review_url": "/tools/ai-game-makers/",
+      "price_label": "Free: 50 non-expiring signup credits; from the following week 50 free credits weekly (expire weekly), Light detail, two cloud games. Lite $9.99/month for 500 credits and Medium detail; Pro $21.99/month for 1,500 and High; Max $39.99/month for 3,500 and Ultra; Ultra+ $200/month for 20,000 and Ultra. Monthly plan credits expire at period end. One-time packs: $10/400, $25/1,100, $50/2,400, $100/5,000 credits; purchased credits do not expire. Seven-day refund on wholly unused purchases, subject to statutory rights. USD; checked 2026-12-01.",
+      "pricing_summary": "Free: 50 non-expiring signup credits; from the following week 50 free credits weekly (expire weekly), Light detail, two cloud games. Lite $9.99/month for 500 credits and Medium detail; Pro $21.99/month for 1,500 and High; Max $39.99/month for 3,500 and Ultra; Ultra+ $200/month for 20,000 and Ultra. Monthly plan credits expire at period end. One-time packs: $10/400, $25/1,100, $50/2,400, $100/5,000 credits; purchased credits do not expire. Seven-day refund on wholly unused purchases, subject to statutory rights. USD; checked 2026-12-01.",
+      "pricing_url": "https://aigamemakers.com/pricing",
+      "pricing_checked_date": "2026-12-01",
+      "price_confidence": "official_summary",
+      "numeric_list_price_usd": null,
+      "promotion_mentioned": false,
+      "suggested_use_cases": [
+        "writing",
+        "coding",
+        "data"
+      ],
+      "capability_confidence": "keyword",
+      "capabilities_known": true,
+      "affiliate_status": null,
+      "affiliate": false,
+      "sponsored": false
     }
   ]
 }

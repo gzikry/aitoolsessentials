@@ -1274,6 +1274,15 @@
       "public_href": "/go/aivane/",
       "partner": false
     },
+    "ai-game-makers": {
+      "name": "AI Game Makers",
+      "slug": "ai-game-makers",
+      "official": "https://aigamemakers.com/",
+      "destination": "https://aigamemakers.com/?utm_source=aitoolsessentials&utm_medium=calculator&utm_campaign=keep_test_cut",
+      "affiliate_url": "",
+      "public_href": "/go/ai-game-makers/",
+      "partner": false
+    },
     "windsurf": {
       "name": "Windsurf",
       "slug": "windsurf",

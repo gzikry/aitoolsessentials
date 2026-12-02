@@ -2,7 +2,7 @@
   "site": "AIToolsEssentials",
   "domain": "https://aitoolsessentials.com",
   "generated": "2026-12-01",
-  "tools_count": 141,
+  "tools_count": 142,
   "core_pages": [
     {
       "title": "Stack Builder",
@@ -1022,6 +1022,13 @@
       "category": "Automation",
       "price": "Free: 3 saved automations, 300 one-time AI credits valid 12 months, one 10-minute cloud trial. Starter $12/month or $120/year: 1,000 AI credits and 3 cloud hours monthly. Pro $29/month or $290/year: 3,000 credits and 15 cloud hours monthly. Business $39/seat/month or $390/seat/year, minimum 3 seats: 3,000 credits and 10 cloud hours per seat monthly. Enterprise by quote. One-time AI credit packs: $10/1,000, $25/2,500, $50/5,000; cloud packs $8/10 hours, $35/50 hours (eligible paid plan). Extra devices $10/month or $120/year each. USD before applicable tax; checked 2026-11-28.",
       "url": "https://aitoolsessentials.com/tools/aivane/"
+    },
+    {
+      "name": "AI Game Makers",
+      "slug": "ai-game-makers",
+      "category": "Development",
+      "price": "Free: 50 non-expiring signup credits; from the following week 50 free credits weekly (expire weekly), Light detail, two cloud games. Lite $9.99/month for 500 credits and Medium detail; Pro $21.99/month for 1,500 and High; Max $39.99/month for 3,500 and Ultra; Ultra+ $200/month for 20,000 and Ultra. Monthly plan credits expire at period end. One-time packs: $10/400, $25/1,100, $50/2,400, $100/5,000 credits; purchased credits do not expire. Seven-day refund on wholly unused purchases, subject to statutory rights. USD; checked 2026-12-01.",
+      "url": "https://aitoolsessentials.com/tools/ai-game-makers/"
     }
   ],
   "editorial_note": "AIToolsEssentials separates editorial scoring from affiliate and sponsor relationships."

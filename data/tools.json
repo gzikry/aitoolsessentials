@@ -9233,5 +9233,68 @@
     "hands_on_status": "not_tested",
     "hands_on_priority": "standard",
     "rating_rationale": "Job fit 4.2/5: several documented browser and desktop automation paths, but no execution tested. Transparency 3.8/5: public operator, law/forum, purchase reseller and prices are clear; hosted task retention, replay exposure, pack expiry and untested installer/checkout temper confidence. Overall 4.0/5 based on source review, not hands-on testing."
+  },
+  {
+    "slug": "ai-game-makers",
+    "name": "AI Game Makers",
+    "category": "Development",
+    "best_for": "Roblox beginners prototyping an editable game from a short idea, who can inspect generated Luau scripts and test the exported project in Roblox Studio before publishing.",
+    "price": "Free: 50 non-expiring signup credits; from the following week 50 free credits weekly (expire weekly), Light detail, two cloud games. Lite $9.99/month for 500 credits and Medium detail; Pro $21.99/month for 1,500 and High; Max $39.99/month for 3,500 and Ultra; Ultra+ $200/month for 20,000 and Ultra. Monthly plan credits expire at period end. One-time packs: $10/400, $25/1,100, $50/2,400, $100/5,000 credits; purchased credits do not expire. Seven-day refund on wholly unused purchases, subject to statutory rights. USD; checked 2026-12-01.",
+    "rating": 4.0,
+    "official": "https://aigamemakers.com/",
+    "summary": "AI Game Makers says it turns a written game concept into a Roblox map, Luau scripts and interface with a browser 3D preview and an editable .rbxlx export. Its public samples and pricing are viewable; no game was generated or purchased for this review. Liao Jiawei identifies as the individual operator under PRC law.",
+    "use_cases": [
+      "Prototype a Roblox map and basic gameplay from a one-sentence idea",
+      "Inspect and adapt generated Luau scripts in Roblox Studio",
+      "Preview a game in the browser before exporting an editable Roblox Studio project"
+    ],
+    "pros": [
+      "Free sign-up and weekly credits allow a Light-detail trial without a payment card, according to the pricing page",
+      "Published plan limits, per-build credit caps, expiry and one-time packs make costs easier to estimate",
+      "Terms identify the individual operator, governing PRC law, OpenAI/Google model dependency and Waffo Pancake payment reseller",
+      "Terms assign ownership of generated game files to users, subject to lawful use and third-party rights"
+    ],
+    "cons": [
+      "No actual generated game, .rbxlx download, game mechanics or checkout was independently tested; showcased projects are vendor samples",
+      "The free plan only allows Light detail and two games in cloud storage; higher detail and concurrency require paid plans",
+      "Monthly plan credits expire each billing period, and a refund on a purchase generally requires none of its credits to have been spent",
+      "Privacy policy gives a 90-day post-deletion period for account data but no specific retention/deletion period for game prompts, generated game files or upstream AI-provider copies",
+      "An exported map and scripts still need review and gameplay testing in Roblox Studio before publishing; AI generation does not guarantee playable or balanced mechanics"
+    ],
+    "key_features": [
+      "One-sentence natural-language Roblox game generation",
+      "Browser 3D map preview and change requests",
+      "Luau gameplay scripts and interface generation",
+      "Editable Roblox Studio project export (.rbxlx)",
+      "Four paid monthly tiers, weekly Free credits and non-expiring purchased packs"
+    ],
+    "faq": [
+      [
+        "Is AI Game Makers affiliated with Roblox?",
+        "No. Its homepage and Terms say it is an independent product, not affiliated with Roblox Corporation."
+      ],
+      [
+        "What does the free tier include?",
+        "The official pricing page says 50 sign-up credits and 50 free credits each week starting the following week, with Light detail and two cloud game slots. Weekly credits expire at week end; sign-up credits do not."
+      ],
+      [
+        "Who operates the service and handles payment?",
+        "The Terms name Liao Jiawei as individual operator and PRC law as governing the service. They describe Waffo Pancake as merchant of record for purchases."
+      ],
+      [
+        "Can I publish the output?",
+        "The Terms say users own generated game files and may publish them on Roblox subject to applicable rights, laws and Roblox rules. Review generated code and test the project before publication."
+      ]
+    ],
+    "trial_checklist": [
+      "Try one simple Light-detail brief using free credits; record actual charge and whether the result opens in Studio",
+      "Inspect Luau scripts for errors, privacy/security issues and unsupported assets before publishing",
+      "Test spawn, controls, UI and win conditions in Roblox Studio rather than relying on the browser preview",
+      "Check the plan credit expiry, cloud game slots and wholly-unused refund condition before paying",
+      "Ask how long game prompts and generated files remain on the service and with AI providers before submitting sensitive ideas"
+    ],
+    "hands_on_status": "not_tested",
+    "hands_on_priority": "standard",
+    "rating_rationale": "Job fit 4.2/5: the documented workflow and public 3D examples suit beginner prototyping, but a complete generation/export was not tested. Transparency 3.8/5: named individual operator, PRC governing law, public prices, refund terms and model suppliers are disclosed; project/prompt and upstream retention remains unspecific. Overall 4.0/5 from source review, not hands-on testing."
   }
 ]

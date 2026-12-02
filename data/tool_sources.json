@@ -1898,6 +1898,16 @@
       "privacy_url": "https://aivane.net/privacy/",
       "rights_url": "https://aivane.net/terms/",
       "verification_notes": "Submitted via form by vendor; editorial entry written independently. Rechecked home, pricing, About, Terms (cache-busted after the Nov 28 remedy), privacy, desktop notice, refunds, documentation and downloads on 2026-11-28. Public operator Sam Luo; product law and forum mainland China, Creem separately resells purchases. No automation, installer, signup or purchase tested. INITE Atlas incorrectly attributes operator to PostHog; not adopted."
+    },
+    {
+      "slug": "ai-game-makers",
+      "pricing_checked_date": "2026-12-01",
+      "pricing_summary": "Free: 50 non-expiring signup credits; from the following week 50 free credits weekly (expire weekly), Light detail, two cloud games. Lite $9.99/month for 500 credits and Medium detail; Pro $21.99/month for 1,500 and High; Max $39.99/month for 3,500 and Ultra; Ultra+ $200/month for 20,000 and Ultra. Monthly plan credits expire at period end. One-time packs: $10/400, $25/1,100, $50/2,400, $100/5,000 credits; purchased credits do not expire. Seven-day refund on wholly unused purchases, subject to statutory rights. USD; checked 2026-12-01.",
+      "pricing_url": "https://aigamemakers.com/pricing",
+      "docs_url": "https://aigamemakers.com/open-rbxl-file",
+      "privacy_url": "https://aigamemakers.com/privacy-policy",
+      "rights_url": "https://aigamemakers.com/terms-of-service",
+      "verification_notes": "Submitted via form by vendor; editorial entry written independently. Fetched homepage, pricing, About, Privacy, Terms and Refund Policy, inspected rendered plan buttons and public example page on 2026-12-01 PST. Operator Liao Jiawei and PRC law named in Terms; OpenAI/Google and Waffo Pancake disclosed. No account, game generation, exported file, checkout or upstream retention independently tested."
     }
   ]
 }
