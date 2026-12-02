@@ -10,6 +10,9 @@ launch-readiness.md
 __pycache__/
 *.pyc
 *.log
+
+# Assembled GitHub Pages artifact (scripts/build_pages_site.py)
+site/
 npm-debug.log*
 
 # OS files

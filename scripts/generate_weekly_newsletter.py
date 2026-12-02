@@ -59,7 +59,7 @@ def draft_html(issue: dict, cfg: dict) -> str:
         pricing_section = ""
     
     return f'''<!doctype html>
-<html><body style="margin:0;padding:0;background:#0b0b0c;color:#f5f5f7;font-family:-apple-system,BlinkMacSystemFont,'SF Pro Display',Helvetica,Arial,sans-serif;">
+<html><head><meta name="robots" content="noindex, nofollow"></head><body style="margin:0;padding:0;background:#0b0b0c;color:#f5f5f7;font-family:-apple-system,BlinkMacSystemFont,'SF Pro Display',Helvetica,Arial,sans-serif;">
 <table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="background:#0b0b0c;"><tr><td align="center" style="padding:32px 16px;">
 <table role="presentation" width="600" cellpadding="0" cellspacing="0" style="max-width:600px;width:100%;">
 <tr><td style="padding:0 0 24px;text-align:center;">

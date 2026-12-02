@@ -53,6 +53,28 @@ def first_add_dates(root: Path) -> dict:
     return dates
 
 
+def committed_article_dates(root: Path, name: str):
+    """Dates already committed for this article.
+
+    A one-commit checkout (site-qa uses fetch-depth 1) cannot see the commit
+    that added the file, so git log is not a publication date. The blob at
+    HEAD still has the date the page shipped with.
+    """
+    try:
+        result = subprocess.run(
+            ["git", "show", f"HEAD:articles/{name}"],
+            cwd=root,
+            capture_output=True,
+            text=True,
+            timeout=30,
+        )
+    except Exception:
+        return None, None
+    if result.returncode != 0:
+        return None, None
+    return existing_article_dates(result.stdout)
+
+
 def existing_article_dates(html: str):
     """Return (earliest datePublished, latest dateModified) already on the page."""
     published, modified = [], []
@@ -125,8 +147,9 @@ def enhance_article_schema(root: Path) -> int:
         # run rewrote datePublished daily across every article page, which reads as
         # manufactured freshness and contradicts the visible editorial dates.
         prior_published, prior_modified = existing_article_dates(html)
-        date_published = prior_published or added.get(f.name) or today
-        date_modified = prior_modified or date_published
+        committed_published, committed_modified = committed_article_dates(root, f.name)
+        date_published = prior_published or committed_published or added.get(f.name) or today
+        date_modified = prior_modified or committed_modified or date_published
         if date_modified < date_published:
             date_modified = date_published
 

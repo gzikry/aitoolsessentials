@@ -189,14 +189,26 @@ document.addEventListener('DOMContentLoaded',initCopy);
 def ensure_robots(root: Path) -> None:
     p = root / "robots.txt"
     text = p.read_text() if p.exists() else "User-agent: *\nAllow: /\n"
-    additions = [
+    # The RSS feed is still linked from pages. It is not a sitemap, and listing
+    # it here asked Google to treat every feed item as a URL to crawl.
+    feed_line = f"Sitemap: {DOMAIN}/feed.xml"
+    lines = [line for line in text.splitlines() if line.strip() != feed_line]
+    required = [
+        "Disallow: /admin/",
+        "Disallow: /checkout/",
+        "Disallow: /go/",
+        "Disallow: /marketing/",
+        "Disallow: /templates/",
+        "Disallow: /scripts/",
+        "Disallow: /data/",
         f"Sitemap: {DOMAIN}/sitemap.xml",
-        f"Sitemap: {DOMAIN}/feed.xml",
     ]
-    for line in additions:
-        if line not in text:
-            text = text.rstrip() + "\n" + line + "\n"
-    p.write_text(text)
+    for line in required:
+        if line not in lines:
+            lines.append(line)
+    updated = "\n".join(lines).rstrip() + "\n"
+    if updated != text:
+        p.write_text(updated)
 
 
 def postprocess_head_links(root: Path) -> None:
