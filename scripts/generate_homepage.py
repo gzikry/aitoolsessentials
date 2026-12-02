@@ -94,7 +94,26 @@ def body(root: Path) -> str:
         "<p>Send it through the free queue, which takes about 14 days, or pay $79 for the Verified fast lane "
         "and get a written decision in one working day. Paying never changes a score.</p>"
         '<p><a class="button" href="/founders/">See launch options</a> '
-        '<a href="/submit/">Use the free queue</a> \u00b7 <a href="/sponsor/" rel="nofollow">Sponsor the site</a></p>'
+        '<a href="/submit-tool.html">Submit a tool</a> · '
+        '<a href="/submit/">Use the free queue</a> · '
+        '<a href="/sponsor/" rel="nofollow">Sponsor the site</a></p>'
+        "</section>"
+        '<section class="home-section" aria-labelledby="home-start">'
+        '<h2 id="home-start">Start with a specific job</h2>'
+        '<ul class="home-cards">'
+        '<li><a href="/articles/best-ai-tools-for-agencies.html">AI tools for agencies</a></li>'
+        '<li><a href="/articles/best-ai-assistants.html">AI assistants</a></li>'
+        '<li><a href="/articles/best-ai-tools-for-nonprofits.html">AI tools for nonprofits</a></li>'
+        '<li><a href="/articles/best-free-ai-writing-tools.html">Free AI writing tools</a></li>'
+        '<li><a href="/articles/launch-ai-business-whop-blueprints.html">Launch an AI business</a></li>'
+        '<li><a href="/articles/zapier-vs-make-deep-comparison.html">Zapier vs Make</a></li>'
+        '<li><a href="/articles/best-ai-meeting-tools.html">AI meeting tools</a></li>'
+        '<li><a href="/articles/best-ai-tools-for-real-estate-agents.html">AI tools for real estate</a></li>'
+        '<li><a href="/workflows/property-manager-operations.html">Property manager workflow</a></li>'
+        '<li><a href="/tools/leonardo-ai/">Leonardo AI review</a></li>'
+        '<li><a href="/pricing-watch/">Pricing Watch</a></li>'
+        '<li><a href="/how-to/install-ollama-and-run-a-model.html">Install Ollama</a></li>'
+        "</ul>"
         "</section>"
         "</main>"
     )

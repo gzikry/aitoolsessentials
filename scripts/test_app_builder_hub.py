@@ -87,8 +87,10 @@ def main() -> None:
             except json.JSONDecodeError as exc:
                 errors.append(f"hub JSON-LD {exc}")
     sitemap = (REPO / "sitemap.xml").read_text(encoding="utf-8")
-    if "https://aitoolsessentials.com/compare/ai-app-builders/" not in sitemap:
-        errors.append("sitemap missing the app-builder hub")
+    if "https://aitoolsessentials.com/compare/ai-app-builders/" in sitemap:
+        errors.append("sitemap still lists the noindex app-builder calculator")
+    if 'name="robots" content="noindex' not in page:
+        errors.append("app-builder calculator should be noindex")
     for slug in ("v0", "replit-ai", "bolt-new", "lovable"):
         review = (REPO / "tools" / slug / "index.html").read_text(encoding="utf-8")
         if 'href="/compare/ai-app-builders/"' not in review:

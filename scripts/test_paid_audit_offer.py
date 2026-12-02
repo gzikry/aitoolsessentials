@@ -46,8 +46,8 @@ def main() -> None:
         html = path.read_text(errors="ignore")
         if "</html>" not in html.lower():
             errors.append(f"{rel} is truncated")
-        if 'name="robots" content="noindex' in html:
-            errors.append(f"{rel} is noindex — a purchasable offer must be indexable")
+        if 'name="robots" content="noindex,follow"' not in html:
+            errors.append(f"{rel} should be noindex,follow — it stays live but is outside the index allowlist")
         if 'rel="canonical"' not in html:
             errors.append(f"{rel} missing canonical")
 

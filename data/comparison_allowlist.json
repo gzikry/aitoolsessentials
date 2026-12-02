@@ -1,0 +1,27 @@
+{
+  "note": "Pairs the comparison generator may write. best-ai-tools.html is the shortlist page, not a versus pair. Pages not listed stay on disk, noindex, and off the hubs.",
+  "pairs": [
+    {"file": "adobe-firefly-vs-leonardo-ai.html", "tools": ["adobe-firefly", "leonardo-ai"]},
+    {"file": "best-ai-tools.html", "tools": []},
+    {"file": "chatgpt-vs-grok.html", "tools": ["chatgpt", "grok"]},
+    {"file": "copy-ai-vs-leonardo-ai.html", "tools": ["copy-ai", "leonardo-ai"]},
+    {"file": "cursor-vs-github-copilot.html", "tools": ["cursor", "github-copilot"]},
+    {"file": "dragon-copilot-vs-heidi-health.html", "tools": ["dragon-copilot", "heidi-health"]},
+    {"file": "gamma-vs-canva-ai.html", "tools": ["gamma", "canva-ai"]},
+    {"file": "gemini-vs-poe.html", "tools": ["gemini", "poe"]},
+    {"file": "grantable-vs-instrumentl.html", "tools": ["grantable", "instrumentl"]},
+    {"file": "heidi-health-vs-openevidence.html", "tools": ["heidi-health", "openevidence"]},
+    {"file": "landlord-studio-vs-tenantcloud.html", "tools": ["landlord-studio", "tenantcloud"]},
+    {"file": "lm-studio-vs-open-webui.html", "tools": ["lm-studio", "open-webui"]},
+    {"file": "midjourney-vs-ideogram.html", "tools": ["midjourney", "ideogram"]},
+    {"file": "notebooklm-vs-you-com.html", "tools": ["notebooklm", "you-com"]},
+    {"file": "notion-ai-vs-microsoft-copilot.html", "tools": ["notion-ai", "microsoft-copilot"]},
+    {"file": "ollama-vs-lm-studio.html", "tools": ["ollama", "lm-studio"]},
+    {"file": "ollama-vs-open-webui.html", "tools": ["ollama", "open-webui"]},
+    {"file": "perplexity-vs-gemini.html", "tools": ["perplexity", "gemini"]},
+    {"file": "perplexity-vs-notebooklm.html", "tools": ["perplexity", "notebooklm"]},
+    {"file": "perplexity-vs-you-com.html", "tools": ["perplexity", "you-com"]},
+    {"file": "v0-vs-lovable.html", "tools": ["v0", "lovable"]},
+    {"file": "zapier-vs-make-vs-n8n.html", "tools": ["zapier-ai", "make", "n8n"]}
+  ]
+}
