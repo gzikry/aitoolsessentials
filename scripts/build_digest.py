@@ -167,6 +167,9 @@ def refresh(o: dict, verified: dict, feed: set[str], today: str) -> dict:
     # once, the older one wrong. Only the poster's own stated cutoff survives the strip.
     prefix = re.sub(r"Page fetched today:.*?= \d+ days?\.", "", prefix)
     prefix = re.sub(r"PAGE-VERIFIED 20\d{2}-\d{2}-\d{2}:.*$", "", prefix)
+    # A dead row's prior verdict sits before RE-VERIFIED; without removing it, each
+    # subsequent run prepends another "DEAD ON THE PLATFORM" to the deadline.
+    prefix = re.sub(r"(?:DEAD ON THE PLATFORM\s*[—-]\s*)+$", "", prefix)
     prefix = " ".join(prefix.split()).strip() or "No cutoff stated."
     # A dead row's deadline field used to assert "HTTP 200, live=True" as typed text, whatever the
     # probe returned: on 2026-11-14 the mistral row had been `_page_live: False` in three consecutive
