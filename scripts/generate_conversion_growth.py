@@ -120,7 +120,20 @@ def generate_get_reviewed(root: Path) -> None:
 
 
 def generate_changelog(root: Path, tools: list[dict[str, Any]], today: str) -> None:
-    page = f'<!doctype html><html lang="en">{head("AIToolsEssentials Editorial Changelog", "Track major AIToolsEssentials updates: new tools, stack pages, growth utilities, pricing assets, review modules, and trust improvements.", DOMAIN+"/changelog/")}<body>{HEADER}<main><section class="scene scene-dark"><div style="max-width:920px;margin:0 auto;padding:86px 28px 68px;text-align:center"><p class="kicker light">Editorial changelog</p><h1>What changed on AIToolsEssentials.</h1><p class="subhead">A transparent log of major site, review, monetization, and utility updates.</p></div></section><section class="scene scene-light content-hub"><div class="article-shell"><div class="timeline"><article class="score-card"><span>{today}</span><h2>Viral utility expansion</h2><p>Added downloadable stack cards, individual stack pages, shortlist comparison, deals/free-trials hub, and review-page stack modules.</p></article><article class="score-card"><span>{today}</span><h2>Directory coverage</h2><p>{len(tools)} AI tools tracked with generated reviews, category pages, structured data, and sitemap coverage.</p></article><article class="score-card"><span>Ongoing</span><h2>Correction policy</h2><p>Readers and vendors can submit pricing, feature, and policy corrections. Submissions are verified before pages change.</p></article></div></div></section></main>{FOOTER}{scripts()}</body></html>'
+    out = root / "changelog" / "index.html"
+    out.parent.mkdir(exist_ok=True)
+    existing: list[str] = []
+    if out.is_file():
+        existing = re.findall(
+            r'<article class="score-card"><span>(\d{4}-\d{2}-\d{2})</span>',
+            out.read_text(encoding="utf-8"),
+        )
+    # Standing notes, not a daily edit. Reusing today's date moved lastmod on
+    # every maintenance run and failed the drift check the next calendar day.
+    note_date = existing[0] if existing else "2026-12-01"
+    coverage_date = existing[1] if len(existing) > 1 else note_date
+    del today
+    page = f'<!doctype html><html lang="en">{head("AIToolsEssentials Editorial Changelog", "Track major AIToolsEssentials updates: new tools, stack pages, growth utilities, pricing assets, review modules, and trust improvements.", DOMAIN+"/changelog/")}<body>{HEADER}<main><section class="scene scene-dark"><div style="max-width:920px;margin:0 auto;padding:86px 28px 68px;text-align:center"><p class="kicker light">Editorial changelog</p><h1>What changed on AIToolsEssentials.</h1><p class="subhead">A transparent log of major site, review, monetization, and utility updates.</p></div></section><section class="scene scene-light content-hub"><div class="article-shell"><div class="timeline"><article class="score-card"><span>{note_date}</span><h2>Viral utility expansion</h2><p>Added downloadable stack cards, individual stack pages, shortlist comparison, deals/free-trials hub, and review-page stack modules.</p></article><article class="score-card"><span>{coverage_date}</span><h2>Directory coverage</h2><p>{len(tools)} AI tools tracked with generated reviews, category pages, structured data, and sitemap coverage.</p></article><article class="score-card"><span>Ongoing</span><h2>Correction policy</h2><p>Readers and vendors can submit pricing, feature, and policy corrections. Submissions are verified before pages change.</p></article></div></div></section></main>{FOOTER}{scripts()}</body></html>'
     out = root / "changelog" / "index.html"
     out.parent.mkdir(exist_ok=True)
     out.write_text(page)
