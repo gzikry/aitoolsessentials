@@ -421,6 +421,11 @@ def main() -> None:
     for s in candidates:
         if s in existing:
             continue
+        # A keyword hit is not necessarily a sourcing request. Exclude explicitly reviewed
+        # opinion posts rather than manufacturing an opportunity from a non-request.
+        if s in (notes.get("not_requests") or []):
+            print(f"  - {s}: reviewed; not a journalist sourcing request")
+            continue
         _rec = verified.get(s) or {}
         if _rec.get("live") is False:
             # Measured dead before it was ever tracked. On 2026-11-05 Sourcee began serving 404 for
