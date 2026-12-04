@@ -1,4 +1,4 @@
-# AIToolsEssentials Premium - Whop Upload Pack - OCTOBER (2026-12-03)
+# AIToolsEssentials Premium - Whop Upload Pack - OCTOBER (2026-12-04)
 
 Prepared ahead so the next monthly drop is upload-ready. Create these as Whop posts when October begins; attach CSVs from admin/whop-premium/files/.
 
