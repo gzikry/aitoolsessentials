@@ -453,7 +453,8 @@ def main() -> None:
             "url": SITE + s, "slug": s, "query_text": core(s)[:900],
             "journalist_publication": spec.get("who") or "Not named on the page.",
             "category": spec.get("category") or "AI / Unclassified",
-            "deadline": _dl(s),
+            "deadline": (spec.get("deadline", "").strip() + " " +
+                         (_dl(s).replace("No cutoff stated. ", "", 1) if spec.get("deadline") else _dl(s))).strip(),
             "contact_method": (spec.get("contact") or "") + " " + contact_evidence(s),
             "relevance": spec.get("relevance") or "low",
             "relevance_notes": spec.get("notes") or "",
