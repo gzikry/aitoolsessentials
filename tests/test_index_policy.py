@@ -2,6 +2,7 @@
 """Sitemap stays inside the allowlist, and allowlisted pages stay indexable."""
 from __future__ import annotations
 
+import json
 import re
 import sys
 from pathlib import Path
@@ -13,7 +14,10 @@ sys.path.insert(0, str(ROOT / "scripts"))
 from index_allowlist import allowlist_paths, allowlist_urls  # noqa: E402
 from site_scope import is_public_rel  # noqa: E402
 
-MAX_INDEXABLE = 250
+# The cap exists to stop generated comparison/effect pages flooding the index, not
+# to hold back reviews. Every catalogue review is now allowlisted, so the ceiling
+# tracks the catalogue plus the curated page set.
+MAX_INDEXABLE = 340
 REQUIRED = (
     "https://aitoolsessentials.com/founders/",
     "https://aitoolsessentials.com/sponsor/",
@@ -36,7 +40,15 @@ def main() -> int:
     for url in REQUIRED:
         if url not in urls:
             errors.append(f"allowlist missing {url}")
+    # Every published review must be indexable: a noindexed review cannot earn a
+    # visitor, and the catalogue is the part of the site vendors link to.
+    catalogue = json.loads((ROOT / "data" / "tools.json").read_text(encoding="utf-8"))
+    for row in catalogue:
+        url = f"https://aitoolsessentials.com/tools/{row['slug']}/"
+        if url not in urls:
+            errors.append(f"tool review is not allowlisted: {url}")
     sitemap = (ROOT / "sitemap.xml").read_text(encoding="utf-8")
+
     locs = re.findall(r"<loc>([^<]+)</loc>", sitemap)
     if len(locs) > MAX_INDEXABLE:
         errors.append(f"sitemap has {len(locs)} URLs, over {MAX_INDEXABLE}")

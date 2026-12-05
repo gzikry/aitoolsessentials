@@ -649,6 +649,8 @@ print('Plain copy:', _plain_copy(root))
 # Generators stamp today's date into "Updated" lines and dateModified even when
 # the review text did not change. Put those bytes back, then write lastmod from
 # the content-date store and tell IndexNow only about allowlisted URLs that moved.
+from sync_index_allowlist import sync as _sync_index_allowlist
+print('Index allowlist sync:', _sync_index_allowlist(root))
 from apply_index_policy import apply as _apply_index_policy
 print('Index policy:', _apply_index_policy(root))
 from asset_rev import stamp_tree as _stamp_after_policy
