@@ -9296,5 +9296,68 @@
     "hands_on_status": "not_tested",
     "hands_on_priority": "standard",
     "rating_rationale": "Job fit 4.2/5: the documented workflow and public 3D examples suit beginner prototyping, but a complete generation/export was not tested. Transparency 3.8/5: named individual operator, PRC governing law, public prices, refund terms and model suppliers are disclosed; project/prompt and upstream retention remains unspecific. Overall 4.0/5 from source review, not hands-on testing."
+  },
+  {
+    "slug": "menlo-insurance-mcp",
+    "name": "Menlo Insurance MCP",
+    "category": "Automation",
+    "best_for": "US insurance shoppers who want to work on a Menlo quote inside ChatGPT, Claude or another MCP client while keeping final coverage and purchase decisions with a licensed broker.",
+    "price": "MCP connector: no separate listed integration fee; Menlo says it charges no broker fee for ordinary placements and is paid a carrier commission built into the insurance premium. Any placement requiring a broker fee is disclosed in writing before binding. Policy premiums vary by risk, carrier and underwriting; no fixed software subscription or public premium price list. Checked 2026-12-05.",
+    "rating": 4.1,
+    "official": "https://www.menloinsurance.com/ai-assistants",
+    "summary": "Menlo Insurance Services, the licensed name used by Opero Labs Inc., offers a remote MCP connector for insurance product discovery, authorized quote applications, status and quote review in compatible AI assistants. Menlo says buying or binding a policy happens separately. The public connector and policy pages were inspected, but no personal quote, sign-in, carrier price or binding flow was tested.",
+    "use_cases": [
+      "Browse Menlo insurance products from a compatible MCP client",
+      "Answer supported application questions on one authorized quote in an AI assistant",
+      "Check quote status and available carrier terms before a separate broker-reviewed purchase"
+    ],
+    "pros": [
+      "Official setup instructions and direct ChatGPT/Claude links plus a remote MCP URL for other clients",
+      "Privacy policy explains one-quote authorization, up-to-seven-day connection expiry, revocation and limits on sensitive information shared with assistants",
+      "Terms name Opero Labs Inc. doing business as Menlo Insurance Services and California governing law; a state-license list is published",
+      "No separate software subscription is advertised; broker commission and any exceptional broker fee are explained before binding"
+    ],
+    "cons": [
+      "No quote, OAuth authorization, policy transaction or MCP call was independently exercised; public endpoint metadata alone does not prove every tool works",
+      "Insurance premiums are individualized, with no fixed price to compare before underwriting; availability depends on line and state",
+      "A compatible AI assistant may retain the conversation under its own policy even after Menlo authorization is revoked; the privacy policy gives no fixed retention period for underlying insurance records",
+      "Sensitive identifiers, banking and medical details must stay on Menlo’s site, and an assistant cannot bind or pay for coverage",
+      "The broker has a commercial incentive through carrier commissions; compare coverage terms and exclusions, not just the price shown in chat"
+    ],
+    "key_features": [
+      "Remote Streamable HTTP MCP endpoint at www.menloinsurance.com/mcp",
+      "ChatGPT and Claude connection links plus configuration instructions for other clients",
+      "Public product discovery and consent-scoped quote workflow",
+      "Broker review before carrier contact for applications initiated in other assistants",
+      "One-quote OAuth authorization and explicit quote submission consent"
+    ],
+    "faq": [
+      [
+        "Is this an AI model or an insurance broker integration?",
+        "It is a Menlo-hosted MCP connector to compatible AI assistants, not a standalone model. The AI assistant supplies the conversational model; Menlo supplies insurance workflows and broker review."
+      ],
+      [
+        "Can an assistant buy or bind a policy?",
+        "No. Menlo says the assistant can help with an application and review quotes, but purchase and binding happen separately."
+      ],
+      [
+        "What does the connector cost?",
+        "Menlo publishes no separate connector subscription price. The brokerage says it is paid by carrier commission included in the policy premium and discloses any exceptional broker fee in writing before binding. Actual premiums depend on underwriting."
+      ],
+      [
+        "Who operates Menlo Insurance Services?",
+        "Its site identifies Opero Labs Inc. as the licensed entity trading as Menlo Insurance Services and publishes a state-by-state license list. This review did not independently confirm each license in a regulator database."
+      ]
+    ],
+    "trial_checklist": [
+      "Browse the public product list without connecting a quote, and confirm your line of coverage is offered in your state",
+      "Review the exact assistant permissions and select only the quote you intend to share; test revocation afterward",
+      "Keep Social Security numbers, medical information and financial account details on Menlo’s website, never in the assistant chat",
+      "Request actual carrier quotes and compare exclusions, limits, deductibles and any broker fee before agreeing to a policy",
+      "Confirm the carrier’s effective date and binding paperwork outside chat before assuming coverage exists"
+    ],
+    "hands_on_status": "not_tested",
+    "hands_on_priority": "standard",
+    "rating_rationale": "Job fit 4.3/5: official connector instructions, live OAuth metadata and a narrowly defined quote workflow fit a real insurance-shopping task, but no quote was run. Transparency 4.0/5: corporate operator, California law, brokerage commission and assistant data-sharing/consent limits are disclosed; policy premiums are individualized and assistant-side retention is outside Menlo’s control. Overall 4.1/5 from source review, not hands-on testing."
   }
 ]

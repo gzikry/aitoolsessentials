@@ -2,7 +2,7 @@
   "site": "AIToolsEssentials",
   "domain": "https://aitoolsessentials.com",
   "generated": "2026-12-05",
-  "tools_count": 142,
+  "tools_count": 143,
   "core_pages": [
     {
       "title": "Stack Builder",
@@ -1029,6 +1029,13 @@
       "category": "Development",
       "price": "Free: 50 non-expiring signup credits; from the following week 50 free credits weekly (expire weekly), Light detail, two cloud games. Lite $9.99/month for 500 credits and Medium detail; Pro $21.99/month for 1,500 and High; Max $39.99/month for 3,500 and Ultra; Ultra+ $200/month for 20,000 and Ultra. Monthly plan credits expire at period end. One-time packs: $10/400, $25/1,100, $50/2,400, $100/5,000 credits; purchased credits do not expire. Seven-day refund on wholly unused purchases, subject to statutory rights. USD; checked 2026-12-01.",
       "url": "https://aitoolsessentials.com/tools/ai-game-makers/"
+    },
+    {
+      "name": "Menlo Insurance MCP",
+      "slug": "menlo-insurance-mcp",
+      "category": "Automation",
+      "price": "MCP connector: no separate listed integration fee; Menlo says it charges no broker fee for ordinary placements and is paid a carrier commission built into the insurance premium. Any placement requiring a broker fee is disclosed in writing before binding. Policy premiums vary by risk, carrier and underwriting; no fixed software subscription or public premium price list. Checked 2026-12-05.",
+      "url": "https://aitoolsessentials.com/tools/menlo-insurance-mcp/"
     }
   ],
   "editorial_note": "AIToolsEssentials separates editorial scoring from affiliate and sponsor relationships."

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01",
+  "generated_at": "2026-12-05",
   "policy": "Normalized Stack Audit contract generated from data/tools.json and data/tool_sources.json. Numeric spend is never invented. Missing price or capability yields Review. Affiliate and sponsor flags are disclosure-only and never change score, inclusion, or recommendations. The viral.js $20/$35 heuristic is not used.",
   "rules": {
     "version": 1,
@@ -3519,6 +3519,30 @@
       "suggested_use_cases": [
         "writing",
         "coding",
+        "data"
+      ],
+      "capability_confidence": "keyword",
+      "capabilities_known": true,
+      "affiliate_status": null,
+      "affiliate": false,
+      "sponsored": false
+    },
+    {
+      "slug": "menlo-insurance-mcp",
+      "name": "Menlo Insurance MCP",
+      "category": "Automation",
+      "official_url": "https://www.menloinsurance.com/ai-assistants",
+      "review_url": "/tools/menlo-insurance-mcp/",
+      "price_label": "MCP connector: no separate listed integration fee; Menlo says it charges no broker fee for ordinary placements and is paid a carrier commission built into the insurance premium. Any placement requiring a broker fee is disclosed in writing before binding. Policy premiums vary by risk, carrier and underwriting; no fixed software subscription or public premium price list. Checked 2026-12-05.",
+      "pricing_summary": "MCP connector: no separate listed integration fee; Menlo says it charges no broker fee for ordinary placements and is paid a carrier commission built into the insurance premium. Any placement requiring a broker fee is disclosed in writing before binding. Policy premiums vary by risk, carrier and underwriting; no fixed software subscription or public premium price list. Checked 2026-12-05.",
+      "pricing_url": "https://www.menloinsurance.com/ai-assistants",
+      "pricing_checked_date": "2026-12-05",
+      "price_confidence": "official_summary",
+      "numeric_list_price_usd": null,
+      "promotion_mentioned": false,
+      "suggested_use_cases": [
+        "coding",
+        "automation",
         "data"
       ],
       "capability_confidence": "keyword",

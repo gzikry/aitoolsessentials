@@ -2654,5 +2654,26 @@
     "status": "not_started",
     "next_action": "Email vendor about affiliate/partner terms separately; do not use a link until terms are verified.",
     "notes": "No affiliate program or tracking URL verified; editorial coverage is independent."
+  },
+  {
+    "tool_slug": "menlo-insurance-mcp",
+    "tool_name": "Menlo Insurance MCP",
+    "priority": "low",
+    "category": "Automation",
+    "recommended_networks_to_check": [
+      "Direct vendor partnership"
+    ],
+    "search_queries": [
+      "Menlo Insurance Services MCP affiliate partner program"
+    ],
+    "target_pages": [
+      "/tools/menlo-insurance-mcp/"
+    ],
+    "best_audiences": [
+      "US business owners exploring AI-assisted insurance quote workflows"
+    ],
+    "status": "not_started",
+    "next_action": "Email vendor about affiliate/partner terms separately; never treat a commercial relationship as editorial endorsement.",
+    "notes": "No verified affiliate program or tracking URL. Insurance referral arrangements may have regulatory restrictions; obtain terms and review compliance before any wiring."
   }
 ]

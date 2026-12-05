@@ -1283,6 +1283,15 @@
       "public_href": "/go/ai-game-makers/",
       "partner": false
     },
+    "menlo-insurance-mcp": {
+      "name": "Menlo Insurance MCP",
+      "slug": "menlo-insurance-mcp",
+      "official": "https://www.menloinsurance.com/ai-assistants",
+      "destination": "https://www.menloinsurance.com/ai-assistants?utm_source=aitoolsessentials&utm_medium=calculator&utm_campaign=keep_test_cut",
+      "affiliate_url": "",
+      "public_href": "/go/menlo-insurance-mcp/",
+      "partner": false
+    },
     "windsurf": {
       "name": "Windsurf",
       "slug": "windsurf",

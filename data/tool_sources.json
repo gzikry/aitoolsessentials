@@ -1908,6 +1908,16 @@
       "privacy_url": "https://aigamemakers.com/privacy-policy",
       "rights_url": "https://aigamemakers.com/terms-of-service",
       "verification_notes": "Submitted via form by vendor; editorial entry written independently. Fetched homepage, pricing, About, Privacy, Terms and Refund Policy, inspected rendered plan buttons and public example page on 2026-12-01 PST. Operator Liao Jiawei and PRC law named in Terms; OpenAI/Google and Waffo Pancake disclosed. No account, game generation, exported file, checkout or upstream retention independently tested."
+    },
+    {
+      "slug": "menlo-insurance-mcp",
+      "pricing_checked_date": "2026-12-05",
+      "pricing_summary": "MCP connector: no separate listed integration fee; Menlo says it charges no broker fee for ordinary placements and is paid a carrier commission built into the insurance premium. Any placement requiring a broker fee is disclosed in writing before binding. Policy premiums vary by risk, carrier and underwriting; no fixed software subscription or public premium price list. Checked 2026-12-05.",
+      "pricing_url": "https://www.menloinsurance.com/ai-assistants",
+      "docs_url": "https://www.menloinsurance.com/ai-assistants",
+      "privacy_url": "https://www.menloinsurance.com/privacy",
+      "rights_url": "https://www.menloinsurance.com/terms",
+      "verification_notes": "Submitted via form by vendor; editorial entry written independently. Official homepage, MCP instructions, privacy, terms, licenses and OAuth resource metadata checked 2026-12-05. No fixed insurance premium or connector subscription published. No OAuth sign-in, customer quote, purchase, carrier terms or independent regulator license query completed."
     }
   ]
 }
