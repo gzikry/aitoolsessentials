@@ -2,7 +2,7 @@
   "site": "AIToolsEssentials",
   "domain": "https://aitoolsessentials.com",
   "generated": "2026-12-05",
-  "tools_count": 143,
+  "tools_count": 144,
   "core_pages": [
     {
       "title": "Stack Builder",
@@ -1036,6 +1036,13 @@
       "category": "Automation",
       "price": "MCP connector: no separate listed integration fee; Menlo says it charges no broker fee for ordinary placements and is paid a carrier commission built into the insurance premium. Any placement requiring a broker fee is disclosed in writing before binding. Policy premiums vary by risk, carrier and underwriting; no fixed software subscription or public premium price list. Checked 2026-12-05.",
       "url": "https://aitoolsessentials.com/tools/menlo-insurance-mcp/"
+    },
+    {
+      "name": "HOL Guard",
+      "slug": "hol-guard",
+      "category": "AI Agents",
+      "price": "Free forever for local protection (open source, Apache-2.0; no account). Guard Cloud: Solo $4.99/month or $4.17/month billed annually; Pro $15/month or $12/month billed annually; Team $30/seat/month or $24/seat/month billed annually ('2 months free' annual view). Enterprise by security review. Checked 2026-12-05.",
+      "url": "https://aitoolsessentials.com/tools/hol-guard/"
     }
   ],
   "editorial_note": "AIToolsEssentials separates editorial scoring from affiliate and sponsor relationships."

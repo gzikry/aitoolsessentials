@@ -1292,6 +1292,15 @@
       "public_href": "/go/menlo-insurance-mcp/",
       "partner": false
     },
+    "hol-guard": {
+      "name": "HOL Guard",
+      "slug": "hol-guard",
+      "official": "https://hol.org/guard",
+      "destination": "https://hol.org/guard?utm_source=aitoolsessentials&utm_medium=calculator&utm_campaign=keep_test_cut",
+      "affiliate_url": "",
+      "public_href": "/go/hol-guard/",
+      "partner": false
+    },
     "windsurf": {
       "name": "Windsurf",
       "slug": "windsurf",

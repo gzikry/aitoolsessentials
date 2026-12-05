@@ -2675,5 +2675,28 @@
     "status": "not_started",
     "next_action": "Email vendor about affiliate/partner terms separately; never treat a commercial relationship as editorial endorsement.",
     "notes": "No verified affiliate program or tracking URL. Insurance referral arrangements may have regulatory restrictions; obtain terms and review compliance before any wiring."
+  },
+  {
+    "tool_slug": "hol-guard",
+    "tool_name": "HOL Guard",
+    "priority": "low",
+    "category": "AI Agents",
+    "recommended_networks_to_check": [
+      "HOL Guard affiliate program (direct)"
+    ],
+    "search_queries": [
+      "HOL Guard affiliate program terms",
+      "AI agent security tool affiliate"
+    ],
+    "target_pages": [
+      "/tools/hol-guard/"
+    ],
+    "best_audiences": [
+      "Developers running coding agents",
+      "Small teams standardizing agent permissions"
+    ],
+    "status": "not_started",
+    "next_action": "Affiliate program is published (25% for 12 months, 120-day attribution, $100 minimum via Stripe Connect) but applying needs a HOL account sign-in, which is George's lane. Apply, then wire only the issued tracking link.",
+    "notes": "No tracking URL exists yet; do not invent one. Commission is on net subscription revenue and free-tier users never convert, so value depends on paid Cloud referrals."
   }
 ]

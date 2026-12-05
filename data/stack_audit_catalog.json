@@ -3550,6 +3550,31 @@
       "affiliate_status": null,
       "affiliate": false,
       "sponsored": false
+    },
+    {
+      "slug": "hol-guard",
+      "name": "HOL Guard",
+      "category": "AI Agents",
+      "official_url": "https://hol.org/guard",
+      "review_url": "/tools/hol-guard/",
+      "price_label": "Free forever for local protection (open source, Apache-2.0; no account). Guard Cloud: Solo $4.99/month or $4.17/month billed annually; Pro $15/month or $12/month billed annually; Team $30/seat/month or $24/seat/month billed annually ('2 months free' annual view). Enterprise by security review. Checked 2026-12-05.",
+      "pricing_summary": "Local Guard is free forever and open source. Guard Cloud renders Solo $4.99/mo ($4.17/mo billed annually), Pro $15/mo ($12/mo billed annually), Team $30/seat/mo ($24/seat/mo billed annually), with annual billing advertised as two months free; Enterprise is a scoped review. Checked 2026-12-05.",
+      "pricing_url": "https://hol.org/guard/pricing",
+      "pricing_checked_date": "2026-12-05",
+      "price_confidence": "official_summary",
+      "numeric_list_price_usd": null,
+      "promotion_mentioned": false,
+      "suggested_use_cases": [
+        "coding",
+        "automation",
+        "email",
+        "local"
+      ],
+      "capability_confidence": "keyword",
+      "capabilities_known": true,
+      "affiliate_status": null,
+      "affiliate": false,
+      "sponsored": false
     }
   ]
 }
