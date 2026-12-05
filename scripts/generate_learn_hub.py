@@ -70,6 +70,8 @@ LEARN = [
     ('content-repurposing-workflow.html', 'Repurposing one long asset into a week of content', 'A five-step workflow from one recording or article to a week of posts — extraction by hand, a claim-by-claim review, and a send a person keeps.'),
     ('ai-client-deliverable-handoff-workflow.html', 'Handing off an AI-assisted client deliverable', 'Scope, source register, rights check, and human approval before a client-facing send.'),
     ('can-you-trust-ai-citations.html', 'Can you trust AI-generated citations?', 'Open each source and verify the passage, date, and scope before citing an AI answer.'),
+    ('best-ai-tools-for-operations-managers.html', 'Best AI tools for operations managers', 'Choose routing, records, reporting, and follow-up around an accountable system of record.'),
+    ('ai-meeting-decision-action-register.html', 'Turning AI meeting notes into a decision and action register', 'Separate candidate decisions from approved commitments, with source passages and named owners.'),
 ]
 
 HEADER = '<header class="global-nav"><a class="brand" href="/"><span class="brand-glyph">ATE</span><span>AIToolsEssentials</span></a><nav class="nav-links"><a href="../tools/index.html">Tools</a><a href="../comparisons/best-ai-tools.html">Best AI tools</a><a href="../categories/index.html">Categories</a><a href="../articles/index.html">Guides</a><a href="../benchmarks/">Benchmarks</a>\n</nav><a class="nav-cta" href="../legal/affiliate-disclosure.html">Disclosure</a></header>'

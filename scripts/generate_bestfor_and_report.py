@@ -157,6 +157,14 @@ ROLES = [
       ("copy-ai", "Repeatable marketing workflows without one-off prompts"),
       ("chatgpt", "Captions, calendars, and reply drafts from your own past posts")],
      "articles/best-ai-tools-for-social-media-managers.html"),
+    ("operations-managers", "Operations managers", "Request routing, structured records, operational reporting, and decision follow-up around the system of record.",
+     [("zapier-ai", "Routing requests between existing apps with a review step"),
+      ("make", "Branching workflows and visible exception paths"),
+      ("n8n", "Technical workflow control with maintenance ownership"),
+      ("airtable-ai", "Classifying and summarizing structured operational records"),
+      ("rows", "Connected spreadsheet reporting with source checks"),
+      ("fathom", "Draft meeting notes requiring human decision approval")],
+     "articles/best-ai-tools-for-operations-managers.html"),
 ]
 
 

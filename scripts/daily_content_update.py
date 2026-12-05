@@ -660,6 +660,9 @@ print(f'Restored freshness stamps on {stabilize_freshness(root)} files')
 
 from revenue_surfaces import apply as _revenue_surfaces
 print('Revenue surfaces:', _revenue_surfaces(root))
+# Last page/asset pass must happen after all page-writing generators. In particular,
+# viral.js can change during generation; its earlier stamped links then go stale.
+print(f'Stamped final asset hashes on {_stamp_after_policy(root)} pages')
 
 from generate_search_index import main as _build_search_index  # noqa: E402
 if _build_search_index() != 0:
