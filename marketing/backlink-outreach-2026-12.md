@@ -35,3 +35,12 @@ or not money is mentioned.
 The URL in their pitch, `/comparisons/runway-vs-pika.html`, is a meta-refresh stub; the live page
 is `/articles/runway-vs-pika-deep-comparison.html`. Told them so any future citation points at
 something a reader can actually open.
+
+## Thread closed 2026-12-05
+
+Umar replied 21:34 PT, subject "Re: your Runway vs Pika breakdown": accepted the policy, made no
+counter-ask, and said that if FlowJam publishes original Runway or Pika test data meeting our
+methodology he will send it with no link back expected. Nothing to decide and nothing to answer —
+a closing courtesy is not a request, so no reply was sent and the thread stays closed. If data
+does arrive, judge it against `legal/editorial-methodology.html` on merit alone; the no-swap rule
+still applies, and a FlowJam AI *product* would enter through `submit-tool.html` like any other.
