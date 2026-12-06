@@ -9424,5 +9424,210 @@
     "hands_on_status": "not_tested",
     "hands_on_priority": "standard",
     "rating_rationale": "Job fit 4.4/5: covers the exact surfaces a coding agent touches (shell, files, packages, MCP tools), supports 17 harnesses including Hermes and OpenClaw, and enforces policy locally without an account, though this review did not install or run it. Transparency 4.0/5: the operator is a named LLC with a published address, governing law, dated terms and privacy policy, a full subprocessor table with countries and a retention schedule; deductions for an unnamed arbitration venue, no no-training statement for workspace content, and a self-published benchmark rather than independent evaluation. Overall 4.2/5 from source review, not hands-on testing."
+  },
+  {
+    "slug": "timedsubs",
+    "name": "TimedSubs",
+    "category": "Audio & Video",
+    "best_for": "Subtitle work where an approved script must stay word-for-word: turning a finished script plus its voiceover into aligned SRT/VTT/ASS files, or translating an existing subtitle file without moving its timestamps",
+    "price": "Free: one-time 15 timing minutes and no card, with downloads free up to 5-minute files. Creator $24/month or $12/month billed annually ($144/year); Studio $59/month or $29.50/month billed annually ($354/year); pay-as-you-go pack $6 for 60 timing minutes; translation pack $3 for 100 translated minutes. Checked 2026-12-06.",
+    "rating": 4.0,
+    "official": "https://timedsubs.com/en",
+    "summary": "TimedSubs is a script-first subtitle workbench: you paste the script you have already signed off, add the matching voiceover, and it aligns timing to that exact wording instead of transcribing speech and rewriting it. It also translates existing SRT, VTT or ASS files with timestamps held in place, surfaces the problems that break an upload (overlaps, invalid timestamps, reading speed, line length) before download, and exports SRT, VTT, SBV, ASS, timecoded TXT, JSON or ZIP. Around twenty single-purpose converters and checkers run free in the browser and never upload the file.",
+    "use_cases": [
+      "Turning an approved script and its voiceover into a delivery-ready subtitle file without speech recognition rewriting names, numbers or legal wording",
+      "Translating an existing SRT/VTT/ASS into up to 109 languages while keeping the original timestamps",
+      "Running pre-delivery QA on timing, reading speed and line length before handing a file to a client or platform",
+      "Holding product names and terminology steady across languages with glossary term protection",
+      "Quick format conversions and subtitle checks on files you would rather not upload"
+    ],
+    "pros": [
+      "The script stays authoritative: the vendor states plainly that uploaded text is not rewritten and that speech recognition is used only for timing checks and mismatch flags",
+      "The free tier is real work, not a teaser: 15 timing minutes without a card, downloads free on files up to five minutes, plus a full set of browser-local converters and checkers",
+      "Pricing separates what each tier buys in concrete units (timing minutes, translation minutes, languages, glossary entries, projects, project size) rather than adjectives",
+      "A published refund page with stated conditions, and one-time packs whose minutes do not expire",
+      "The Chrome converter processes files in memory on the device and requests no permissions, which is a genuine privacy advantage over upload-based converters"
+    ],
+    "cons": [
+      "No legal entity, postal address or governing-law clause appears on any page, and the Terms contain no jurisdiction or venue sentence, so a buyer sending unreleased client media cannot tell who the contracting party is",
+      "Privacy names Runpod and Deepgram as the processors that receive audio, but names no payment provider and says only that 'external services may retain request records under their own agreements', with no model-training statement",
+      "The workflow depends on the voiceover matching the script; where narration deviates, timing has to be repaired by hand and the quality checks flag rather than fix it",
+      "API access is a private beta limited to Studio and Agency subscriptions, so automation is not available on the entry tiers",
+      "Anonymous trials keep original media for preview until the result is claimed, which is worth knowing before pasting a client's unreleased audio"
+    ],
+    "key_features": [
+      "Script + audio alignment that keeps the submitted wording and adds timing",
+      "Subtitle-file translation with fixed timestamps, 12 'precision' and 97 standard languages",
+      "Pre-export checks for overlaps, invalid timestamps, negative durations, line length and reading speed",
+      "Glossary term protection (1 set / 50 entries on Creator, 5 sets / 500 entries on Studio)",
+      "Exports SRT, VTT, SBV, ASS, timecoded TXT, JSON and ZIP",
+      "Free browser-local tools: subtitle converter, SRT/VTT/ASS/TXT/CSV/SMI/TTML/SUB/LRC conversions, subtitle checker, SRT time shifter, dubbing pacing checker",
+      "Chrome extension that converts locally with no upload, no account and no analytics",
+      "Private-beta API for Studio and Agency plans covering uploads, processing, exports, usage and webhooks"
+    ],
+    "faq": [
+      [
+        "Will TimedSubs rewrite my script?",
+        "No. The vendor states that the uploaded script stays authoritative and is not rewritten; speech recognition is used for timing checks and to flag places where the audio may not match the script."
+      ],
+      [
+        "How much does it cost after the free trial?",
+        "The one-time pack is $6 for 60 timing minutes, Creator is $24/month or $12/month billed annually ($144/year), and Studio is $59/month or $29.50/month billed annually. Translation of existing files can be bought separately at $3 per 100 translated minutes. Checked 2026-12-06."
+      ],
+      [
+        "Does it translate subtitles without breaking the timing?",
+        "Yes, it translates existing SRT/VTT/ASS files with timestamps held in place and reports what it could not keep. The vendor publishes a worked example with 370 lines and zero timestamp changes."
+      ],
+      [
+        "Who operates TimedSubs?",
+        "The site's structured data names a founder, Yana Li, and links her public profiles, but no company, registered address or governing law is published on any page. That is recorded here as an open question rather than resolved."
+      ]
+    ],
+    "trial_checklist": [
+      "Take a real approved script and its voiceover, run the free 15-minute trial, and compare the timed output word-for-word against your script before paying",
+      "Check what the QA panel flags on a deliberately difficult file (overlapping cues, a 45-character line, a 30 cps line) and decide whether you would ship the file it produces",
+      "Translate one existing SRT into your main second language and verify timestamps are byte-identical to the source",
+      "Confirm the export formats your delivery pipeline needs (SBV for some editors, ASS for styling) actually open in those tools",
+      "Before uploading client material, note the retention terms for anonymous trials and check the refund conditions on the one-time pack"
+    ],
+    "hands_on_status": "not_tested",
+    "hands_on_priority": "medium",
+    "rating_rationale": "Job fit 4.3: script-first timing is a specific, well-documented job and the free tier lets a buyer test it on real work. Transparency brings it to 4.0: the pages are unusually specific about what each tier buys and what the checks do, but the absence of any named contracting party, address or governing law, and a privacy policy that does not name the payment provider or state a training position, are unresolved for a tool that receives unreleased client media."
+  },
+  {
+    "slug": "sonicert",
+    "name": "Sonicert",
+    "category": "Audio & Video",
+    "best_for": "Screening a track for signs of AI generation before a playlist, label signing or contest decision, with a free unlimited single-track check and a published record of where the detector fails",
+    "price": "Free: unlimited single-track checks, no account. Starter $4.90 for 60 batch credits; Pro $9.90 for 240 batch credits; credits valid 12 months with no auto-renew, one credit per successfully processed track, first 300 seconds of each track analysed, checkout via Waffo. Checked 2026-12-06.",
+    "rating": 4.0,
+    "official": "https://sonicert.com/",
+    "summary": "Sonicert is an AI-music detector: upload an MP3, WAV, M4A, FLAC, OGG or AAC file, or paste a public Suno song link or direct audio URL, and it returns an AI-likelihood score with an uncalibrated confidence indicator and the spectral signals behind it, or an inconclusive result when the evidence is weak. Single checks are free and unlimited with no signup; the paid tiers buy a batch workflow (resumable multi-track screening, per-item retry, CSV export) rather than a better model. It publishes its test files, per-track results and failure cases, and states that its scores are uncalibrated screening signals rather than proof of authorship.",
+    "use_cases": [
+      "Filtering AI-generated submissions out of a playlist or contest pile before listening closely",
+      "Sanity-checking a demo or catalogue track before signing or licensing",
+      "Giving a label, curator or jury a consistent, documentable screening step",
+      "Checking whether a specific track is Suno or Udio output using the generator-specific pages",
+      "Screening many tracks in a resumable batch with a CSV record of results"
+    ],
+    "pros": [
+      "Free tier is the actual product, not a demo: unlimited single checks, the same engine and scope for everyone, no account and no card",
+      "Audio handling is stated concretely and generously: analysed in place, transfer copy deleted after processing, stray copies capped by a 24-hour bucket lifecycle rule, batch metadata at most 30 days, never used for training, self-hosted cookieless analytics",
+      "The vendor publishes its own failures: a 76-file development replay (68 determinate, 8 inconclusive) and a 72-file generator challenge in which 22 tracks came back false-human, alongside the methodology",
+      "It is explicit that the score does not identify which generator made a track and that 'inconclusive' is a real outcome, which is more honest than a confident percentage on every file",
+      "Batch credits are returned for failed, unsupported or cancelled items and for the uncertain band, and re-scanning the same file does not consume a new credit"
+    ],
+    "cons": [
+      "The score is heuristic and uncalibrated; the vendor's own challenge produced 22 false-human results in 72 files, so it cannot settle a dispute on its own",
+      "No legal entity, postal address or governing-law clause appears on any page, and the Terms contain no jurisdiction or venue sentence",
+      "The privacy policy describes the audio pipeline in detail but never mentions payments or names the payment processor (checkout runs through Waffo, which appears only on the pricing page)",
+      "Only the first 300 seconds of a track are analysed, and YouTube links, playlists, live streams and Spotify links are not accepted",
+      "Bulk API access for labels and platforms is described as in evaluation, so there is no published integration route yet"
+    ],
+    "key_features": [
+      "AI-likelihood score with an uncalibrated confidence indicator and plain-language signals",
+      "Inconclusive verdict instead of a forced percentage when spectral evidence is weak",
+      "Generator-specific pages for Suno, Udio, YuE2 and AI vocal detection",
+      "Batch screening with resumable runs, per-item retry and CSV export",
+      "Declared Content Credentials surfaced separately from the acoustic score",
+      "Published methodology, per-track test results and failure cases",
+      "Optional account with private scan history via Google sign-in or email and password"
+    ],
+    "faq": [
+      [
+        "Is Sonicert really free?",
+        "Yes for single-track checks: unlimited, no account, no card, same engine and scope for everyone. Paid packs ($4.90 for 60 credits, $9.90 for 240) buy the batch workflow with resumable screening, per-item retry and CSV export."
+      ],
+      [
+        "How accurate is it?",
+        "The vendor describes the score as an uncalibrated screening signal. Its published 76-file development replay produced 68 determinate and 8 inconclusive results, and a separate 72-file generator challenge produced 22 false-human results. It does not identify which generator made a track."
+      ],
+      [
+        "What happens to my uploads?",
+        "Audio is analysed in place and the transfer copy deleted after processing, with a 24-hour cap on stray copies and at most 30 days of batch metadata. The vendor states uploads are never used for training, never added to a library and never sold."
+      ],
+      [
+        "Who operates Sonicert?",
+        "No company, person, address or governing law is published on any page, so the contracting party is unresolved here. The audio-handling terms are nevertheless specific enough to describe in a listing."
+      ]
+    ],
+    "trial_checklist": [
+      "Run five tracks you already know the provenance of \u2014 three human, two generated \u2014 and note how many come back determinate versus inconclusive",
+      "Run the same file twice and confirm the score is stable and that the second scan does not consume a credit",
+      "Check the Suno and Udio pages against a track you know came from one of those generators, and note that the model does not attribute a generator on its own",
+      "Upload a 6-minute track to confirm the 300-second analysis window covers the part you care about",
+      "Before relying on a result in a commercial decision, read the published methodology and decide whether an uncalibrated signal plus your own listening is enough"
+    ],
+    "hands_on_status": "not_tested",
+    "hands_on_priority": "medium",
+    "rating_rationale": "Job fit 4.2: the free single-track checker is immediately useful and the batch tier is priced as a workflow, not a subscription. Transparency holds it at 4.0 rather than higher: the failure record and audio-retention terms are better than most listings here, but the detector is uncalibrated by the vendor's own account, no contracting party or governing law is published, and the payment processor is absent from the privacy policy."
+  },
+  {
+    "slug": "ai-rap-video-generator",
+    "name": "AI Rap Video Generator (generateairapvideo.com)",
+    "category": "Video",
+    "best_for": "Making a short novelty vertical video from one or two photos \u2014 a rap duo, a dance, a desk concert \u2014 when you want a one-time purchase rather than a video-editing subscription",
+    "price": "One-time credit packs, no subscription and no sign-up: 100 credits $9.99, 300 credits $26.99, 1,000 credits $79.99, 3,000 credits $199. Templates use 50 to 200 credits per video and HD uses more, so a first standard video costs $9.99 to $19.99; credits never expire. Checked 2026-12-06.",
+    "rating": 3.9,
+    "official": "https://generateairapvideo.com/",
+    "summary": "AI Rap Video Generator turns photos into short template videos: pick a rap moment (orange-booth duo, Bulin 47, Tiny Desk, Sheru Bhai, a cat dance, a Christmas dance and others), upload one or two faces and get a 7 to 21 second 9:16 MP4 with no watermark in about ten minutes. It sells one-time credit packs rather than a subscription, and each template page states its own credit cost. The Terms set out which templates carry generated music, which are silent, which offer an 'original sound' version for personal sharing only, and state outright that no commercial use of a video is promised.",
+    "use_cases": [
+      "Making a birthday or group-chat joke video from two friends' photos",
+      "Trying a trend moment (rap duo, cat dance, Christmas dance) without editing a timeline",
+      "Producing a short vertical clip for personal social posting",
+      "Buying credits once for a single occasion instead of subscribing to a video tool",
+      "Generating from inside a ChatGPT conversation through the published MCP plugin"
+    ],
+    "pros": [
+      "Pricing is entirely one-time and credits never expire, with failed renders returning their credits automatically",
+      "The Terms itemise every template's duration, whether it carries generated music, generated sound or nothing, and which include a silent version \u2014 unusually specific for this category",
+      "Photo retention is stated with real periods: about a day after the video is finished, two days if no video is made, with videos kept so the private link keeps working",
+      "No account is needed to buy and use credits, so a one-off purchase does not create another login",
+      "The site states plainly that no commercial use of the output is promised and that original sound belongs to its owner, instead of implying rights it does not have"
+    ],
+    "cons": [
+      "Several templates recreate identifiable third-party videos and sounds (Patrick Swayze's dance, Bulin 47, Sheru Bhai, a GTA 6 loading screen) and the Terms disclaim any commercial-use promise, so what a buyer may publish is restricted to personal sharing",
+      "The AI video provider that receives the uploaded faces is named only as 'our AI video provider', and the privacy policy contains no model-training statement",
+      "No legal entity, postal address or governing-law clause appears on any page",
+      "There is no refund page: refunds are handled by email to support, and only unused credits in the proportion refunded are taken back",
+      "Credit cost varies from 50 to 200 per template and HD costs more, so the sticker price does not tell a buyer how many videos a pack buys",
+      "The name is a generic description shared by other tools, including the maker's own Punchline studio, so the listing carries the domain to avoid confusion"
+    ],
+    "key_features": [
+      "Photo-to-video templates with stated durations from about 6 to 21 seconds",
+      "Vertical 9:16 MP4 output with no watermark; King Jin template renders 4:3 like its source reel",
+      "One-time credit packs with non-expiring credits and no sign-up",
+      "Automatic credit return when a render fails",
+      "Silent and original-sound variants on the templates that carry audio",
+      "ChatGPT MCP plugin exposing five tools for template choice, upload, run, payment link and signed video link"
+    ],
+    "faq": [
+      [
+        "Do I need a subscription?",
+        "No. Credits are sold in one-time packs (100 for $9.99, 300 for $26.99, 1,000 for $79.99, 3,000 for $199), they never expire, and a failed render returns its credits."
+      ],
+      [
+        "Can I use the videos commercially?",
+        "The Terms say no commercial use is promised, and that original sound belongs to its owner and is for personal sharing only. Several templates recreate identifiable third-party videos, so treat commercial use as an open question rather than a granted right."
+      ],
+      [
+        "What happens to my photos?",
+        "The vendor says uploaded photos are used to check them and make the video, deleted about a day after the video is finished and within two days if no video is made, while finished videos and cover images are kept so the private link keeps working."
+      ],
+      [
+        "Who operates the site?",
+        "No company, person, address or governing law is published on any page, and the AI video provider is unnamed; both are recorded as unresolved rather than resolved."
+      ]
+    ],
+    "trial_checklist": [
+      "Buy the smallest pack (100 credits, $9.99) and make one standard template video to check likeness quality on a real photo before buying more",
+      "Read the template page you intend to use for its exact credit cost and whether it includes generated music, generated sound or a silent version",
+      "Confirm the downloaded MP4 is 9:16 and watermark-free at the resolution your posting destination expects",
+      "Decide before sharing whether the output recreates someone else's video or sound, since the Terms grant no commercial use",
+      "Test the failed-render path once and confirm the credit returns to your balance"
+    ],
+    "hands_on_status": "not_tested",
+    "hands_on_priority": "low",
+    "rating_rationale": "Job fit 4.0: it does one narrow, clearly priced job and the template-level terms are unusually specific about durations and audio. Transparency brings it to 3.9: the music and likeness position is disclaimed rather than resolved, the AI video provider that receives faces is unnamed with no training statement, and no contracting party or governing law is published."
   }
 ]

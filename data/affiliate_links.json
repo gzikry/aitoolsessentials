@@ -1301,6 +1301,33 @@
       "public_href": "/go/hol-guard/",
       "partner": false
     },
+    "timedsubs": {
+      "name": "TimedSubs",
+      "slug": "timedsubs",
+      "official": "https://timedsubs.com/en",
+      "destination": "https://timedsubs.com/en?utm_source=aitoolsessentials&utm_medium=calculator&utm_campaign=keep_test_cut",
+      "affiliate_url": "",
+      "public_href": "/go/timedsubs/",
+      "partner": false
+    },
+    "sonicert": {
+      "name": "Sonicert",
+      "slug": "sonicert",
+      "official": "https://sonicert.com/",
+      "destination": "https://sonicert.com/?utm_source=aitoolsessentials&utm_medium=calculator&utm_campaign=keep_test_cut",
+      "affiliate_url": "",
+      "public_href": "/go/sonicert/",
+      "partner": false
+    },
+    "ai-rap-video-generator": {
+      "name": "AI Rap Video Generator (generateairapvideo.com)",
+      "slug": "ai-rap-video-generator",
+      "official": "https://generateairapvideo.com/",
+      "destination": "https://generateairapvideo.com/?utm_source=aitoolsessentials&utm_medium=calculator&utm_campaign=keep_test_cut",
+      "affiliate_url": "",
+      "public_href": "/go/ai-rap-video-generator/",
+      "partner": false
+    },
     "windsurf": {
       "name": "Windsurf",
       "slug": "windsurf",

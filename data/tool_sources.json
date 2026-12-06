@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-05",
+  "checked_at": "2026-12-06",
   "source_policy": "Official vendor sources only. Missing values remain null or unresolved; no inference.",
   "tools": [
     {
@@ -1928,6 +1928,36 @@
       "privacy_url": "https://hol.org/privacy",
       "rights_url": "https://hol.org/points/legal/terms",
       "verification_notes": "Submitted via form by vendor; editorial entry written independently. Homepage, pricing (both billing views rendered in a browser), docs index, install page, about, privacy summary and full policy, terms of service, subprocessor list and the /guard/affiliates terms were fetched on 2026-12-05. Package and repository verified: PyPI hol-guard 3.61.0 (407 releases) and github.com/hashgraph-online/hol-guard (Apache-2.0, 1,140 stars, pushed 2026-12-05). Pricing rendered both monthly and annual views; annual view shows Solo $4.17/mo, Pro $12/mo, Team $24/seat/mo. Not tested: no install, agent hook, approval flow, cloud sync or purchase was performed."
+    },
+    {
+      "slug": "timedsubs",
+      "pricing_checked_date": "2026-12-06",
+      "pricing_summary": "Free: one-time 15 timing minutes, no card, downloads free for files up to 5 minutes. Creator $24/month or $12/month billed annually ($144/year); Studio $59/month or $29.50/month billed annually ($354/year); pay-as-you-go $6 per 60 timing minutes; translation pack $3 per 100 translated minutes. Checked 2026-12-06.",
+      "pricing_url": "https://timedsubs.com/en/pricing",
+      "docs_url": "https://timedsubs.com/en/tools",
+      "privacy_url": "https://timedsubs.com/en/legal/privacy",
+      "rights_url": "https://timedsubs.com/en/legal/terms",
+      "verification_notes": "Submitted via form by vendor; editorial entry written independently. Homepage, pricing, Terms, Privacy, Refund, Contact and the free-tools index were fetched from timedsubs.com on 2026-12-06 and the plan card figures were read from the rendered pricing page. Pricing is one-time packs plus monthly/annual subscriptions with a checkoutEnabled flag and plan-keyed checkout links. No purchase, upload, translation or subscription was made, so the page says not tested. No legal entity, address or governing-law clause found in the served Terms; privacy names Runpod and Deepgram as audio processors and no payment provider. Third-party listings (Product Hunt, Fazier, an independent tool directory) describe the same product under the maker's name, which was not treated as vendor-published evidence."
+    },
+    {
+      "slug": "sonicert",
+      "pricing_checked_date": "2026-12-06",
+      "pricing_summary": "Free unlimited single-track checks with no account. Starter $4.90 for 60 batch credits and Pro $9.90 for 240 batch credits, valid 12 months, one credit per successfully processed track, first 300 seconds analysed per track, checkout via Waffo. Checked 2026-12-06.",
+      "pricing_url": "https://sonicert.com/pricing",
+      "docs_url": "https://sonicert.com/how-to-tell-if-music-is-ai-generated",
+      "privacy_url": "https://sonicert.com/privacy",
+      "rights_url": "https://sonicert.com/terms",
+      "verification_notes": "Submitted via form by vendor; editorial entry written independently. Homepage, pricing, Terms, Privacy, the refund policy, contact page and llms.txt were fetched from sonicert.com on 2026-12-06. Free tier and paid packs read from the served pricing page; the payment provider named there is Waffo and it does not appear in the privacy policy. Published detection results were taken from the vendor's own pages (76-file development replay: 68 determinate, 8 inconclusive; a separate 72-file challenge with 22 false-human results). No audio was uploaded and no purchase was made, so the entry says not tested."
+    },
+    {
+      "slug": "ai-rap-video-generator",
+      "pricing_checked_date": "2026-12-06",
+      "pricing_summary": "One-time credit packs with no subscription: 100 credits $9.99, 300 $26.99, 1,000 $79.99, 3,000 $199; templates consume 50 to 200 credits per video and HD uses more, so a first standard video costs $9.99 to $19.99; credits never expire and failed renders return their credits. Checked 2026-12-06.",
+      "pricing_url": "https://generateairapvideo.com/pricing",
+      "docs_url": "https://generateairapvideo.com/terms",
+      "privacy_url": "https://generateairapvideo.com/privacy",
+      "rights_url": "https://generateairapvideo.com/terms",
+      "verification_notes": "Submitted via form by vendor; editorial entry written independently. Homepage, pricing, Terms and Privacy were fetched from generateairapvideo.com on 2026-12-06. Credit packs and per-template credit ranges were read from the served pricing page; the audio and commercial-use position was read from the Terms, not from the submission summary. Checkout is Stripe. No generation, upload or purchase was made, so the entry says not tested. The AI video provider is unnamed in the privacy policy and no legal entity, address or governing-law clause was found."
     }
   ]
 }

@@ -1,8 +1,8 @@
 {
   "site": "AIToolsEssentials",
   "domain": "https://aitoolsessentials.com",
-  "generated": "2026-12-05",
-  "tools_count": 144,
+  "generated": "2026-12-06",
+  "tools_count": 147,
   "core_pages": [
     {
       "title": "Stack Builder",
@@ -1043,6 +1043,27 @@
       "category": "AI Agents",
       "price": "Free forever for local protection (open source, Apache-2.0; no account). Guard Cloud: Solo $4.99/month or $4.17/month billed annually; Pro $15/month or $12/month billed annually; Team $30/seat/month or $24/seat/month billed annually ('2 months free' annual view). Enterprise by security review. Checked 2026-12-05.",
       "url": "https://aitoolsessentials.com/tools/hol-guard/"
+    },
+    {
+      "name": "TimedSubs",
+      "slug": "timedsubs",
+      "category": "Audio & Video",
+      "price": "Free: one-time 15 timing minutes and no card, with downloads free up to 5-minute files. Creator $24/month or $12/month billed annually ($144/year); Studio $59/month or $29.50/month billed annually ($354/year); pay-as-you-go pack $6 for 60 timing minutes; translation pack $3 for 100 translated minutes. Checked 2026-12-06.",
+      "url": "https://aitoolsessentials.com/tools/timedsubs/"
+    },
+    {
+      "name": "Sonicert",
+      "slug": "sonicert",
+      "category": "Audio & Video",
+      "price": "Free: unlimited single-track checks, no account. Starter $4.90 for 60 batch credits; Pro $9.90 for 240 batch credits; credits valid 12 months with no auto-renew, one credit per successfully processed track, first 300 seconds of each track analysed, checkout via Waffo. Checked 2026-12-06.",
+      "url": "https://aitoolsessentials.com/tools/sonicert/"
+    },
+    {
+      "name": "AI Rap Video Generator (generateairapvideo.com)",
+      "slug": "ai-rap-video-generator",
+      "category": "Video",
+      "price": "One-time credit packs, no subscription and no sign-up: 100 credits $9.99, 300 credits $26.99, 1,000 credits $79.99, 3,000 credits $199. Templates use 50 to 200 credits per video and HD uses more, so a first standard video costs $9.99 to $19.99; credits never expire. Checked 2026-12-06.",
+      "url": "https://aitoolsessentials.com/tools/ai-rap-video-generator/"
     }
   ],
   "editorial_note": "AIToolsEssentials separates editorial scoring from affiliate and sponsor relationships."

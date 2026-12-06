@@ -2698,5 +2698,75 @@
     "status": "not_started",
     "next_action": "Affiliate program is published (25% for 12 months, 120-day attribution, $100 minimum via Stripe Connect) but applying needs a HOL account sign-in, which is George's lane. Apply, then wire only the issued tracking link.",
     "notes": "No tracking URL exists yet; do not invent one. Commission is on net subscription revenue and free-tier users never convert, so value depends on paid Cloud referrals."
+  },
+  {
+    "tool_slug": "timedsubs",
+    "tool_name": "TimedSubs",
+    "priority": "low",
+    "category": "Audio & Video",
+    "recommended_networks_to_check": [
+      "Direct vendor program (no program published)"
+    ],
+    "search_queries": [
+      "TimedSubs affiliate program",
+      "subtitle tool affiliate program"
+    ],
+    "target_pages": [
+      "/tools/timedsubs/"
+    ],
+    "best_audiences": [
+      "Video editors and localization freelancers",
+      "Post-production teams with recurring client delivery"
+    ],
+    "status": "not_started",
+    "next_action": "Email vendor about affiliate/partner terms; no program is published on the site and no tracking URL may be invented.",
+    "notes": "Subscription product with annual billing, so referral value depends on retained Creator/Studio seats. Do not wire anything until the vendor issues a tracking link."
+  },
+  {
+    "tool_slug": "sonicert",
+    "tool_name": "Sonicert",
+    "priority": "low",
+    "category": "Audio & Video",
+    "recommended_networks_to_check": [
+      "Direct vendor program (none published)",
+      "Impact.com (existing account)"
+    ],
+    "search_queries": [
+      "Sonicert affiliate program",
+      "AI music detector affiliate"
+    ],
+    "target_pages": [
+      "/tools/sonicert/"
+    ],
+    "best_audiences": [
+      "Playlist curators and contest organizers",
+      "Labels and A&R screening demos"
+    ],
+    "status": "not_started",
+    "next_action": "Email vendor about affiliate/partner terms; the free tier is unlimited, so there is no subscription funnel to monetize yet.",
+    "notes": "Low-ticket one-time packs ($4.90/$9.90); referral economics are thin. Value would come from an API or platform plan that is currently only in evaluation."
+  },
+  {
+    "tool_slug": "ai-rap-video-generator",
+    "tool_name": "AI Rap Video Generator (generateairapvideo.com)",
+    "priority": "low",
+    "category": "Video",
+    "recommended_networks_to_check": [
+      "Direct vendor program (none published)"
+    ],
+    "search_queries": [
+      "AI rap video generator affiliate",
+      "template video generator affiliate program"
+    ],
+    "target_pages": [
+      "/tools/ai-rap-video-generator/"
+    ],
+    "best_audiences": [
+      "Social creators making trend videos",
+      "Gift and novelty buyers"
+    ],
+    "status": "not_started",
+    "next_action": "Email vendor about affiliate/partner terms; no program is published and no tracking URL may be invented.",
+    "notes": "One-time packs with non-expiring credits mean low repeat revenue; treat as an audience-acquisition page rather than a commission earner."
   }
 ]

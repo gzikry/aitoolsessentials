@@ -601,6 +601,21 @@
       "date": "2026-12-05",
       "digest": "Local Guard is free forever and open source. Guard Cloud renders Solo $4.99/mo ($4.17/mo billed annually), Pro $15/mo ($12/mo billed annually), Team $30/seat/mo ($24/seat/mo billed annually), with annual billing advertised as two months free; Enterprise is a scoped review. Checked 2026-12-05.",
       "verified_against": "https://hol.org/guard/pricing"
+    },
+    "timedsubs": {
+      "date": "2026-12-06",
+      "digest": "Free: one-time 15 timing minutes, no card; files up to 5 minutes download free. Creator $24/mo or $12/mo billed annually ($144/yr); Studio $59/mo or $29.50/mo billed annually ($354/yr); pay-as-you-go $6 per 60 timing minutes; translation pack $3 per 100 translated minutes. 109 languages (12 precision, 97 standard). Checked 2026-12-06.",
+      "verified_against": "https://timedsubs.com/en/pricing"
+    },
+    "sonicert": {
+      "date": "2026-12-06",
+      "digest": "Free unlimited single-track checks, no account. Starter $4.90 for 60 batch credits; Pro $9.90 for 240 batch credits; credits valid 12 months, no auto-renew; one credit per successful track; first 300 seconds analysed per track; checkout via Waffo. Checked 2026-12-06.",
+      "verified_against": "https://sonicert.com/pricing"
+    },
+    "ai-rap-video-generator": {
+      "date": "2026-12-06",
+      "digest": "One-time credit packs, no subscription: 100 credits $9.99; 300 $26.99; 1,000 $79.99; 3,000 $199. Templates use 50-200 credits per video (HD more), so a first standard video is $9.99-$19.99. Credits never expire; failed renders return credits. Stripe checkout. Checked 2026-12-06.",
+      "verified_against": "https://generateairapvideo.com/pricing"
     }
   },
   "changes": [
@@ -1095,5 +1110,5 @@
       "note": "You.com: recorded pricing updated since the 2026-10-01 check, re-verified 2026-12-01."
     }
   ],
-  "updated": "2026-12-05"
+  "updated": "2026-12-06"
 }
