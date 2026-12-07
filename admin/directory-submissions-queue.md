@@ -58,6 +58,33 @@ Highest-reach first. These are worth George's time; the agent should not sign up
 | e-SideHustles | 0 | 12 | https://esidehustles.com/submit-a-resource/ |
 | CyberSecTools | 0 | 11 | https://cybersectools.com |
 | GrowthBoosters.com | 0 | 10 | https://growthboosters.com/product/add |
+| launched.tools | ~40 (3rd-party est.) | 51 (their `/stats`) | https://launched.tools/submit |
+
+**launched.tools — inbound invitation 2026-12-07** (`hamza@outreach.launched.tools`, "AIToolsEssentials
+on launched.tools (DR 53)"). Free listing and dofollow links check out; the blocking steps are
+account creation and a reciprocal badge, both George-lane.
+
+- **Dofollow confirmed, but only on maker submissions.** Verified live 2026-12-07 on four
+  maker-submitted listings: `/tools/dopic`, `/tools/brandmov`, `/tools/scrollsonar`,
+  `/tools/tooltip-kit` all link the vendor domain with `rel="noopener"` and no `nofollow`
+  (the dopic page carries three such links). Editorial listings are nofollow —
+  `/tools/elevenlabs` → `rel="nofollow noopener"`. So the mail's "dofollow link" is real for
+  the route we would take.
+- **Badge-gated.** `/stats` and `/verified`: "Free listing once our badge verifies on your
+  site". The alternative is paid ("Launched++", or a badge waiver on the Pro dashboard, which
+  `/trust` lists as one of only two things a maker can buy). We do not buy placement.
+- **Account-gated.** `/submit` is a sign-in wall (Google OAuth or emailed 6-digit code) →
+  George-only under the no-signup rule.
+- **Reach claims are unverified and internally inconsistent.** Mail says DR 53; their `/stats`
+  says 51 (Ahrefs, Nov 11, 2026); third-party profile `agentlaun.ch` says 46 with ~40
+  visits/month. Their own inventory counts disagree too — `/stats` 634 reviewed, sitemap 709
+  tool URLs, `/verified` 368. Value here is the dofollow link, not traffic.
+- **Not already listed:** `/tools/aitoolsessentials` and `/tools/ai-tools-essentials` both 404,
+  and the brand is absent from their 709-URL sitemap.
+- **No reply sent:** bulk campaign with a working `List-Unsubscribe`, no question that needs
+  their answer, and the blocking steps are George's. Revisit once George decides whether a
+  third-party "REVIEWED ✓" badge on our site is acceptable — note the ask is the mirror of our
+  own badge program, which asks vendors for a single placement rather than a sitewide link.
 
 **Note on FutureTools.io:** a 2026-08 outreach pass logged its submit page as a 404
 ("blocked"). SaaSHub now lists `/submit-a-tool` as the live submit path. Re-check before
