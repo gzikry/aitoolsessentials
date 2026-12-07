@@ -1,0 +1,306 @@
+{
+ "today": "2026-12-07",
+ "prev": "2026-12-06",
+ "sitemap_http": "200",
+ "bytes": 8945861,
+ "count": 37260,
+ "newest": "2026-12-07T04:05:04.000Z",
+ "mark": "2026-12-06T01:13:14.000Z",
+ "window": [
+  [
+   "braiders-tell-your-journey-on-twb-podcast",
+   "2026-12-07T04:05:04.000Z"
+  ],
+  [
+   "emerging-australian-cybersecurity-talent-career-journeys-and-goals",
+   "2026-12-07T01:42:39.588Z"
+  ],
+  [
+   "pen-city-current-readers-story-idea-submissions",
+   "2026-12-07T01:00:01.000Z"
+  ],
+  [
+   "senator-pauline-hanson-allegations-about-preferred-media-associate",
+   "2026-12-07T00:15:21.000Z"
+  ],
+  [
+   "european-retailers-and-brands-plantbased-grocery-trends-and-challenges",
+   "2026-12-06T21:50:14.356Z"
+  ],
+  [
+   "creators-marketers-and-founders-creator-economy-2027-predictions",
+   "2026-12-06T21:30:44.204Z"
+  ],
+  [
+   "vancouver-seattle-and-san-francisco-residents-thoughts-on-ai",
+   "2026-12-06T21:00:16.124Z"
+  ],
+  [
+   "uk-haunted-homes-empathetic-paranormal-feature-and-overnight-stay",
+   "2026-12-06T20:00:01.000Z"
+  ],
+  [
+   "toronto-residents-costly-2026-mistakes-toronto-star",
+   "2026-12-06T19:43:48.000Z"
+  ],
+  [
+   "trades-business-owner-ai-busywork-integration-and-confidence",
+   "2026-12-06T18:54:30.620Z"
+  ],
+  [
+   "leadership-authors-and-researchers-organisational-culture-change",
+   "2026-12-06T18:03:03.611Z"
+  ],
+  [
+   "chicago-bears-fans-reaction-to-bears-vs-jaguars",
+   "2026-12-06T18:01:00.000Z"
+  ],
+  [
+   "ed-survivor-and-teen-parent-and-person-with-schizophrenia-voices",
+   "2026-12-06T17:57:59.000Z"
+  ],
+  [
+   "corporate-professionals-and-recruiters-shift-to-freelance",
+   "2026-12-06T17:54:32.001Z"
+  ],
+  [
+   "brooklyn-bowl-fans-dangelo-and-questlove-first-brothers-in-arms-2013",
+   "2026-12-06T17:32:28.000Z"
+  ],
+  [
+   "emerging-and-established-artists-fahmidan-blog-showcase",
+   "2026-12-06T17:28:01.000Z"
+  ],
+  [
+   "business-execs-educators-and-hr-ai-impact-on-entrylevel-hiring",
+   "2026-12-06T17:00:49.386Z"
+  ],
+  [
+   "sarawakians-returning-home-to-vote-sarawak-elections",
+   "2026-12-06T16:50:28.000Z"
+  ],
+  [
+   "football-statisticians-least-trusted-stat-and-what-would-change",
+   "2026-12-06T16:42:28.000Z"
+  ],
+  [
+   "premier-league-writers-winter-features-and-opinion",
+   "2026-12-06T16:06:22.000Z"
+  ],
+  [
+   "charlotte-fc-fans-and-content-creators-fan-experience-stories",
+   "2026-12-06T15:39:01.000Z"
+  ],
+  [
+   "middle-managers-authentic-leadership-stories-podcast",
+   "2026-12-06T15:36:27.308Z"
+  ],
+  [
+   "b2b-marketers-brand-and-content-podcast-guest",
+   "2026-12-06T15:24:44.000Z"
+  ],
+  [
+   "founders-55-latelife-entrepreneurship-series-4",
+   "2026-12-06T15:00:15.493Z"
+  ],
+  [
+   "independent-musicians-music-blog-feature-submissions-6",
+   "2026-12-06T14:30:31.000Z"
+  ],
+  [
+   "people-who-tried-weightloss-drugs-and-fad-diets-results-and-challenges",
+   "2026-12-06T14:10:01.887Z"
+  ],
+  [
+   "uk-media-experts-bbc-licence-fee-changes",
+   "2026-12-06T11:58:51.000Z"
+  ],
+  [
+   "swami-sarvapriyananda-media-interview-contact",
+   "2026-12-06T10:01:03.000Z"
+  ],
+  [
+   "camp-creative-attendees-in-bellingen-plans-and-expectations",
+   "2026-12-06T07:55:43.436Z"
+  ],
+  [
+   "obstetricians-and-epidemiologists-1sttrimester-air-travel-miscarriage",
+   "2026-12-06T06:55:07.825Z"
+  ]
+ ],
+ "ai": [
+  [
+   "vancouver-seattle-and-san-francisco-residents-thoughts-on-ai",
+   "2026-12-06T21:00:16.124Z"
+  ],
+  [
+   "trades-business-owner-ai-busywork-integration-and-confidence",
+   "2026-12-06T18:54:30.620Z"
+  ],
+  [
+   "business-execs-educators-and-hr-ai-impact-on-entrylevel-hiring",
+   "2026-12-06T17:00:49.386Z"
+  ]
+ ],
+ "ai_strict": [
+  [
+   "vancouver-seattle-and-san-francisco-residents-thoughts-on-ai",
+   "2026-12-06T21:00:16.124Z",
+   [
+    "seat"
+   ]
+  ]
+ ],
+ "spend_any": [
+  [
+   "vancouver-seattle-and-san-francisco-residents-thoughts-on-ai",
+   "2026-12-06T21:00:16.124Z"
+  ],
+  [
+   "toronto-residents-costly-2026-mistakes-toronto-star",
+   "2026-12-06T19:43:48.000Z"
+  ],
+  [
+   "uk-media-experts-bbc-licence-fee-changes",
+   "2026-12-06T11:58:51.000Z"
+  ]
+ ],
+ "ai_strict_false_positives": [
+  [
+   "vancouver-seattle-and-san-francisco-residents-thoughts-on-ai",
+   [
+    "seat"
+   ]
+  ]
+ ],
+ "feed_count": 50,
+ "feed_http": "200",
+ "feed_bytes": 178490,
+ "feed_overlap_with_window": 11,
+ "feed_slugs": [
+  "braiders-tell-your-journey-on-twb-podcast",
+  "pen-city-current-readers-story-idea-submissions",
+  "european-retailers-and-brands-plantbased-grocery-trends-and-challenges",
+  "vancouver-seattle-and-san-francisco-residents-thoughts-on-ai",
+  "uk-haunted-homes-empathetic-paranormal-feature-and-overnight-stay",
+  "trades-business-owner-ai-busywork-integration-and-confidence",
+  "emerging-and-established-artists-fahmidan-blog-showcase",
+  "business-execs-educators-and-hr-ai-impact-on-entrylevel-hiring",
+  "football-statisticians-least-trusted-stat-and-what-would-change",
+  "uk-media-experts-bbc-licence-fee-changes",
+  "obstetricians-and-epidemiologists-1sttrimester-air-travel-miscarriage",
+  "descendants-of-newnansville-families-seminole-war-era-documentary",
+  "new-yorkers-with-debt-experiences-managing-rent-loans-bills",
+  "healthtech-and-medtech-innovators-feature-personal-stories",
+  "public-records-requesters-yearlong-delays-and-heavy-redactions",
+  "indian-brands-expanding-overseas-influencer-partnerships-and-reach",
+  "people-with-disabilities-in-accra-air-pollution-exposure-study",
+  "spicejet-passengers-awaiting-refunds-cancelled-flight-refund-delays",
+  "ems-leaders-leadership-successes-and-lessons-podcast",
+  "las-vegas-business-owners-holiday-partnerships-with-community-orgs",
+  "fallujah-veterans-operation-phantom-fury-dec-2004-memories",
+  "people-who-bumped-into-celebrities-30120s-audio",
+  "49ers-fans-in-nyc-weekend-game-vs-giants",
+  "descendants-of-1909-manchester-gunner-burial-location-and-inquest",
+  "care-leavers-not-in-employment-education-or-training-bbc-feature",
+  "talent-acquisition-leaders-and-recruiters-ats-workarounds-and-renewals",
+  "young-consumers-choosing-fintech-over-banks-canadian-press",
+  "sfu-criminology-students-and-faculty-truecrime-and-social-media-impact",
+  "skincare-experts-2027-trend-predictions",
+  "wes-duncan-northern-nevada-homeless-crisis-and-public-safety",
+  "people-who-kept-new-years-resolutions-lifechanging-impact",
+  "uk-energy-consumers-worries-over-jan-1-price-rise",
+  "adults-caught-having-sex-with-inlaws-mortifying-xmas-stories",
+  "young-adults-away-from-home-friendsmas-and-chosen-families",
+  "rpjd-young-professionals-nse-ikeja-event-photos-and-stories",
+  "anthony-scaramucci-market-circuit-breakers-explainer",
+  "hr-leaders-and-workplace-psychologists-future-of-work-2027-trust-and-ai",
+  "colorado-realtor-website-email-bounces-sunday-story",
+  "radiologic-technologists-careers-beyond-imaging",
+  "purposedriven-founders-and-community-leaders-stories-of-resilience",
+  "cyber-breach-victims-personal-and-financial-data-global-news",
+  "people-who-tracked-down-audio-twin-met-twin-after-spotify-wrapped",
+  "us-mortgage-broker-and-loan-officer-buy-home-2027-or-wait-for-rates",
+  "women-in-tech-and-ai-dating-when-job-details-are-vague-cosmopolitan",
+  "uk-harry-potterthemed-hotels-travel-feature",
+  "developers-at-reinvent-ai-use-and-workflow-pain-points",
+  "pr-and-tour-ops-spain-uk-ireland-language-media-press-trips-2027",
+  "maryland-paralegals-and-legal-clerks-ai-impact-on-legal-support-roles",
+  "thought-leaders-perspectives-on-generational-change",
+  "uk-couples-postsleep-divorce-relationship-improved"
+ ],
+ "platforms": [
+  {
+   "platform": "Sourcee (sourcee.app)",
+   "url": "https://www.sourcee.app/",
+   "http": "200",
+   "bytes": 100785,
+   "title": "Sourcee - We find the Journo Requests, You get Featured",
+   "checkpoint": false
+  },
+  {
+   "platform": "Sourcee AI topic feed",
+   "url": "https://www.sourcee.app/topics/ai/journo-requests",
+   "http": "200",
+   "bytes": 178490,
+   "title": "Ai | Journo Requests",
+   "checkpoint": false
+  },
+  {
+   "platform": "HARO (helpareporter.com)",
+   "url": "https://www.helpareporter.com/",
+   "http": "200",
+   "bytes": 101378,
+   "title": "Help a Reporter Out (HARO) \u2013 Connecting Journalists &amp; Sources",
+   "checkpoint": false
+  },
+  {
+   "platform": "Connectively (connectively.us)",
+   "url": "https://www.connectively.us/",
+   "http": "200",
+   "bytes": 191789,
+   "title": "Connectively: Connecting Publishers with Subject Matter Experts",
+   "checkpoint": false
+  },
+  {
+   "platform": "Source of Sources (sourceofsources.com)",
+   "url": "https://sourceofsources.com/requests",
+   "http": "404",
+   "bytes": 140415,
+   "title": "Page Not Found - Source of Sources",
+   "checkpoint": false
+  },
+  {
+   "platform": "Qwoted (qwoted.com)",
+   "url": "https://app.qwoted.com/requests",
+   "http": "404",
+   "bytes": 3266,
+   "title": "Error: The page you were looking for doesn't exist (404) | Qwoted",
+   "checkpoint": false
+  },
+  {
+   "platform": "MentionMatch (mentionmatch.com)",
+   "url": "https://mentionmatch.com/",
+   "http": "200",
+   "bytes": 12029,
+   "title": "MentionMatch - Connect B2B Writers with Expert Sources",
+   "checkpoint": false
+  },
+  {
+   "platform": "Medialyst MCP (medialyst.ai/api/mcp)",
+   "url": "https://medialyst.ai/api/mcp",
+   "http": "401",
+   "bytes": 74,
+   "title": "",
+   "checkpoint": false
+  },
+  {
+   "platform": "ResponseSource (responsesource.com)",
+   "url": "https://www.responsesource.com/",
+   "http": "200",
+   "bytes": 147836,
+   "title": "ResponseSource - Connecting the media",
+   "checkpoint": false
+  }
+ ]
+}

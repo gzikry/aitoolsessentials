@@ -231,12 +231,19 @@ def main() -> None:
         cache[_slug(v.get("url", "")) or v.get("slug") or k] = v
 
     CACHE.write_text(json.dumps(cache, indent=1))
-    fresh = [r for r in cache.values()
-             if r.get("live") and (r.get("days_old") is not None and r["days_old"] <= 10)]
+    # `days_old` is a RELATIVE value frozen at probe time, so a record probed weeks ago still reads
+    # "0d" in this summary and the list looks like today's supply. That is the same defect class the
+    # 2026-11-09 build fixed in the queue by recomputing from datePublished. Recompute here too, and
+    # skip records whose age cannot be read rather than printing a stale number beside today's date.
+    fresh = []
+    for r in cache.values():
+        d = _age_days(r.get("datePublished"))
+        if r.get("live") and d is not None and d <= 10:
+            fresh.append((d, r))
     print(f"\ncached {len(cache)} records in {CACHE.relative_to(SITE_ROOT)}")
-    print(f"live and <=10 days old: {len(fresh)}")
-    for r in sorted(fresh, key=lambda x: x["days_old"]):
-        print(f"  {r['days_old']:>3}d feed={'Y' if r['in_ai_topic_feed'] else 'n'} {r['headline']}")
+    print(f"live and <=10 days old (ages recomputed from datePublished): {len(fresh)}")
+    for d, r in sorted(fresh, key=lambda x: x[0]):
+        print(f"  {d:>3}d feed={'Y' if r['in_ai_topic_feed'] else 'n'} {r['headline']}")
 
 
 if __name__ == "__main__":

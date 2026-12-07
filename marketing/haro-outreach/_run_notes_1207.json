@@ -1,0 +1,42 @@
+{
+  "new_rows": {
+    "vancouver-seattle-and-san-francisco-residents-thoughts-on-ai": {
+      "who": "Alisa C — runs a marketing agency; LLLMM street-interview series (no publication named)",
+      "category": "Video / Street interviews / AI opinion",
+      "contact": "Body address redacted by Sourcee; the post says 'or please message me here on Linkedin' but the page publishes no profile link or handle of its own.",
+      "relevance": "low",
+      "notes": "Not a journalist request: a marketing-agency owner recruiting interviewees for her own LinkedIn street-interview series in Vancouver, Seattle and San Francisco. Asks for personal opinions on AI, not data, pricing or expert comment; no economics ask and no reply route we can use.",
+      "template": "No pitch: asks for on-camera personal opinion in three named cities, not analysis or data."
+    },
+    "trades-business-owner-ai-busywork-integration-and-confidence": {
+      "who": "Liam Schilling — newsletter segment (publication not stated)",
+      "category": "Trades / SMB operations / AI adoption",
+      "contact": "Body says 'DM me if interested'; Sourcee publishes no handle, profile or address.",
+      "relevance": "low",
+      "notes": "Wants exactly one trades business owner featured in a newsletter segment on AI busywork integration. We are not a trades business and hold no owner testimony; no route is published on the page.",
+      "template": "No pitch: requires being a trades business owner, which we are not."
+    },
+    "business-execs-educators-and-hr-ai-impact-on-entrylevel-hiring": {
+      "who": "Mike Brennan / MITechNews",
+      "category": "AI / Workforce development / Entry-level hiring",
+      "contact": "No email on the request page; the only published link is the first installment (https://lnkd.in/gxC_qrDh). Route unresolved.",
+      "relevance": "low",
+      "notes": "An investigative series on AI and the future of American jobs; asks business executives, educators, HR professionals and young adults for testimony on entry-level hiring. Our beat is AI tool pricing and spend, not hiring outcomes, so the dated price set answers a different question; the address is not published and no handle is given.",
+      "template": "No pitch: the ask is hiring testimony we do not hold, and no route is published."
+    }
+  },
+  "not_requests": [],
+  "new_this_run": [
+    "30-slug sitemap window (2026-12-06T01:13Z to 2026-12-07T04:05Z): 3 AI-token slugs, 1 slug-level AI+spend match ('seat' in a residents street-interview call, a false positive), 0 AI+real-spend, all 30 bodies fetched (30/30 HTTP 200) and read. All 3 AI rows are off-beat and route-less: a street-interview recruitment, a one-trades-owner newsletter feature, and a hiring-testimony series with no published address."
+  ],
+  "why_not_drafted": [
+    "The window contains no request that asks what AI costs or how spend is budgeted; all three AI rows want personal testimony or a specific job title we do not hold. The only rows with a finished pitch and a live route are the two carried late sends (Telegraph Money 13d, Personnel Today 14d), refreshed to today's figures rather than replaced.",
+    "NEW EXPIRY RISK RECORDED, NOT DRAFTED: hr-leaders-and-workplace-psychologists-future-of-work-2027-trust-and-ai carries 'Deadline: Monday 7 December at 12pm'. Today is that Monday; at this 09:00 PST run the UK noon cutoff has already passed, and immortalmonkey.com does not resolve from here (HTTP 000 on / and /contact), so the deadline is gone and the route is unverifiable. Recorded as expired-unsent rather than drafted."
+  ],
+  "extra_actions": [
+    "Mailbox sweep 2026-12-07: positive control jansuski.com returned its two known messages (uids 368, 369 in [Gmail]/Trash); every other recipient domain 0 across 4 folders — a measured zero, no reply to any sent pitch since 2026-10-11.",
+    "Route re-probe 2026-12-07 (scripts/probe_routes.py, 18 routes): katiestrick.co.uk/contact/ HTTP 200, 99,072 bytes and publishes katiestrickwrites@gmail.com; personneltoday.com/contact-us/ HTTP 200, 243,137 bytes and publishes jo.faragher@personneltoday.com. Both addresses present in page text today.",
+    "Platform check: Sourcee 200; Sourcee request feed 200 (50 slugs, 11 in today's window); HARO landing page 200 marketing shell with the query list still behind the email wall; Connectively 200 marketing shell; Source of Sources 404 at /requests; Qwoted 404 at the app; Medialyst MCP 401; MentionMatch 200 account-gated; ResponseSource 200 paywalled.",
+    "Full carried sweep: all 446 rows from the 2026-12-06 digest re-fetched by URL today — 402 still serving, 44 answering 404 (unchanged from the 2026-11-05 purge, 0 newly dead). 45 rows live at <=10 days, 357 live past 10 days."
+  ]
+}
