@@ -81,6 +81,10 @@ account creation and a reciprocal badge, both George-lane.
   tool URLs, `/verified` 368. Value here is the dofollow link, not traffic.
 - **Not already listed:** `/tools/aitoolsessentials` and `/tools/ai-tools-essentials` both 404,
   and the brand is absent from their 709-URL sitemap.
+- **Eligibility is plausible but not assured.** `/trust` auto-rejects "Link farms & doorway
+  pages" and "pure GPT wrappers", and says they reject most submissions — but comparison and
+  research sites do get in (FideNubi, a cloud-Mac comparison site, is on `/verified`), so a
+  review-and-comparison site is not excluded by category. Either outcome is acceptable.
 - **No reply sent:** bulk campaign with a working `List-Unsubscribe`, no question that needs
   their answer, and the blocking steps are George's. Revisit once George decides whether a
   third-party "REVIEWED ✓" badge on our site is acceptable — note the ask is the mirror of our
