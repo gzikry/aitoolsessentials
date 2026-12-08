@@ -28,14 +28,33 @@ function gtag(){window.dataLayer.push(arguments);}
 (function () {
   var KEY = 'aitoolsessentials.cookie_consent.v1';
   var SRC = 'https://www.googletagmanager.com/gtag/js?id=G-BZS7L3VVQE';
-  function allowed() {
-    try { return localStorage.getItem(KEY) === 'accepted'; }
-    catch (e) { return false; }
+  gtag('consent', 'default', {
+    analytics_storage: 'denied',
+    ad_storage: 'denied',
+    ad_user_data: 'denied',
+    ad_personalization: 'denied',
+    region: ['AT','BE','BG','HR','CY','CZ','DK','EE','FI','FR','DE','GR','HU','IS','IE','IT','LV','LI','LT','LU','MT','NL','NO','PL','PT','RO','SK','SI','ES','SE','GB','CH']
+  });
+  gtag('consent', 'default', {
+    analytics_storage: 'granted',
+    ad_storage: 'denied',
+    ad_user_data: 'denied',
+    ad_personalization: 'denied'
+  });
+  function stored() {
+    try { return localStorage.getItem(KEY); }
+    catch (e) { return null; }
   }
-  window._aitools_ga_allowed = allowed;
+  function applyStored() {
+    if (window._aitools_ga_consent_applied) return;
+    window._aitools_ga_consent_applied = true;
+    var choice = stored();
+    if (choice === 'accepted') gtag('consent', 'update', { analytics_storage: 'granted' });
+    else if (choice === 'declined') gtag('consent', 'update', { analytics_storage: 'denied' });
+  }
   function start() {
     if (window._aitools_ga_started) return;
-    if (!allowed()) return;
+    applyStored();
     var host = location.hostname.replace(/^www\./, '');
     if (host !== 'aitoolsessentials.com') return;
     window._aitools_ga_started = true;
@@ -45,6 +64,7 @@ function gtag(){window.dataLayer.push(arguments);}
     document.head.appendChild(s);
     gtag('js', new Date());
     gtag('config', 'G-BZS7L3VVQE', {
+      page_location: location.origin + location.pathname,
       allow_google_signals: false,
       allow_ad_personalization_signals: false
     });
@@ -113,5 +133,5 @@ function gtag(){window.dataLayer.push(arguments);}
 <!-- AIT KEEPCUT SIGNUP END -->
 </main><div id="share-row" hidden></div>
 <footer class="footer" data-footer="site"><nav class="footer-row" aria-label="Site"><a href="/tools/">Tools</a><a href="/comparisons/">Compare</a><a href="/price-changes/">Price alerts</a><a href="/newsletter/">Newsletter</a><a href="/founders/">For founders</a><a href="/sponsor/" rel="nofollow">Sponsor us</a><a href="/submit-tool.html">Submit a tool</a><a href="/faq.html">FAQ</a><a href="/contact.html">Contact</a></nav><nav class="footer-row footer-row-small" aria-label="About"><a href="/legal/about.html">About</a><a href="/search/">Search</a><a href="/methodology/">How we review</a><a href="/legal/affiliate-disclosure.html">Affiliate disclosure</a><a href="/legal/corrections.html">Corrections</a><a href="mailto:contact@aitoolsessentials.com">Contact</a><a href="/legal/privacy.html">Privacy</a><a href="/legal/terms.html">Terms</a><a href="/embeds/">Embeds</a></nav><p class="footer-colophon">© 2026 AIToolsEssentials. Keep, Test, Cut by AIToolsEssentials, 1090 West Foothill, Claremont, CA 91711. Every email has an unsubscribe link.</p></footer>
-<script src="../js/site.js?v=505d3293d6b1" defer></script><script src="../js/analytics.js?v=5251770fe5e5" defer></script><script src="../js/cookie-consent.js?v=ec8b965cd1f1" defer></script>
+<script src="../js/site.js?v=505d3293d6b1" defer></script><script src="../js/analytics.js?v=a198189b0ed0" defer></script><script src="../js/cookie-consent.js?v=836c559c47cb" defer></script>
 <!-- AIT HEADER SEARCH SCRIPTS --><script src="/js/search-core.js?v=de9f1bb298af" defer></script><script src="/js/header-search.js?v=28a752f70fd3" defer></script></body></html>

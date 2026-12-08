@@ -14,14 +14,33 @@ function gtag(){window.dataLayer.push(arguments);}
 (function () {
   var KEY = 'aitoolsessentials.cookie_consent.v1';
   var SRC = 'https://www.googletagmanager.com/gtag/js?id=G-BZS7L3VVQE';
-  function allowed() {
-    try { return localStorage.getItem(KEY) === 'accepted'; }
-    catch (e) { return false; }
+  gtag('consent', 'default', {
+    analytics_storage: 'denied',
+    ad_storage: 'denied',
+    ad_user_data: 'denied',
+    ad_personalization: 'denied',
+    region: ['AT','BE','BG','HR','CY','CZ','DK','EE','FI','FR','DE','GR','HU','IS','IE','IT','LV','LI','LT','LU','MT','NL','NO','PL','PT','RO','SK','SI','ES','SE','GB','CH']
+  });
+  gtag('consent', 'default', {
+    analytics_storage: 'granted',
+    ad_storage: 'denied',
+    ad_user_data: 'denied',
+    ad_personalization: 'denied'
+  });
+  function stored() {
+    try { return localStorage.getItem(KEY); }
+    catch (e) { return null; }
   }
-  window._aitools_ga_allowed = allowed;
+  function applyStored() {
+    if (window._aitools_ga_consent_applied) return;
+    window._aitools_ga_consent_applied = true;
+    var choice = stored();
+    if (choice === 'accepted') gtag('consent', 'update', { analytics_storage: 'granted' });
+    else if (choice === 'declined') gtag('consent', 'update', { analytics_storage: 'denied' });
+  }
   function start() {
     if (window._aitools_ga_started) return;
-    if (!allowed()) return;
+    applyStored();
     var host = location.hostname.replace(/^www\./, '');
     if (host !== 'aitoolsessentials.com') return;
     window._aitools_ga_started = true;
@@ -31,6 +50,7 @@ function gtag(){window.dataLayer.push(arguments);}
     document.head.appendChild(s);
     gtag('js', new Date());
     gtag('config', 'G-BZS7L3VVQE', {
+      page_location: location.origin + location.pathname,
       allow_google_signals: false,
       allow_ad_personalization_signals: false
     });
@@ -41,6 +61,6 @@ function gtag(){window.dataLayer.push(arguments);}
 </script>
 </head><body class="ledger-page"><header class="global-nav"><a class="brand" href="/"><span class="brand-glyph">ATE</span><span>AIToolsEssentials</span></a><button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button><nav class="nav-links" id="site-nav"><a href="/tools/">Tools</a><a href="/comparisons/">Compare</a><a href="/price-changes/">Price alerts</a><a href="/newsletter/">Newsletter</a><a href="/founders/">For founders</a><!-- AIT SPONSOR NAV START --><a href="/sponsor/" rel="nofollow">Sponsor</a><!-- AIT SPONSOR NAV END --></nav><!-- AIT HEADER SEARCH START --><form class="ait-hs" id="ait-hs" role="search" action="/search/" method="get" autocomplete="off"><span class="ait-hs-ico" aria-hidden="true">⌕</span><input class="ait-hs-input" id="ait-hs-input" type="search" name="q" placeholder="Search…" aria-label="Search AIToolsEssentials" role="combobox" aria-expanded="false" aria-controls="ait-hs-list" aria-autocomplete="list" autocomplete="off" autocapitalize="off" spellcheck="false" enterkeyhint="search"><ul class="ait-hs-list" id="ait-hs-list" role="listbox" aria-label="Search suggestions" hidden></ul></form><!-- AIT HEADER SEARCH END --></header><main class="container"><nav aria-label="Breadcrumb" style="margin-top:1rem;"><a href="/">Home</a> › Guides</nav><section class="hero"><h1>Official AI Vendor Guides</h1><p class="lead">Quick summaries of official docs and blogs from major AI vendors, so you can find what you need without wading through marketing.</p></section><section><div class="content-hub-grid"><article class="content-hub-card"><span>OpenAI ecosystem</span><h3><a href="/guides/official/openai/">OpenAI</a></h3><p>ChatGPT, API, embeddings, and GPT-5 roadmap.</p></article><article class="content-hub-card"><span>Anthropic ecosystem</span><h3><a href="/guides/official/anthropic-claude/">Anthropic Claude</a></h3><p>Claude model family, safety notes, and API usage.</p></article><article class="content-hub-card"><span>Google ecosystem</span><h3><a href="/guides/official/google-gemini/">Google Gemini</a></h3><p>Gemini models, Workspace AI, and research updates.</p></article><article class="content-hub-card"><span>Meta ecosystem</span><h3><a href="/guides/official/meta-ai/">Meta AI</a></h3><p>Llama models, AI research, and open-source releases.</p></article><article class="content-hub-card"><span>Microsoft ecosystem</span><h3><a href="/guides/official/microsoft-copilot/">Microsoft Copilot</a></h3><p>Copilot Studio, 365 agent workflows, and enterprise adoption.</p></article><article class="content-hub-card"><span>Open-weight</span><h3><a href="/guides/official/mistral-ai/">Mistral AI</a></h3><p>Mistral model family, API endpoints, and open-weight releases.</p></article><article class="content-hub-card"><span>Research search</span><h3><a href="/guides/official/perplexity/">Perplexity</a></h3><p>Search-focused AI, research assistant, and answer engine updates.</p></article><article class="content-hub-card"><span>Reasoning models</span><h3><a href="/guides/official/deepseek/">DeepSeek</a></h3><p>DeepSeek-Chat, DeepSeek-Coder, R1 reasoning, and API integration.</p></article><article class="content-hub-card"><span>Alibaba Cloud AI</span><h3><a href="/guides/official/qwen/">Qwen</a></h3><p>Qwen3.8 family, Qwen Code CLI, agent workflows, and multimodal tools.</p></article><article class="content-hub-card"><span>On-device AI</span><h3><a href="/guides/official/apple-intelligence/">Apple Intelligence</a></h3><p>On-device intelligence, Siri, Visual Intelligence, and Private Cloud Compute.</p></article><article class="content-hub-card"><span>Enterprise AI</span><h3><a href="/guides/official/cohere/">Cohere</a></h3><p>Command A+, embeddings, RAG, North Automations, and enterprise deployments.</p></article><article class="content-hub-card"><span>xAI ecosystem</span><h3><a href="/guides/official/xai-grok-bot/">xAI (Grok / Bot)</a></h3><p>Official guides for Grok models, real-time X data, and Grok Bot automation.</p></article></div></section><div id="share-row" hidden></div>
   </main>
-<footer style="margin-top:2rem;padding-top:1rem;border-top:1px solid #333;color:#888;"><p>© <span id="year"></span> AIToolsEssentials · <a href="mailto:contact@aitoolsessentials.com">Contact</a></p><a href="../../legal/about.html">About</a><a href="../../legal/privacy.html">Privacy</a><a href="../../legal/terms.html">Terms</a><a href="../../legal/corrections.html">Corrections</a><a href="mailto:contact@aitoolsessentials.com">Contact</a><a href="/embeds/">Embeds</a><a href="/sponsor/" rel="nofollow">Sponsor us</a></footer><script>document.getElementById('year').textContent=new Date().getFullYear()</script><script src="../../js/site.js?v=505d3293d6b1"></script><script src="/js/cookie-consent.js?v=ec8b965cd1f1" defer"></script>
-<script src="../../js/analytics.js?v=5251770fe5e5" defer></script>
+<footer style="margin-top:2rem;padding-top:1rem;border-top:1px solid #333;color:#888;"><p>© <span id="year"></span> AIToolsEssentials · <a href="mailto:contact@aitoolsessentials.com">Contact</a></p><a href="../../legal/about.html">About</a><a href="../../legal/privacy.html">Privacy</a><a href="../../legal/terms.html">Terms</a><a href="../../legal/corrections.html">Corrections</a><a href="mailto:contact@aitoolsessentials.com">Contact</a><a href="/embeds/">Embeds</a><a href="/sponsor/" rel="nofollow">Sponsor us</a></footer><script>document.getElementById('year').textContent=new Date().getFullYear()</script><script src="../../js/site.js?v=505d3293d6b1"></script><script src="/js/cookie-consent.js?v=836c559c47cb" defer"></script>
+<script src="../../js/analytics.js?v=a198189b0ed0" defer></script>
 <!-- AIT HEADER SEARCH SCRIPTS --><script src="/js/search-core.js?v=de9f1bb298af" defer></script><script src="/js/header-search.js?v=28a752f70fd3" defer></script></body></html>

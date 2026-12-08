@@ -11,14 +11,33 @@ function gtag(){window.dataLayer.push(arguments);}
 (function () {
   var KEY = 'aitoolsessentials.cookie_consent.v1';
   var SRC = 'https://www.googletagmanager.com/gtag/js?id=G-BZS7L3VVQE';
-  function allowed() {
-    try { return localStorage.getItem(KEY) === 'accepted'; }
-    catch (e) { return false; }
+  gtag('consent', 'default', {
+    analytics_storage: 'denied',
+    ad_storage: 'denied',
+    ad_user_data: 'denied',
+    ad_personalization: 'denied',
+    region: ['AT','BE','BG','HR','CY','CZ','DK','EE','FI','FR','DE','GR','HU','IS','IE','IT','LV','LI','LT','LU','MT','NL','NO','PL','PT','RO','SK','SI','ES','SE','GB','CH']
+  });
+  gtag('consent', 'default', {
+    analytics_storage: 'granted',
+    ad_storage: 'denied',
+    ad_user_data: 'denied',
+    ad_personalization: 'denied'
+  });
+  function stored() {
+    try { return localStorage.getItem(KEY); }
+    catch (e) { return null; }
   }
-  window._aitools_ga_allowed = allowed;
+  function applyStored() {
+    if (window._aitools_ga_consent_applied) return;
+    window._aitools_ga_consent_applied = true;
+    var choice = stored();
+    if (choice === 'accepted') gtag('consent', 'update', { analytics_storage: 'granted' });
+    else if (choice === 'declined') gtag('consent', 'update', { analytics_storage: 'denied' });
+  }
   function start() {
     if (window._aitools_ga_started) return;
-    if (!allowed()) return;
+    applyStored();
     var host = location.hostname.replace(/^www\./, '');
     if (host !== 'aitoolsessentials.com') return;
     window._aitools_ga_started = true;
@@ -28,6 +47,7 @@ function gtag(){window.dataLayer.push(arguments);}
     document.head.appendChild(s);
     gtag('js', new Date());
     gtag('config', 'G-BZS7L3VVQE', {
+      page_location: location.origin + location.pathname,
       allow_google_signals: false,
       allow_ad_personalization_signals: false
     });
@@ -80,5 +100,5 @@ function gtag(){window.dataLayer.push(arguments);}
   </main>
 <footer class="footer" data-footer="site"><nav class="footer-row" aria-label="Site"><a href="/tools/">Tools</a><a href="/comparisons/">Compare</a><a href="/price-changes/">Price alerts</a><a href="/newsletter/">Newsletter</a><a href="/founders/">For founders</a><a href="/sponsor/" rel="nofollow">Sponsor us</a><a href="/submit-tool.html">Submit a tool</a><a href="/faq.html">FAQ</a><a href="/contact.html">Contact</a></nav><nav class="footer-row footer-row-small" aria-label="About"><a href="/legal/about.html">About</a><a href="/search/">Search</a><a href="/methodology/">How we review</a><a href="/legal/affiliate-disclosure.html">Affiliate disclosure</a><a href="/legal/corrections.html">Corrections</a><a href="mailto:contact@aitoolsessentials.com">Contact</a><a href="/legal/privacy.html">Privacy</a><a href="/legal/terms.html">Terms</a><a href="/embeds/">Embeds</a></nav><p class="footer-colophon">© 2026 AIToolsEssentials. Keep, Test, Cut by AIToolsEssentials, 1090 West Foothill, Claremont, CA 91711. Every email has an unsubscribe link.</p></footer>
 <div class="article-shell"><p style="text-align:center;color:#555">Already use a tool we review? <a href="/community/test-report.html">Report your results instead →</a></p></div>
-<script src="js/site.js?v=505d3293d6b1"></script><script src="/js/cookie-consent.js?v=ec8b965cd1f1" defer></script><script src="js/analytics.js?v=5251770fe5e5" defer></script>
+<script src="js/site.js?v=505d3293d6b1"></script><script src="/js/cookie-consent.js?v=836c559c47cb" defer></script><script src="js/analytics.js?v=a198189b0ed0" defer></script>
 <script>document.addEventListener('DOMContentLoaded',function(){var params=new URLSearchParams(window.location.search);if(params.get('verified')==='1'){var thanks=document.getElementById('verified-thanks');if(thanks)thanks.hidden=false;}if(params.get('submitted')==='1'){var form=document.getElementById('tool-submission');if(form)form.innerHTML='<div class="form-success"><h3>Free queue received</h3><p>Your tool is in the free queue. The free path stays open.</p><aside class="submit-lane" id="verified-offer-thanks"><p class="kicker">Optional</p><h2>Verified fast lane. $79.</h2><p>Paying $79 only speeds up the review: a written decision within one working day. It never changes a score or a ranking. If we decline, the $79 is refunded.</p><p><a class="button button-blue" href="https://buy.stripe.com/7sY6oG3Ed2SF7JZ3eD0x205" rel="external noopener nofollow">Pay $79 for the Verified fast lane</a></p></aside><p><a href="tools/">Browse reviewed tools</a></p></div>';}});</script><!-- AIT HEADER SEARCH SCRIPTS --><script src="/js/search-core.js?v=de9f1bb298af" defer></script><script src="/js/header-search.js?v=28a752f70fd3" defer></script></body></html>

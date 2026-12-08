@@ -13,14 +13,33 @@ function gtag(){window.dataLayer.push(arguments);}
 (function () {
   var KEY = 'aitoolsessentials.cookie_consent.v1';
   var SRC = 'https://www.googletagmanager.com/gtag/js?id=G-BZS7L3VVQE';
-  function allowed() {
-    try { return localStorage.getItem(KEY) === 'accepted'; }
-    catch (e) { return false; }
+  gtag('consent', 'default', {
+    analytics_storage: 'denied',
+    ad_storage: 'denied',
+    ad_user_data: 'denied',
+    ad_personalization: 'denied',
+    region: ['AT','BE','BG','HR','CY','CZ','DK','EE','FI','FR','DE','GR','HU','IS','IE','IT','LV','LI','LT','LU','MT','NL','NO','PL','PT','RO','SK','SI','ES','SE','GB','CH']
+  });
+  gtag('consent', 'default', {
+    analytics_storage: 'granted',
+    ad_storage: 'denied',
+    ad_user_data: 'denied',
+    ad_personalization: 'denied'
+  });
+  function stored() {
+    try { return localStorage.getItem(KEY); }
+    catch (e) { return null; }
   }
-  window._aitools_ga_allowed = allowed;
+  function applyStored() {
+    if (window._aitools_ga_consent_applied) return;
+    window._aitools_ga_consent_applied = true;
+    var choice = stored();
+    if (choice === 'accepted') gtag('consent', 'update', { analytics_storage: 'granted' });
+    else if (choice === 'declined') gtag('consent', 'update', { analytics_storage: 'denied' });
+  }
   function start() {
     if (window._aitools_ga_started) return;
-    if (!allowed()) return;
+    applyStored();
     var host = location.hostname.replace(/^www\./, '');
     if (host !== 'aitoolsessentials.com') return;
     window._aitools_ga_started = true;
@@ -30,6 +49,7 @@ function gtag(){window.dataLayer.push(arguments);}
     document.head.appendChild(s);
     gtag('js', new Date());
     gtag('config', 'G-BZS7L3VVQE', {
+      page_location: location.origin + location.pathname,
       allow_google_signals: false,
       allow_ad_personalization_signals: false
     });
@@ -40,6 +60,6 @@ function gtag(){window.dataLayer.push(arguments);}
 </script>
 </head><body><header class="global-nav"><a class="brand" href="/"><span class="brand-glyph">ATE</span><span>AIToolsEssentials</span></a><button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button><nav class="nav-links" id="site-nav"><a href="/tools/">Tools</a><a href="/comparisons/">Compare</a><a href="/price-changes/">Price alerts</a><a href="/newsletter/">Newsletter</a><a href="/founders/">For founders</a><!-- AIT SPONSOR NAV START --><a href="/sponsor/" rel="nofollow">Sponsor</a><!-- AIT SPONSOR NAV END --></nav><!-- AIT HEADER SEARCH START --><form class="ait-hs" id="ait-hs" role="search" action="/search/" method="get" autocomplete="off"><span class="ait-hs-ico" aria-hidden="true">⌕</span><input class="ait-hs-input" id="ait-hs-input" type="search" name="q" placeholder="Search…" aria-label="Search AIToolsEssentials" role="combobox" aria-expanded="false" aria-controls="ait-hs-list" aria-autocomplete="list" autocomplete="off" autocapitalize="off" spellcheck="false" enterkeyhint="search"><ul class="ait-hs-list" id="ait-hs-list" role="listbox" aria-label="Search suggestions" hidden></ul></form><!-- AIT HEADER SEARCH END --></header><main><section class="scene scene-dark"><div class="howto-hero"><p class="kicker">How-to · Shortwave</p><h1>How to get started with Shortwave for AI email</h1><p class="subhead">A practical Shortwave setup path: connect Gmail, configure AI triage, test search and scheduled send, then decide if the paid tier earns its seat.</p><p class="howto-disclaimer">Setup commands, limits, and security terms change. Follow the linked official documentation before running anything.</p><p><a class="button button-blue" href="/newsletter/" style="margin-left:8px">Keep, Test, Cut</a></p></div></section><section class="scene scene-light"><article class="howto-article"><div class="howto-callout"><strong>Before you start</strong><p>Use a test profile, synthetic data, and no production credentials. This guide is strategy and evaluation guidance, not managed implementation or support.</p></div><ol class="howto-steps"><li><h2>Connect your Gmail account</h2><p>Sign in with Google and grant Shortwave access to your Gmail. Start with a personal or secondary email if you want to test before committing your primary inbox.</p></li><li><h2>Configure AI triage</h2><p>Let Shortwave analyze your inbox and suggest triage rules. Review the suggestions and adjust what gets pinned, snoozed, or bundled.</p></li><li><h2>Test AI search</h2><p>Try searching your email history using natural language. Compare results with Gmail native search to see if the AI search saves you time.</p></li><li><h2>Try scheduled send and reminders</h2><p>Schedule an email to send later and set a reminder to follow up. Decide if these features justify a paid tier for your workflow.</p></li><li><h2>Decide on the paid tier</h2><p>If you process 50+ emails daily and the free tier limits interrupt your workflow, compare Business $30/seat against your time savings.</p></li></ol><section class="howto-check"><h2>Completion checklist</h2><ul><li>Gmail connected</li><li>AI triage configured</li><li>AI search tested</li><li>Scheduled send tested</li><li>Paid tier decision made</li></ul></section><section class="howto-sources"><h2>Official sources</h2><ul><li><a href="https://www.shortwave.com/" target="_blank" rel="external noopener">Shortwave ↗</a></li><li><a href="https://www.shortwave.com/pricing/" target="_blank" rel="external noopener">Shortwave pricing ↗</a></li></ul></section><p class="howto-next"><a class="button button-blue" href="../tools/shortwave/">Review tool →</a><a class="button button-dark" href="../decision-brief.html">Create a decision brief</a></p></article></section>
 </main><div id="share-row" hidden></div>
-  <footer class="footer" data-footer="site"><nav class="footer-row" aria-label="Site"><a href="/tools/">Tools</a><a href="/comparisons/">Compare</a><a href="/price-changes/">Price alerts</a><a href="/newsletter/">Newsletter</a><a href="/founders/">For founders</a><a href="/sponsor/" rel="nofollow">Sponsor us</a><a href="/submit-tool.html">Submit a tool</a><a href="/faq.html">FAQ</a><a href="/contact.html">Contact</a></nav><nav class="footer-row footer-row-small" aria-label="About"><a href="/legal/about.html">About</a><a href="/search/">Search</a><a href="/methodology/">How we review</a><a href="/legal/affiliate-disclosure.html">Affiliate disclosure</a><a href="/legal/corrections.html">Corrections</a><a href="mailto:contact@aitoolsessentials.com">Contact</a><a href="/legal/privacy.html">Privacy</a><a href="/legal/terms.html">Terms</a><a href="/embeds/">Embeds</a></nav><p class="footer-colophon">© 2026 AIToolsEssentials. Keep, Test, Cut by AIToolsEssentials, 1090 West Foothill, Claremont, CA 91711. Every email has an unsubscribe link.</p></footer><script src="../js/site.js?v=505d3293d6b1"></script><script src="/js/cookie-consent.js?v=ec8b965cd1f1" defer"></script>
-<script src="../js/analytics.js?v=5251770fe5e5" defer></script>
+  <footer class="footer" data-footer="site"><nav class="footer-row" aria-label="Site"><a href="/tools/">Tools</a><a href="/comparisons/">Compare</a><a href="/price-changes/">Price alerts</a><a href="/newsletter/">Newsletter</a><a href="/founders/">For founders</a><a href="/sponsor/" rel="nofollow">Sponsor us</a><a href="/submit-tool.html">Submit a tool</a><a href="/faq.html">FAQ</a><a href="/contact.html">Contact</a></nav><nav class="footer-row footer-row-small" aria-label="About"><a href="/legal/about.html">About</a><a href="/search/">Search</a><a href="/methodology/">How we review</a><a href="/legal/affiliate-disclosure.html">Affiliate disclosure</a><a href="/legal/corrections.html">Corrections</a><a href="mailto:contact@aitoolsessentials.com">Contact</a><a href="/legal/privacy.html">Privacy</a><a href="/legal/terms.html">Terms</a><a href="/embeds/">Embeds</a></nav><p class="footer-colophon">© 2026 AIToolsEssentials. Keep, Test, Cut by AIToolsEssentials, 1090 West Foothill, Claremont, CA 91711. Every email has an unsubscribe link.</p></footer><script src="../js/site.js?v=505d3293d6b1"></script><script src="/js/cookie-consent.js?v=836c559c47cb" defer"></script>
+<script src="../js/analytics.js?v=a198189b0ed0" defer></script>
 <!-- AIT HEADER SEARCH SCRIPTS --><script src="/js/search-core.js?v=de9f1bb298af" defer></script><script src="/js/header-search.js?v=28a752f70fd3" defer></script></body></html>

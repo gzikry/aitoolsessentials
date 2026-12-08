@@ -13,14 +13,33 @@ function gtag(){window.dataLayer.push(arguments);}
 (function () {
   var KEY = 'aitoolsessentials.cookie_consent.v1';
   var SRC = 'https://www.googletagmanager.com/gtag/js?id=G-BZS7L3VVQE';
-  function allowed() {
-    try { return localStorage.getItem(KEY) === 'accepted'; }
-    catch (e) { return false; }
+  gtag('consent', 'default', {
+    analytics_storage: 'denied',
+    ad_storage: 'denied',
+    ad_user_data: 'denied',
+    ad_personalization: 'denied',
+    region: ['AT','BE','BG','HR','CY','CZ','DK','EE','FI','FR','DE','GR','HU','IS','IE','IT','LV','LI','LT','LU','MT','NL','NO','PL','PT','RO','SK','SI','ES','SE','GB','CH']
+  });
+  gtag('consent', 'default', {
+    analytics_storage: 'granted',
+    ad_storage: 'denied',
+    ad_user_data: 'denied',
+    ad_personalization: 'denied'
+  });
+  function stored() {
+    try { return localStorage.getItem(KEY); }
+    catch (e) { return null; }
   }
-  window._aitools_ga_allowed = allowed;
+  function applyStored() {
+    if (window._aitools_ga_consent_applied) return;
+    window._aitools_ga_consent_applied = true;
+    var choice = stored();
+    if (choice === 'accepted') gtag('consent', 'update', { analytics_storage: 'granted' });
+    else if (choice === 'declined') gtag('consent', 'update', { analytics_storage: 'denied' });
+  }
   function start() {
     if (window._aitools_ga_started) return;
-    if (!allowed()) return;
+    applyStored();
     var host = location.hostname.replace(/^www\./, '');
     if (host !== 'aitoolsessentials.com') return;
     window._aitools_ga_started = true;
@@ -30,6 +49,7 @@ function gtag(){window.dataLayer.push(arguments);}
     document.head.appendChild(s);
     gtag('js', new Date());
     gtag('config', 'G-BZS7L3VVQE', {
+      page_location: location.origin + location.pathname,
       allow_google_signals: false,
       allow_ad_personalization_signals: false
     });
@@ -39,5 +59,5 @@ function gtag(){window.dataLayer.push(arguments);}
 })();
 </script>
 </head><body><header class="global-nav"><a class="brand" href="/"><span class="brand-glyph">ATE</span><span>AIToolsEssentials</span></a><button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button><nav class="nav-links" id="site-nav"><a href="/tools/">Tools</a><a href="/comparisons/">Compare</a><a href="/price-changes/">Price alerts</a><a href="/newsletter/">Newsletter</a><a href="/founders/">For founders</a><!-- AIT SPONSOR NAV START --><a href="/sponsor/" rel="nofollow">Sponsor</a><!-- AIT SPONSOR NAV END --></nav><!-- AIT HEADER SEARCH START --><form class="ait-hs" id="ait-hs" role="search" action="/search/" method="get" autocomplete="off"><span class="ait-hs-ico" aria-hidden="true">⌕</span><input class="ait-hs-input" id="ait-hs-input" type="search" name="q" placeholder="Search…" aria-label="Search AIToolsEssentials" role="combobox" aria-expanded="false" aria-controls="ait-hs-list" aria-autocomplete="list" autocomplete="off" autocapitalize="off" spellcheck="false" enterkeyhint="search"><ul class="ait-hs-list" id="ait-hs-list" role="listbox" aria-label="Search suggestions" hidden></ul></form><!-- AIT HEADER SEARCH END --></header><main><section class="scene scene-dark"><div style="max-width:920px;margin:0 auto;padding:86px 28px 68px;text-align:center"><p class="kicker light">Site status</p><h1>Coverage and freshness snapshot.</h1><p class="subhead">A transparent status page for what the site tracks and how to verify updates.</p></div></section><section class="scene scene-light content-hub"><div class="article-shell"><div class="score-card"><span>Generated 2026-12-06</span><h2>147 tools · 531 HTML pages</h2><p>Feeds, sitemap, stack utilities, alternatives pages, and correction modules are generated through the static pipeline.</p><p><span style="font-weight:700">Evidence freshness:</span> 3/147 pricing records checked on 2026-12-06 · 144 older records · 0 undated/invalid · 5 hardware records.</p><p><a class="button button-blue" href="/site-status.json">View JSON status</a><a class="button button-blue" href="/changelog/" style="margin-left:8px">View changelog</a></p></div></div></section></main><div id="share-row" hidden></div>
-  <footer class="footer" data-footer="site"><nav class="footer-row" aria-label="Site"><a href="/tools/">Tools</a><a href="/comparisons/">Compare</a><a href="/price-changes/">Price alerts</a><a href="/newsletter/">Newsletter</a><a href="/founders/">For founders</a><a href="/sponsor/" rel="nofollow">Sponsor us</a><a href="/submit-tool.html">Submit a tool</a><a href="/faq.html">FAQ</a><a href="/contact.html">Contact</a></nav><nav class="footer-row footer-row-small" aria-label="About"><a href="/legal/about.html">About</a><a href="/search/">Search</a><a href="/methodology/">How we review</a><a href="/legal/affiliate-disclosure.html">Affiliate disclosure</a><a href="/legal/corrections.html">Corrections</a><a href="mailto:contact@aitoolsessentials.com">Contact</a><a href="/legal/privacy.html">Privacy</a><a href="/legal/terms.html">Terms</a><a href="/embeds/">Embeds</a></nav><p class="footer-colophon">© 2026 AIToolsEssentials. Keep, Test, Cut by AIToolsEssentials, 1090 West Foothill, Claremont, CA 91711. Every email has an unsubscribe link.</p></footer><script src="/js/site.js?v=505d3293d6b1" defer></script><script src="/js/analytics.js?v=5251770fe5e5" defer></script><!-- AIT HEADER SEARCH SCRIPTS --><script src="/js/search-core.js?v=de9f1bb298af" defer></script><script src="/js/header-search.js?v=28a752f70fd3" defer></script><script src="../js/cookie-consent.js?v=ec8b965cd1f1" defer></script>
+  <footer class="footer" data-footer="site"><nav class="footer-row" aria-label="Site"><a href="/tools/">Tools</a><a href="/comparisons/">Compare</a><a href="/price-changes/">Price alerts</a><a href="/newsletter/">Newsletter</a><a href="/founders/">For founders</a><a href="/sponsor/" rel="nofollow">Sponsor us</a><a href="/submit-tool.html">Submit a tool</a><a href="/faq.html">FAQ</a><a href="/contact.html">Contact</a></nav><nav class="footer-row footer-row-small" aria-label="About"><a href="/legal/about.html">About</a><a href="/search/">Search</a><a href="/methodology/">How we review</a><a href="/legal/affiliate-disclosure.html">Affiliate disclosure</a><a href="/legal/corrections.html">Corrections</a><a href="mailto:contact@aitoolsessentials.com">Contact</a><a href="/legal/privacy.html">Privacy</a><a href="/legal/terms.html">Terms</a><a href="/embeds/">Embeds</a></nav><p class="footer-colophon">© 2026 AIToolsEssentials. Keep, Test, Cut by AIToolsEssentials, 1090 West Foothill, Claremont, CA 91711. Every email has an unsubscribe link.</p></footer><script src="/js/site.js?v=505d3293d6b1" defer></script><script src="/js/analytics.js?v=a198189b0ed0" defer></script><!-- AIT HEADER SEARCH SCRIPTS --><script src="/js/search-core.js?v=de9f1bb298af" defer></script><script src="/js/header-search.js?v=28a752f70fd3" defer></script><script src="../js/cookie-consent.js?v=836c559c47cb" defer></script>
 </body></html>

@@ -70,12 +70,11 @@
 
   function track(goal) {
     if (typeof gtag !== 'function') return;
-    if (typeof window._aitools_ga_allowed === 'function' && !window._aitools_ga_allowed()) return;
     gtag('event', 'conversion_' + goal);
   }
 
-  // Custom events only on the production host. The gtag snippet in <head> still
-  // records the page view wherever the page is opened.
+  // Custom events only on the production host. Consent Mode in the head tag
+  // decides whether analytics cookies are set. The event itself still goes to gtag.
   if (location.hostname === SITE_HOST || location.hostname === 'www.' + SITE_HOST) {
     if (window._aitools_goals_init) return;
     window._aitools_goals_init = true;

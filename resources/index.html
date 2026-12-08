@@ -13,14 +13,33 @@ function gtag(){window.dataLayer.push(arguments);}
 (function () {
   var KEY = 'aitoolsessentials.cookie_consent.v1';
   var SRC = 'https://www.googletagmanager.com/gtag/js?id=G-BZS7L3VVQE';
-  function allowed() {
-    try { return localStorage.getItem(KEY) === 'accepted'; }
-    catch (e) { return false; }
+  gtag('consent', 'default', {
+    analytics_storage: 'denied',
+    ad_storage: 'denied',
+    ad_user_data: 'denied',
+    ad_personalization: 'denied',
+    region: ['AT','BE','BG','HR','CY','CZ','DK','EE','FI','FR','DE','GR','HU','IS','IE','IT','LV','LI','LT','LU','MT','NL','NO','PL','PT','RO','SK','SI','ES','SE','GB','CH']
+  });
+  gtag('consent', 'default', {
+    analytics_storage: 'granted',
+    ad_storage: 'denied',
+    ad_user_data: 'denied',
+    ad_personalization: 'denied'
+  });
+  function stored() {
+    try { return localStorage.getItem(KEY); }
+    catch (e) { return null; }
   }
-  window._aitools_ga_allowed = allowed;
+  function applyStored() {
+    if (window._aitools_ga_consent_applied) return;
+    window._aitools_ga_consent_applied = true;
+    var choice = stored();
+    if (choice === 'accepted') gtag('consent', 'update', { analytics_storage: 'granted' });
+    else if (choice === 'declined') gtag('consent', 'update', { analytics_storage: 'denied' });
+  }
   function start() {
     if (window._aitools_ga_started) return;
-    if (!allowed()) return;
+    applyStored();
     var host = location.hostname.replace(/^www\./, '');
     if (host !== 'aitoolsessentials.com') return;
     window._aitools_ga_started = true;
@@ -30,6 +49,7 @@ function gtag(){window.dataLayer.push(arguments);}
     document.head.appendChild(s);
     gtag('js', new Date());
     gtag('config', 'G-BZS7L3VVQE', {
+      page_location: location.origin + location.pathname,
       allow_google_signals: false,
       allow_ad_personalization_signals: false
     });
@@ -39,5 +59,5 @@ function gtag(){window.dataLayer.push(arguments);}
 })();
 </script>
 </head><body><header class="global-nav"><a class="brand" href="/"><span class="brand-glyph">ATE</span><span>AIToolsEssentials</span></a><button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button><nav class="nav-links" id="site-nav"><a href="/tools/">Tools</a><a href="/comparisons/">Compare</a><a href="/price-changes/">Price alerts</a><a href="/newsletter/">Newsletter</a><a href="/founders/">For founders</a><!-- AIT SPONSOR NAV START --><a href="/sponsor/" rel="nofollow">Sponsor</a><!-- AIT SPONSOR NAV END --></nav><!-- AIT HEADER SEARCH START --><form class="ait-hs" id="ait-hs" role="search" action="/search/" method="get" autocomplete="off"><span class="ait-hs-ico" aria-hidden="true">⌕</span><input class="ait-hs-input" id="ait-hs-input" type="search" name="q" placeholder="Search…" aria-label="Search AIToolsEssentials" role="combobox" aria-expanded="false" aria-controls="ait-hs-list" aria-autocomplete="list" autocomplete="off" autocapitalize="off" spellcheck="false" enterkeyhint="search"><ul class="ait-hs-list" id="ait-hs-list" role="listbox" aria-label="Search suggestions" hidden></ul></form><!-- AIT HEADER SEARCH END --></header><main><section class="scene scene-dark"><div style="max-width:920px;margin:0 auto;padding:86px 28px 68px;text-align:center"><p class="kicker light">Resource library</p><h1>Checklists and prompts for choosing AI tools.</h1><p class="subhead">Use practical worksheets, scorecards, and prompt templates before connecting data, inviting a team, or paying annually.</p></div></section><section class="scene scene-light content-hub"><div class="article-shell wide"><div class="content-hub-grid"><article class="content-hub-card"><span>Buyer checklist</span><h3><a href="/resources/ai-tool-evaluation-checklist.html">AI Tool Evaluation Checklist</a></h3><p>A practical checklist for testing an AI tool before you connect data, invite a team, or pay annually.</p><a class="button button-blue small" href="/resources/ai-tool-evaluation-checklist.html">Open resource</a></article><article class="content-hub-card"><span>Trust checklist</span><h3><a href="/resources/ai-tool-security-questions.html">AI Tool Security Questions</a></h3><p>Questions to ask before putting company, client, student, or customer data into an AI tool.</p><a class="button button-blue small" href="/resources/ai-tool-security-questions.html">Open resource</a></article><article class="content-hub-card"><span>Cost worksheet</span><h3><a href="/resources/ai-pricing-audit-worksheet.html">AI Pricing Audit Worksheet</a></h3><p>A lightweight worksheet for reducing AI subscription sprawl across a team or solo business.</p><a class="button button-blue small" href="/resources/ai-pricing-audit-worksheet.html">Open resource</a></article><article class="content-hub-card"><span>Stack template</span><h3><a href="/resources/ai-stack-planning-template.html">AI Stack Planning Template</a></h3><p>A template for designing a small AI stack by role, budget, risk, and weekly workflow.</p><a class="button button-blue small" href="/resources/ai-stack-planning-template.html">Open resource</a></article><article class="content-hub-card"><span>Comparison template</span><h3><a href="/resources/ai-tool-comparison-scorecard.html">AI Tool Comparison Scorecard</a></h3><p>A scorecard for comparing two or three AI tools before choosing one.</p><a class="button button-blue small" href="/resources/ai-tool-comparison-scorecard.html">Open resource</a></article><article class="content-hub-card"><span>Prompt template</span><h3><a href="/resources/prompt-template-tool-testing.html">Prompt Template for Testing AI Tools</a></h3><p>A reusable prompt for stress-testing an AI assistant, writing tool, research tool, or workflow tool.</p><a class="button button-blue small" href="/resources/prompt-template-tool-testing.html">Open resource</a></article><article class="content-hub-card"><span>Prompt template</span><h3><a href="/resources/prompt-template-ai-research.html">Prompt Template for AI Research</a></h3><p>A cautious research prompt that asks an AI tool for sources, uncertainty, and verification steps.</p><a class="button button-blue small" href="/resources/prompt-template-ai-research.html">Open resource</a></article><article class="content-hub-card"><span>Prompt template</span><h3><a href="/resources/prompt-template-automation-workflow.html">Prompt Template for AI Automation Workflows</a></h3><p>A planning prompt for turning a repetitive business process into a safe AI-assisted automation.</p><a class="button button-blue small" href="/resources/prompt-template-automation-workflow.html">Open resource</a></article></div></div></section></main><div id="share-row" hidden></div>
-  <footer class="footer" data-footer="site"><nav class="footer-row" aria-label="Site"><a href="/tools/">Tools</a><a href="/comparisons/">Compare</a><a href="/price-changes/">Price alerts</a><a href="/newsletter/">Newsletter</a><a href="/founders/">For founders</a><a href="/sponsor/" rel="nofollow">Sponsor us</a><a href="/submit-tool.html">Submit a tool</a><a href="/faq.html">FAQ</a><a href="/contact.html">Contact</a></nav><nav class="footer-row footer-row-small" aria-label="About"><a href="/legal/about.html">About</a><a href="/search/">Search</a><a href="/methodology/">How we review</a><a href="/legal/affiliate-disclosure.html">Affiliate disclosure</a><a href="/legal/corrections.html">Corrections</a><a href="mailto:contact@aitoolsessentials.com">Contact</a><a href="/legal/privacy.html">Privacy</a><a href="/legal/terms.html">Terms</a><a href="/embeds/">Embeds</a></nav><p class="footer-colophon">© 2026 AIToolsEssentials. Keep, Test, Cut by AIToolsEssentials, 1090 West Foothill, Claremont, CA 91711. Every email has an unsubscribe link.</p></footer><script src="/js/site.js?v=505d3293d6b1" defer></script><script src="/js/analytics.js?v=5251770fe5e5" defer></script><script src="../js/cookie-consent.js?v=ec8b965cd1f1" defer></script>
+  <footer class="footer" data-footer="site"><nav class="footer-row" aria-label="Site"><a href="/tools/">Tools</a><a href="/comparisons/">Compare</a><a href="/price-changes/">Price alerts</a><a href="/newsletter/">Newsletter</a><a href="/founders/">For founders</a><a href="/sponsor/" rel="nofollow">Sponsor us</a><a href="/submit-tool.html">Submit a tool</a><a href="/faq.html">FAQ</a><a href="/contact.html">Contact</a></nav><nav class="footer-row footer-row-small" aria-label="About"><a href="/legal/about.html">About</a><a href="/search/">Search</a><a href="/methodology/">How we review</a><a href="/legal/affiliate-disclosure.html">Affiliate disclosure</a><a href="/legal/corrections.html">Corrections</a><a href="mailto:contact@aitoolsessentials.com">Contact</a><a href="/legal/privacy.html">Privacy</a><a href="/legal/terms.html">Terms</a><a href="/embeds/">Embeds</a></nav><p class="footer-colophon">© 2026 AIToolsEssentials. Keep, Test, Cut by AIToolsEssentials, 1090 West Foothill, Claremont, CA 91711. Every email has an unsubscribe link.</p></footer><script src="/js/site.js?v=505d3293d6b1" defer></script><script src="/js/analytics.js?v=a198189b0ed0" defer></script><script src="../js/cookie-consent.js?v=836c559c47cb" defer></script>
 <!-- AIT HEADER SEARCH SCRIPTS --><script src="/js/search-core.js?v=de9f1bb298af" defer></script><script src="/js/header-search.js?v=28a752f70fd3" defer></script></body></html>

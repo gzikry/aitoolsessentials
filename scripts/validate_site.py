@@ -1271,7 +1271,7 @@ def main():
         if not has_ga_tag(text) or 'js/analytics.js' not in text:
             untracked_pages.append(str(rel))
         if '<script async src="https://www.googletagmanager.com/gtag/js' in text:
-            untracked_pages.append(str(rel) + ' (loads before consent)')
+            untracked_pages.append(str(rel) + ' (static gtag.js loader; must stay host-gated)')
         if 'plausible.io/js/script.js' in text:
             plausible_pages.append(str(rel))
     if untracked_pages:
