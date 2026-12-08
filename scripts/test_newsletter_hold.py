@@ -115,6 +115,26 @@ def main() -> None:
     ):
         errors.append("sponsor_chrome and newsletter_hold import each other")
 
+    banned = (
+        "Premium members get alerts first",
+        "$12/month research membership",
+        "Premium $12/month",
+        "Paid Premium",
+        "LAUNCH50",
+    )
+    newsletter_paths = [REPO / "scripts" / "generate_weekly_newsletter.py"]
+    newsletter_paths.extend((REPO / "admin" / "newsletter").glob("*"))
+    for path in newsletter_paths:
+        if not path.is_file() or path.suffix not in {".py", ".html", ".txt"}:
+            continue
+        text = path.read_text(encoding="utf-8", errors="ignore")
+        for phrase in banned:
+            if phrase in text:
+                errors.append(f"{path.relative_to(REPO)} still says {phrase}")
+    home = (REPO / "index.html").read_text(encoding="utf-8")
+    if "Paying never changes a score" in home:
+        errors.append("homepage still says paying never changes a score")
+
     if errors:
         raise SystemExit("\n".join(errors))
 

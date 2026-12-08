@@ -43,22 +43,30 @@ const topSuggest = (q) => {
   return s.length ? s[0] : null;
 };
 
-/* 1. The typo that started this: "halo" for "HOL Registry". Strict matching cannot find it, so the
- *    near-miss fallback has to, and it has to rank the TOOL above comparison pages whose titles
- *    merely contain the name. */
+/* 1. The typo that started this: "halo" for the HOL tools. Strict matching cannot find it, so the
+ *    near-miss fallback has to, and it has to rank a HOL tool above comparison pages whose titles
+ *    merely contain the name. HOL Guard is a closer name than HOL Registry, so either tool is a hit. */
+const holTool = (hit) => hit && hit.type === 'tool' && /^hol-/.test(hit.slug);
 ['halo', 'halo service', 'holo'].forEach((q) => {
   const hit = topSuggest(q);
-  check(`"${q}" should suggest HOL Registry when nothing matches`,
-    hit && hit.slug === 'hol-registry',
+  check(`"${q}" should suggest a HOL tool when nothing matches`,
+    holTool(hit),
     hit ? `got "${hit.name}"` : 'got no suggestion');
 });
 
 /* 2. Terms a reader types that are not in the display name. These regressed to zero results
  *    before the index carried the vendor domain and verified operator aliases. */
-['hashgraph', 'hol.org', 'hol org'].forEach((q) => {
+['hashgraph'].forEach((q) => {
   const hit = topHit(q);
   check(`"${q}" should find HOL Registry outright`,
     hit && hit.slug === 'hol-registry',
+    hit ? `got "${hit.name}"` : 'got no results');
+});
+/* Both HOL Registry and HOL Guard carry the hol.org keyword. */
+['hol.org', 'hol org'].forEach((q) => {
+  const hit = topHit(q);
+  check(`"${q}" should find a HOL tool outright`,
+    holTool(hit),
     hit ? `got "${hit.name}"` : 'got no results');
 });
 
