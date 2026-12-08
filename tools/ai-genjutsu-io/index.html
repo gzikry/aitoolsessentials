@@ -18,16 +18,36 @@
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What does AI Genjutsu cost?", "acceptedAnswer": {"@type": "Answer", "text": "No free tier. Monthly plans: Basic $5.99 (60 credits), Plus $9.99 (120), Pro $24.99 (320). Yearly is 20% off, billed once ($57.50/$95.90/$239.90) with credits still arriving monthly. One-time packs never expire: 10/$1.99, 40/$5.99, 120/$14.99, 360/$34.99. Classic templates cost 5 or 8 credits per video, lion stories 45 and the human-lion duet 60; the Recreator charges a 20-credit analysis plus a generation quote. Failed or safety-blocked jobs return credits automatically. USD, tax excluded."}}, {"@type": "Question", "name": "Is there a free trial?", "acceptedAnswer": {"@type": "Answer", "text": "No. The FAQ states 'AI Genjutsu has no free videos or trial credits.' The smallest purchase is a 10-credit pack for $1.99, which covers two 5-credit videos. A successful video you dislike is not refunded; only failed or moderated generations return credits."}}, {"@type": "Question", "name": "Is this the same as Genjutsu AI at aigenjutsu.app?", "acceptedAnswer": {"@type": "Answer", "text": "No. They are different products on different infrastructure. aigenjutsu.io (this listing) is a template-driven photo-to-video site run by Springtide Labs, LLC; aigenjutsu.app is a reference-video motion-transfer workspace we list separately as Genjutsu AI. This site's own FAQ says it is 'not affiliated with Higgsfield or with other sites or apps that use the word Genjutsu.' The domain is printed in the title so readers can tell them apart."}}, {"@type": "Question", "name": "Do the videos have sound?", "acceptedAnswer": {"@type": "Answer", "text": "Classic templates produce silent 5-second vertical MP4s. The four lion-story templates keep the original performance's complete soundtrack, and the Recreator retains a reference clip's soundtrack when present. The site says it has not verified the original creator of the Sheru Bhai trend and disclaims clearance of third-party rights in AI output, so ask what licence covers a lion-story soundtrack before posting it publicly."}}, {"@type": "Question", "name": "Who runs it and what happens to my photos?", "acceptedAnswer": {"@type": "Answer", "text": "Springtide Labs, LLC, a Delaware limited liability company, operates the site; support is support@aigenjutsu.io. Source photos are deleted when the job ends, including failed jobs; outputs are private by default and are not published without permission and review. Account and transaction records are retained for service operation, dispute handling and legal obligations with no stated period. Payment is via Stripe Managed Payments or Waffo; AI processing via the APIMart API."}}, {"@type": "Question", "name": "What can't I upload?", "acceptedAnswer": {"@type": "Answer", "text": "The Acceptable Use Policy requires you to be 18+ and forbids photos of minors, of celebrities or public figures, NSFW content, and photos of other people without permission. It prohibits pornography, violence/gore, hate speech, child-unsafe content, prohibited deepfakes/impersonation and copyright/trademark infringement, with a report-and-appeal route. Safety-filter rejects fail with a neutral message and refund credits."}}]}</script>
 <link rel="stylesheet" href="../../css/share.css?v=821977be8e0f">
 <meta property="og:image" content="https://aitoolsessentials.com/assets/og-ai-tools.jpg"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:image" content="https://aitoolsessentials.com/assets/og-ai-tools.jpg"><!-- Google tag (gtag.js) -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-BZS7L3VVQE"></script>
 <script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
-
-  gtag('config', 'G-BZS7L3VVQE', {
-    allow_google_signals: false,
-    allow_ad_personalization_signals: false
-  });
+window.dataLayer = window.dataLayer || [];
+function gtag(){window.dataLayer.push(arguments);}
+(function () {
+  var KEY = 'aitoolsessentials.cookie_consent.v1';
+  var SRC = 'https://www.googletagmanager.com/gtag/js?id=G-BZS7L3VVQE';
+  function allowed() {
+    try { return localStorage.getItem(KEY) === 'accepted'; }
+    catch (e) { return false; }
+  }
+  window._aitools_ga_allowed = allowed;
+  function start() {
+    if (window._aitools_ga_started) return;
+    if (!allowed()) return;
+    var host = location.hostname.replace(/^www\./, '');
+    if (host !== 'aitoolsessentials.com') return;
+    window._aitools_ga_started = true;
+    var s = document.createElement('script');
+    s.async = true;
+    s.src = SRC;
+    document.head.appendChild(s);
+    gtag('js', new Date());
+    gtag('config', 'G-BZS7L3VVQE', {
+      allow_google_signals: false,
+      allow_ad_personalization_signals: false
+    });
+  }
+  window._aitools_ga_start = start;
+  start();
+})();
 </script>
 <!-- AIT STRUCTURED DATA START -->
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://aitoolsessentials.com/"},{"@type":"ListItem","position":2,"name":"Tools","item":"https://aitoolsessentials.com/tools/"},{"@type":"ListItem","position":3,"name":"AI Genjutsu (aigenjutsu.io) review","item":"https://aitoolsessentials.com/tools/ai-genjutsu-io/"}]}</script>
@@ -189,7 +209,7 @@ document.querySelectorAll("[data-cite-copy]").forEach(function (button) {
 <div id="share-row" hidden></div>
   <footer class="footer" data-footer="site"><nav class="footer-row" aria-label="Site"><a href="/tools/">Tools</a><a href="/comparisons/">Compare</a><a href="/price-changes/">Price alerts</a><a href="/newsletter/">Newsletter</a><a href="/founders/">For founders</a><a href="/sponsor/" rel="nofollow">Sponsor us</a><a href="/submit-tool.html">Submit a tool</a><a href="/faq.html">FAQ</a><a href="/contact.html">Contact</a></nav><nav class="footer-row footer-row-small" aria-label="About"><a href="/legal/about.html">About</a><a href="/search/">Search</a><a href="/methodology/">How we review</a><a href="/legal/affiliate-disclosure.html">Affiliate disclosure</a><a href="/legal/corrections.html">Corrections</a><a href="mailto:contact@aitoolsessentials.com">Contact</a><a href="/legal/privacy.html">Privacy</a><a href="/legal/terms.html">Terms</a><a href="/embeds/">Embeds</a></nav><p class="footer-colophon">© 2026 AIToolsEssentials. Keep, Test, Cut by AIToolsEssentials, 1090 West Foothill, Claremont, CA 91711. Every email has an unsubscribe link.</p></footer>
 <script src="../../js/site.js?v=505d3293d6b1" defer></script>
-<script src="../../js/analytics.js?v=5c62975529f0" defer></script>
-<script src="../../js/cookie-consent.js?v=77caba4edcc9" defer></script>
+<script src="../../js/analytics.js?v=5251770fe5e5" defer></script>
+<script src="../../js/cookie-consent.js?v=ec8b965cd1f1" defer></script>
 <!-- AIT HEADER SEARCH SCRIPTS --><script src="/js/search-core.js?v=de9f1bb298af" defer></script><script src="/js/header-search.js?v=28a752f70fd3" defer></script></body>
 </html>

@@ -18,16 +18,36 @@
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What does ReelBoop cost?", "acceptedAnswer": {"@type": "Answer", "text": "Two shapes, both metered in credits. Subscriptions are Creator at $9.90/month for 200 credits ($99/year for 2,400, shown as $8.25/month), Pro at $29.90/month or $299/year for 9,600, and Studio at $59.90/month or $599/year for 24,000; the yearly discount is a flat ~17% and plan credits expire at the end of the period. One-time packs are $15 for 200 credits, $45 for 800 and $90 for 2,000, valid 365 days with no auto-renewal. What a clip costs depends on the model the template runs: 60 credits per 5-second Kling 3.0 Pro clip, 100 for Seedance 2.5, 10 for the product-film preset, and 5 for an image. There is no free trial."}}, {"@type": "Question", "name": "Is there a free plan?", "acceptedAnswer": {"@type": "Answer", "text": "No. The pricing FAQ states that video generation requires credits, and no page offers a trial grant. The credit chip in the header reads 0 / 600 before sign-in, but that is a display default rather than a published allowance, and no page explains it - so budget either a $9.90 month or a $15 pack to try the product."}}, {"@type": "Question", "name": "What happens if a generation fails?", "acceptedAnswer": {"@type": "Answer", "text": "Reserved credits are returned when a generation is confirmed failed. If a request is still processing or its outcome is unknown, the site says it checks the original request before resolving it, and asks you not to submit duplicates. The refund policy adds that a delivered clip you are unhappy with can be raised with support for a reviewed credit refund."}}, {"@type": "Question", "name": "Can I use the videos commercially?", "acceptedAnswer": {"@type": "Answer", "text": "The Terms require you to have permission for the photos you upload and say to review outputs 'before sharing or commercial use', which implies commercial use is contemplated, but no page grants a licence in the finished clip or states who owns it. Ask before using an output in paid advertising."}}, {"@type": "Question", "name": "Do I need an account, and how do I get back in if I lose the password?", "acceptedAnswer": {"@type": "Answer", "text": "Yes - email and password accounts, and generation is gated behind sign-in. The public config reports password reset and email verification as disabled, so a forgotten password or a typo in the signup address has to be sorted out with support@reelboop.com rather than through the product."}}]}</script>
 <link rel="stylesheet" href="../../css/share.css?v=821977be8e0f">
 <meta property="og:image" content="https://aitoolsessentials.com/assets/og-ai-tools.jpg"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:image" content="https://aitoolsessentials.com/assets/og-ai-tools.jpg"><!-- Google tag (gtag.js) -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-BZS7L3VVQE"></script>
 <script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
-
-  gtag('config', 'G-BZS7L3VVQE', {
-    allow_google_signals: false,
-    allow_ad_personalization_signals: false
-  });
+window.dataLayer = window.dataLayer || [];
+function gtag(){window.dataLayer.push(arguments);}
+(function () {
+  var KEY = 'aitoolsessentials.cookie_consent.v1';
+  var SRC = 'https://www.googletagmanager.com/gtag/js?id=G-BZS7L3VVQE';
+  function allowed() {
+    try { return localStorage.getItem(KEY) === 'accepted'; }
+    catch (e) { return false; }
+  }
+  window._aitools_ga_allowed = allowed;
+  function start() {
+    if (window._aitools_ga_started) return;
+    if (!allowed()) return;
+    var host = location.hostname.replace(/^www\./, '');
+    if (host !== 'aitoolsessentials.com') return;
+    window._aitools_ga_started = true;
+    var s = document.createElement('script');
+    s.async = true;
+    s.src = SRC;
+    document.head.appendChild(s);
+    gtag('js', new Date());
+    gtag('config', 'G-BZS7L3VVQE', {
+      allow_google_signals: false,
+      allow_ad_personalization_signals: false
+    });
+  }
+  window._aitools_ga_start = start;
+  start();
+})();
 </script>
 <!-- AIT STRUCTURED DATA START -->
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://aitoolsessentials.com/"},{"@type":"ListItem","position":2,"name":"Tools","item":"https://aitoolsessentials.com/tools/"},{"@type":"ListItem","position":3,"name":"ReelBoop review","item":"https://aitoolsessentials.com/tools/reelboop/"}]}</script>
@@ -187,7 +207,7 @@ document.querySelectorAll("[data-cite-copy]").forEach(function (button) {
 <div id="share-row" hidden></div>
   <footer class="footer" data-footer="site"><nav class="footer-row" aria-label="Site"><a href="/tools/">Tools</a><a href="/comparisons/">Compare</a><a href="/price-changes/">Price alerts</a><a href="/newsletter/">Newsletter</a><a href="/founders/">For founders</a><a href="/sponsor/" rel="nofollow">Sponsor us</a><a href="/submit-tool.html">Submit a tool</a><a href="/faq.html">FAQ</a><a href="/contact.html">Contact</a></nav><nav class="footer-row footer-row-small" aria-label="About"><a href="/legal/about.html">About</a><a href="/search/">Search</a><a href="/methodology/">How we review</a><a href="/legal/affiliate-disclosure.html">Affiliate disclosure</a><a href="/legal/corrections.html">Corrections</a><a href="mailto:contact@aitoolsessentials.com">Contact</a><a href="/legal/privacy.html">Privacy</a><a href="/legal/terms.html">Terms</a><a href="/embeds/">Embeds</a></nav><p class="footer-colophon">© 2026 AIToolsEssentials. Keep, Test, Cut by AIToolsEssentials, 1090 West Foothill, Claremont, CA 91711. Every email has an unsubscribe link.</p></footer>
 <script src="../../js/site.js?v=505d3293d6b1" defer></script>
-<script src="../../js/analytics.js?v=5c62975529f0" defer></script>
-<script src="../../js/cookie-consent.js?v=77caba4edcc9" defer></script>
+<script src="../../js/analytics.js?v=5251770fe5e5" defer></script>
+<script src="../../js/cookie-consent.js?v=ec8b965cd1f1" defer></script>
 <!-- AIT HEADER SEARCH SCRIPTS --><script src="/js/search-core.js?v=de9f1bb298af" defer></script><script src="/js/header-search.js?v=28a752f70fd3" defer></script></body>
 </html>

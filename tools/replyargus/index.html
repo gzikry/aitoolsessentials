@@ -18,16 +18,36 @@
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What does Reply Argus cost?", "acceptedAnswer": {"@type": "Answer", "text": "Indie is $9.99 a month or $99.90 a year for 4 active apps and 300 replies a month; Pro is $19.99 or $199.90 for 10 apps and 2,000 replies plus automation rules, the REST API and webhooks; Studio is $99 or $990 for 30 apps and 8,000 replies with white-label and per-app isolation; Enterprise is custom. Every plan carries a 14-day trial with a card at signup, billed from day 14, and the yearly price is exactly ten monthly payments. Two caveats: the signup and login pages advertise a card-free free plan ('Free for 1 app and 100 replies a month') that /pricing answers with 'Is there a free plan? No', and the extra-app-slot and reply-top-up add-ons described in the Terms carry no published price."}}, {"@type": "Question", "name": "Does it post replies without approval?", "acceptedAnswer": {"@type": "Answer", "text": "No, not unless you turn that on. Approval mode is the default and auto-publish is opt-in, limited to 5-star replies if you want the narrowest rule, or scoped by rating, keyword, language or store on Pro and up. That default matters because both stores allow exactly one public reply per review and Google Play exposes no delete method - the vendor's own reference pages document both constraints."}}, {"@type": "Question", "name": "Which stores does it cover, and what does it need from them?", "acceptedAnswer": {"@type": "Answer", "text": "Apple's App Store and Google Play only - no Microsoft Store, Steam or web stores. You connect App Store Connect and the Play Console once and it polls both, because neither store pushes a webhook for a new review. The vendor's API references put the practical limits at roughly 350 characters per Play reply and the 7-day reply window on both platforms."}}, {"@type": "Question", "name": "Who is behind it, and where is the company?", "acceptedAnswer": {"@type": "Answer", "text": "Nothing on the site says. There is no company name, no registered address, no company number and no governing-law clause in the Terms, and the only contact route published is support@replyargus.com (the footer 'Contact' link is a mailto and /contact returns 404). The domain was registered on 2 July 2026, the product launched on Product Hunt on 28 July 2026, and the blog is bylined 'The Argus Team'. Ask before paying annually."}}, {"@type": "Question", "name": "Can an AI agent drive it?", "acceptedAnswer": {"@type": "Answer", "text": "Yes - that is a first-class feature rather than an add-on. /api/mcp is a remote MCP server that signs in over OAuth (not an API key) and is scoped to your workspace, with publish calls gated on approval; the site publishes one-click setup for Cursor and Claude Desktop and CLI/TOML snippets for Claude Code and Codex. Separately, Pro and up get a read-only REST API and HMAC-signed webhooks for your own tooling."}}]}</script>
 <link rel="stylesheet" href="../../css/share.css?v=821977be8e0f">
 <meta property="og:image" content="https://aitoolsessentials.com/assets/og-ai-tools.jpg"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:image" content="https://aitoolsessentials.com/assets/og-ai-tools.jpg"><!-- Google tag (gtag.js) -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-BZS7L3VVQE"></script>
 <script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
-
-  gtag('config', 'G-BZS7L3VVQE', {
-    allow_google_signals: false,
-    allow_ad_personalization_signals: false
-  });
+window.dataLayer = window.dataLayer || [];
+function gtag(){window.dataLayer.push(arguments);}
+(function () {
+  var KEY = 'aitoolsessentials.cookie_consent.v1';
+  var SRC = 'https://www.googletagmanager.com/gtag/js?id=G-BZS7L3VVQE';
+  function allowed() {
+    try { return localStorage.getItem(KEY) === 'accepted'; }
+    catch (e) { return false; }
+  }
+  window._aitools_ga_allowed = allowed;
+  function start() {
+    if (window._aitools_ga_started) return;
+    if (!allowed()) return;
+    var host = location.hostname.replace(/^www\./, '');
+    if (host !== 'aitoolsessentials.com') return;
+    window._aitools_ga_started = true;
+    var s = document.createElement('script');
+    s.async = true;
+    s.src = SRC;
+    document.head.appendChild(s);
+    gtag('js', new Date());
+    gtag('config', 'G-BZS7L3VVQE', {
+      allow_google_signals: false,
+      allow_ad_personalization_signals: false
+    });
+  }
+  window._aitools_ga_start = start;
+  start();
+})();
 </script>
 <!-- AIT STRUCTURED DATA START -->
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://aitoolsessentials.com/"},{"@type":"ListItem","position":2,"name":"Tools","item":"https://aitoolsessentials.com/tools/"},{"@type":"ListItem","position":3,"name":"Reply Argus review","item":"https://aitoolsessentials.com/tools/replyargus/"}]}</script>
@@ -195,7 +215,7 @@ document.querySelectorAll("[data-cite-copy]").forEach(function (button) {
 <div id="share-row" hidden></div>
   <footer class="footer" data-footer="site"><nav class="footer-row" aria-label="Site"><a href="/tools/">Tools</a><a href="/comparisons/">Compare</a><a href="/price-changes/">Price alerts</a><a href="/newsletter/">Newsletter</a><a href="/founders/">For founders</a><a href="/sponsor/" rel="nofollow">Sponsor us</a><a href="/submit-tool.html">Submit a tool</a><a href="/faq.html">FAQ</a><a href="/contact.html">Contact</a></nav><nav class="footer-row footer-row-small" aria-label="About"><a href="/legal/about.html">About</a><a href="/search/">Search</a><a href="/methodology/">How we review</a><a href="/legal/affiliate-disclosure.html">Affiliate disclosure</a><a href="/legal/corrections.html">Corrections</a><a href="mailto:contact@aitoolsessentials.com">Contact</a><a href="/legal/privacy.html">Privacy</a><a href="/legal/terms.html">Terms</a><a href="/embeds/">Embeds</a></nav><p class="footer-colophon">© 2026 AIToolsEssentials. Keep, Test, Cut by AIToolsEssentials, 1090 West Foothill, Claremont, CA 91711. Every email has an unsubscribe link.</p></footer>
 <script src="../../js/site.js?v=505d3293d6b1" defer></script>
-<script src="../../js/analytics.js?v=5c62975529f0" defer></script>
-<script src="../../js/cookie-consent.js?v=77caba4edcc9" defer></script>
+<script src="../../js/analytics.js?v=5251770fe5e5" defer></script>
+<script src="../../js/cookie-consent.js?v=ec8b965cd1f1" defer></script>
 <!-- AIT HEADER SEARCH SCRIPTS --><script src="/js/search-core.js?v=de9f1bb298af" defer></script><script src="/js/header-search.js?v=28a752f70fd3" defer></script></body>
 </html>

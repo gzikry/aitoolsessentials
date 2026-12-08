@@ -18,16 +18,36 @@
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Is AI Image to Prompt actually free?", "acceptedAnswer": {"@type": "Answer", "text": "Yes, and the claim is consistent across the homepage, the FAQ, the Terms and llms.txt: no account, no download and no credit card. The caution is that the site's /pricing route does not describe this tool at all - it still serves the ShipAny SaaS-boilerplate plans ($99/$199/$299 per month, or $89/$169/$249 billed annually) with 'Get ShipAny' buttons. Treat the tool as free and ignore that route until the vendor replaces it."}}, {"@type": "Question", "name": "Does it recover the original prompt behind an AI-generated image?", "acceptedAnswer": {"@type": "Answer", "text": "No, and the site says so itself: it 'generates a close, similar prompt rather than the exact original', because 'the true prompt behind an AI image cannot be known for certain'. What you get is a description of visible elements - subject, setting, composition, perspective, lighting, palette, style and mood - written in the format your target model prefers."}}, {"@type": "Question", "name": "Which image models does the output target?", "acceptedAnswer": {"@type": "Answer", "text": "Five styles are selectable: a General prompt that works across models, Nano Banana, Flux, Midjourney (comma-separated descriptors with parameters) and Stable Diffusion (tags plus a suggested negative prompt). The site also lists ChatGPT and Gemini as destinations for the general style. Prompt history is kept in browser local storage, not on a server."}}, {"@type": "Question", "name": "What happens to my uploaded image?", "acceptedAnswer": {"@type": "Answer", "text": "The privacy policy states that uploads are temporarily stored to process the request and deleted immediately after the prompt is generated, that generated prompts stay in browser local storage rather than on the server, and that server logs are kept for up to 30 days. The image is sent to kie.ai for processing, which the notice names and then defers to for that provider's own handling - so the deletion and no-training assurances depend on kie.ai's terms as well as this site's."}}, {"@type": "Question", "name": "Who operates the site, and what law applies?", "acceptedAnswer": {"@type": "Answer", "text": "Neither is stated. There is no company name, registration number, postal address or named controller on any page, and the governing-law clause reads only 'applicable laws, without regard to conflict of law provisions'. The only published address is a personal Gmail in the privacy policy and Terms. If you need a contracting counterparty before uploading client material, that is the item to resolve first."}}, {"@type": "Question", "name": "Are the customer testimonials on the homepage verified?", "acceptedAnswer": {"@type": "Answer", "text": "Not that we can see. Six five-star quotes from named people with job titles are presented without any source, link, date or disclaimer, on a site registered 2026-07-05. We publish this as an unverified claim rather than as evidence of use."}}]}</script>
 <link rel="stylesheet" href="../../css/share.css?v=821977be8e0f">
 <meta property="og:image" content="https://aitoolsessentials.com/assets/og-ai-tools.jpg"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:image" content="https://aitoolsessentials.com/assets/og-ai-tools.jpg"><!-- Google tag (gtag.js) -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-BZS7L3VVQE"></script>
 <script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
-
-  gtag('config', 'G-BZS7L3VVQE', {
-    allow_google_signals: false,
-    allow_ad_personalization_signals: false
-  });
+window.dataLayer = window.dataLayer || [];
+function gtag(){window.dataLayer.push(arguments);}
+(function () {
+  var KEY = 'aitoolsessentials.cookie_consent.v1';
+  var SRC = 'https://www.googletagmanager.com/gtag/js?id=G-BZS7L3VVQE';
+  function allowed() {
+    try { return localStorage.getItem(KEY) === 'accepted'; }
+    catch (e) { return false; }
+  }
+  window._aitools_ga_allowed = allowed;
+  function start() {
+    if (window._aitools_ga_started) return;
+    if (!allowed()) return;
+    var host = location.hostname.replace(/^www\./, '');
+    if (host !== 'aitoolsessentials.com') return;
+    window._aitools_ga_started = true;
+    var s = document.createElement('script');
+    s.async = true;
+    s.src = SRC;
+    document.head.appendChild(s);
+    gtag('js', new Date());
+    gtag('config', 'G-BZS7L3VVQE', {
+      allow_google_signals: false,
+      allow_ad_personalization_signals: false
+    });
+  }
+  window._aitools_ga_start = start;
+  start();
+})();
 </script>
 <!-- AIT STRUCTURED DATA START -->
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://aitoolsessentials.com/"},{"@type":"ListItem","position":2,"name":"Tools","item":"https://aitoolsessentials.com/tools/"},{"@type":"ListItem","position":3,"name":"AI Image to Prompt review","item":"https://aitoolsessentials.com/tools/aiimagetoprompt/"}]}</script>
@@ -190,7 +210,7 @@ document.querySelectorAll("[data-cite-copy]").forEach(function (button) {
 <div id="share-row" hidden></div>
   <footer class="footer" data-footer="site"><nav class="footer-row" aria-label="Site"><a href="/tools/">Tools</a><a href="/comparisons/">Compare</a><a href="/price-changes/">Price alerts</a><a href="/newsletter/">Newsletter</a><a href="/founders/">For founders</a><a href="/sponsor/" rel="nofollow">Sponsor us</a><a href="/submit-tool.html">Submit a tool</a><a href="/faq.html">FAQ</a><a href="/contact.html">Contact</a></nav><nav class="footer-row footer-row-small" aria-label="About"><a href="/legal/about.html">About</a><a href="/search/">Search</a><a href="/methodology/">How we review</a><a href="/legal/affiliate-disclosure.html">Affiliate disclosure</a><a href="/legal/corrections.html">Corrections</a><a href="mailto:contact@aitoolsessentials.com">Contact</a><a href="/legal/privacy.html">Privacy</a><a href="/legal/terms.html">Terms</a><a href="/embeds/">Embeds</a></nav><p class="footer-colophon">© 2026 AIToolsEssentials. Keep, Test, Cut by AIToolsEssentials, 1090 West Foothill, Claremont, CA 91711. Every email has an unsubscribe link.</p></footer>
 <script src="../../js/site.js?v=505d3293d6b1" defer></script>
-<script src="../../js/analytics.js?v=5c62975529f0" defer></script>
-<script src="../../js/cookie-consent.js?v=77caba4edcc9" defer></script>
+<script src="../../js/analytics.js?v=5251770fe5e5" defer></script>
+<script src="../../js/cookie-consent.js?v=ec8b965cd1f1" defer></script>
 <!-- AIT HEADER SEARCH SCRIPTS --><script src="/js/search-core.js?v=de9f1bb298af" defer></script><script src="/js/header-search.js?v=28a752f70fd3" defer></script></body>
 </html>

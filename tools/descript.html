@@ -1,13 +1,33 @@
 <!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="Descript review has moved."><title>Descript review (moved) | AIToolsEssentials</title><link rel="canonical" href="https://aitoolsessentials.com/tools/descript/"><meta http-equiv="refresh" content="0; url=/tools/descript/"><meta name="robots" content="noindex,follow"><link rel="stylesheet" href="/css/styles.css?v=817bc9612832"><!-- Google tag (gtag.js) -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-BZS7L3VVQE"></script>
 <script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
-
-  gtag('config', 'G-BZS7L3VVQE', {
-    allow_google_signals: false,
-    allow_ad_personalization_signals: false
-  });
+window.dataLayer = window.dataLayer || [];
+function gtag(){window.dataLayer.push(arguments);}
+(function () {
+  var KEY = 'aitoolsessentials.cookie_consent.v1';
+  var SRC = 'https://www.googletagmanager.com/gtag/js?id=G-BZS7L3VVQE';
+  function allowed() {
+    try { return localStorage.getItem(KEY) === 'accepted'; }
+    catch (e) { return false; }
+  }
+  window._aitools_ga_allowed = allowed;
+  function start() {
+    if (window._aitools_ga_started) return;
+    if (!allowed()) return;
+    var host = location.hostname.replace(/^www\./, '');
+    if (host !== 'aitoolsessentials.com') return;
+    window._aitools_ga_started = true;
+    var s = document.createElement('script');
+    s.async = true;
+    s.src = SRC;
+    document.head.appendChild(s);
+    gtag('js', new Date());
+    gtag('config', 'G-BZS7L3VVQE', {
+      allow_google_signals: false,
+      allow_ad_personalization_signals: false
+    });
+  }
+  window._aitools_ga_start = start;
+  start();
+})();
 </script>
-</head><body><main><section class="scene scene-light"><div class="article-shell"><h1>Descript review</h1><p>This page has moved. The current page keeps the dated evidence and the affiliate disclosure.</p><p><a class="button button-blue stub-fallback" href="/tools/descript/">Open the current page</a></p></div></section></main><script src="/js/analytics.js?v=5c62975529f0" defer></script></body></html>
+</head><body><main><section class="scene scene-light"><div class="article-shell"><h1>Descript review</h1><p>This page has moved. The current page keeps the dated evidence and the affiliate disclosure.</p><p><a class="button button-blue stub-fallback" href="/tools/descript/">Open the current page</a></p></div></section></main><script src="/js/analytics.js?v=5251770fe5e5" defer></script></body></html>

@@ -18,16 +18,36 @@
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Is Random Topic Generator free?", "acceptedAnswer": {"@type": "Answer", "text": "Yes, for the part most people use. Drawing 1, 3 or 5 topics from the 250-topic library, the categories, the 1/2/3/5-minute timer and local recording are free, unlimited and need no account. What costs money is the AI speech report - 100 credits a run, about $1 - which needs a Google sign-in plus either a subscription ($19.9 a month for 2,000 credits, $59.9 for 6,000) or a one-time pack ($5 for 500 credits, $10 for 1,000, $20 for 2,000)."}}, {"@type": "Question", "name": "Do I need to create an account to practise speaking?", "acceptedAnswer": {"@type": "Answer", "text": "Not for the free loop. The site draws topics and runs the timer without an account, and the recording stays on your device. A Google account is needed for three things: custom AI-generated topics, saving recordings to practice history in the cloud, and the AI report. Note that the Privacy Policy and Terms currently say the opposite - that the service requires sign-in and offers no anonymous access - which we read as out-of-date legal copy rather than the shipped behaviour, and have asked the vendor about."}}, {"@type": "Question", "name": "What does the AI speech report actually score?", "acceptedAnswer": {"@type": "Answer", "text": "Six weighted dimensions: grammar 20% (tense, agreement, articles, word choice), coherence 20% (thesis, structure, transitions), vocabulary 15% (diversity and register), fluency 20% (pacing and mid-sentence hesitation), filler words 10% (every um, uh, like and you know, with roughly five points off per filler per minute) and confidence. Alongside the score you get the transcript, a native rewrite, per-error grammar notes, word-level pronunciation tips, and pacing, pause and tone commentary."}}, {"@type": "Question", "name": "Is my recording used to train models?", "acceptedAnswer": {"@type": "Answer", "text": "The policy commits that the operator does not use your recordings for anything other than delivering the analysis, and that recordings sit in private storage tied to your account. What it does not settle is provider-side use: processing is sent to OpenRouter and its underlying providers under their own terms, and there is no separate statement on training for that leg. You can delete a session, or the whole account, from inside the product."}}]}</script>
 <link rel="stylesheet" href="../../css/share.css?v=821977be8e0f">
 <meta property="og:image" content="https://aitoolsessentials.com/assets/og-ai-tools.jpg"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:image" content="https://aitoolsessentials.com/assets/og-ai-tools.jpg"><!-- Google tag (gtag.js) -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-BZS7L3VVQE"></script>
 <script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
-
-  gtag('config', 'G-BZS7L3VVQE', {
-    allow_google_signals: false,
-    allow_ad_personalization_signals: false
-  });
+window.dataLayer = window.dataLayer || [];
+function gtag(){window.dataLayer.push(arguments);}
+(function () {
+  var KEY = 'aitoolsessentials.cookie_consent.v1';
+  var SRC = 'https://www.googletagmanager.com/gtag/js?id=G-BZS7L3VVQE';
+  function allowed() {
+    try { return localStorage.getItem(KEY) === 'accepted'; }
+    catch (e) { return false; }
+  }
+  window._aitools_ga_allowed = allowed;
+  function start() {
+    if (window._aitools_ga_started) return;
+    if (!allowed()) return;
+    var host = location.hostname.replace(/^www\./, '');
+    if (host !== 'aitoolsessentials.com') return;
+    window._aitools_ga_started = true;
+    var s = document.createElement('script');
+    s.async = true;
+    s.src = SRC;
+    document.head.appendChild(s);
+    gtag('js', new Date());
+    gtag('config', 'G-BZS7L3VVQE', {
+      allow_google_signals: false,
+      allow_ad_personalization_signals: false
+    });
+  }
+  window._aitools_ga_start = start;
+  start();
+})();
 </script>
 <!-- AIT STRUCTURED DATA START -->
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://aitoolsessentials.com/"},{"@type":"ListItem","position":2,"name":"Tools","item":"https://aitoolsessentials.com/tools/"},{"@type":"ListItem","position":3,"name":"Random Topic Generator review","item":"https://aitoolsessentials.com/tools/random-topic-generator/"}]}</script>
@@ -186,7 +206,7 @@ document.querySelectorAll("[data-cite-copy]").forEach(function (button) {
 <div id="share-row" hidden></div>
   <footer class="footer" data-footer="site"><nav class="footer-row" aria-label="Site"><a href="/tools/">Tools</a><a href="/comparisons/">Compare</a><a href="/price-changes/">Price alerts</a><a href="/newsletter/">Newsletter</a><a href="/founders/">For founders</a><a href="/sponsor/" rel="nofollow">Sponsor us</a><a href="/submit-tool.html">Submit a tool</a><a href="/faq.html">FAQ</a><a href="/contact.html">Contact</a></nav><nav class="footer-row footer-row-small" aria-label="About"><a href="/legal/about.html">About</a><a href="/search/">Search</a><a href="/methodology/">How we review</a><a href="/legal/affiliate-disclosure.html">Affiliate disclosure</a><a href="/legal/corrections.html">Corrections</a><a href="mailto:contact@aitoolsessentials.com">Contact</a><a href="/legal/privacy.html">Privacy</a><a href="/legal/terms.html">Terms</a><a href="/embeds/">Embeds</a></nav><p class="footer-colophon">© 2026 AIToolsEssentials. Keep, Test, Cut by AIToolsEssentials, 1090 West Foothill, Claremont, CA 91711. Every email has an unsubscribe link.</p></footer>
 <script src="../../js/site.js?v=505d3293d6b1" defer></script>
-<script src="../../js/analytics.js?v=5c62975529f0" defer></script>
-<script src="../../js/cookie-consent.js?v=77caba4edcc9" defer></script>
+<script src="../../js/analytics.js?v=5251770fe5e5" defer></script>
+<script src="../../js/cookie-consent.js?v=ec8b965cd1f1" defer></script>
 <!-- AIT HEADER SEARCH SCRIPTS --><script src="/js/search-core.js?v=de9f1bb298af" defer></script><script src="/js/header-search.js?v=28a752f70fd3" defer></script></body>
 </html>

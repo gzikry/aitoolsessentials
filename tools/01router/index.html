@@ -18,16 +18,36 @@
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is 01Router?", "acceptedAnswer": {"@type": "Answer", "text": "An API gateway that puts one key in front of several AI model vendors. You send a model id, optionally a provider, and your input to /api/v1/generations; 01Router forwards the job to one of ten upstream routes and bills the credits at 100 to the dollar. The same key covers video, image, audio and chat models, and a projects feature lets you resell those models to your own users at a markup you set."}}, {"@type": "Question", "name": "How much does 01Router cost?", "acceptedAnswer": {"@type": "Answer", "text": "No subscription. Credits cost $1 per 100, sold in one-time packs of 1,000 credits for $10 up to 525,000 credits for $5,000 (a 5% bonus), valid 365 days. What a job costs depends on the model and provider: Seedance 2.5 at 480p runs from $0.055 to $0.126 a second depending on which provider serves it, and the same model at 1080p from $0.508 to $0.702 a second. Signup grants starter credits, and failed tasks return theirs."}}, {"@type": "Question", "name": "Is 01Router affiliated with the model makers or with OpenRouter?", "acceptedAnswer": {"@type": "Answer", "text": "The site states no affiliation either way. It resells ByteDance, Alibaba, Google, Kuaishou and xAI models with no non-affiliation line anywhere, and OpenRouter - the larger router its name sits one word away from - appears as one of the ten upstream providers in its own price tables. Treat the model names as the model makers' trademarks and ask 01Router directly if the relationship matters to your contract."}}, {"@type": "Question", "name": "Can I use 01Router outputs commercially?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Terms section 5 grants full commercial and non-commercial usage rights to media generated on your account, subject to the acceptable-use rules, and the FAQ repeats it. You remain responsible for having the rights to whatever you upload - including reference images and video you use in edit or extend tasks."}}, {"@type": "Question", "name": "What should I check before buying credits?", "acceptedAnswer": {"@type": "Answer", "text": "Four things, all of them open on 2026-11-13: no company or legal entity is named anywhere, the Terms name no governing law, there is no refund policy page behind the non-refundable clause, and no page says whether uploaded media is used for training. Also reconcile the credit figure against the dollar rate before a large pack - the two disagree by up to 17.6% at the cheapest tiers because credits round up."}}]}</script>
 <link rel="stylesheet" href="../../css/share.css?v=821977be8e0f">
 <meta property="og:image" content="https://aitoolsessentials.com/assets/og-ai-tools.jpg"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:image" content="https://aitoolsessentials.com/assets/og-ai-tools.jpg"><!-- Google tag (gtag.js) -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-BZS7L3VVQE"></script>
 <script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
-
-  gtag('config', 'G-BZS7L3VVQE', {
-    allow_google_signals: false,
-    allow_ad_personalization_signals: false
-  });
+window.dataLayer = window.dataLayer || [];
+function gtag(){window.dataLayer.push(arguments);}
+(function () {
+  var KEY = 'aitoolsessentials.cookie_consent.v1';
+  var SRC = 'https://www.googletagmanager.com/gtag/js?id=G-BZS7L3VVQE';
+  function allowed() {
+    try { return localStorage.getItem(KEY) === 'accepted'; }
+    catch (e) { return false; }
+  }
+  window._aitools_ga_allowed = allowed;
+  function start() {
+    if (window._aitools_ga_started) return;
+    if (!allowed()) return;
+    var host = location.hostname.replace(/^www\./, '');
+    if (host !== 'aitoolsessentials.com') return;
+    window._aitools_ga_started = true;
+    var s = document.createElement('script');
+    s.async = true;
+    s.src = SRC;
+    document.head.appendChild(s);
+    gtag('js', new Date());
+    gtag('config', 'G-BZS7L3VVQE', {
+      allow_google_signals: false,
+      allow_ad_personalization_signals: false
+    });
+  }
+  window._aitools_ga_start = start;
+  start();
+})();
 </script>
 <!-- AIT STRUCTURED DATA START -->
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://aitoolsessentials.com/"},{"@type":"ListItem","position":2,"name":"Tools","item":"https://aitoolsessentials.com/tools/"},{"@type":"ListItem","position":3,"name":"01Router review","item":"https://aitoolsessentials.com/tools/01router/"}]}</script>
@@ -200,7 +220,7 @@ document.querySelectorAll("[data-cite-copy]").forEach(function (button) {
 <div id="share-row" hidden></div>
   <footer class="footer" data-footer="site"><nav class="footer-row" aria-label="Site"><a href="/tools/">Tools</a><a href="/comparisons/">Compare</a><a href="/price-changes/">Price alerts</a><a href="/newsletter/">Newsletter</a><a href="/founders/">For founders</a><a href="/sponsor/" rel="nofollow">Sponsor us</a><a href="/submit-tool.html">Submit a tool</a><a href="/faq.html">FAQ</a><a href="/contact.html">Contact</a></nav><nav class="footer-row footer-row-small" aria-label="About"><a href="/legal/about.html">About</a><a href="/search/">Search</a><a href="/methodology/">How we review</a><a href="/legal/affiliate-disclosure.html">Affiliate disclosure</a><a href="/legal/corrections.html">Corrections</a><a href="mailto:contact@aitoolsessentials.com">Contact</a><a href="/legal/privacy.html">Privacy</a><a href="/legal/terms.html">Terms</a><a href="/embeds/">Embeds</a></nav><p class="footer-colophon">© 2026 AIToolsEssentials. Keep, Test, Cut by AIToolsEssentials, 1090 West Foothill, Claremont, CA 91711. Every email has an unsubscribe link.</p></footer>
 <script src="../../js/site.js?v=505d3293d6b1" defer></script>
-<script src="../../js/analytics.js?v=5c62975529f0" defer></script>
-<script src="../../js/cookie-consent.js?v=77caba4edcc9" defer></script>
+<script src="../../js/analytics.js?v=5251770fe5e5" defer></script>
+<script src="../../js/cookie-consent.js?v=ec8b965cd1f1" defer></script>
 <!-- AIT HEADER SEARCH SCRIPTS --><script src="/js/search-core.js?v=de9f1bb298af" defer></script><script src="/js/header-search.js?v=28a752f70fd3" defer></script></body>
 </html>

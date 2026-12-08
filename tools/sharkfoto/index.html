@@ -18,16 +18,36 @@
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Who operates SharkFoto?", "acceptedAnswer": {"@type": "Answer", "text": "SharkFoto is operated by SharkAI Limited, 'a company incorporated in Hong Kong whose address is Rm B53, 2/F, Kwai Shing Industrial Building Phase 1, 36-40 Tai Lin Pai Road, Kwai Chung, New Territories, Hong Kong'. The Terms of Use are governed by the laws of the Hong Kong SAR and the parties submit to the exclusive jurisdiction of the Hong Kong courts. The same entity name and address appear on the app's Google Play listing (developer: SharkAI Limited). Contact is by email only; no telephone number or street-level registered office is published."}}, {"@type": "Question", "name": "What does SharkFoto cost?", "acceptedAnswer": {"@type": "Answer", "text": "The Free plan is $0 with 10 credits. Personal is $10.00/month, or $9.00/month billed annually at $108.00, for 500 credits a month ($0.018/credit). Professional is $30.00/month, or $27.00/month billed annually at $324.00, for 2,000 credits a month ($0.0135/credit). All paid plans list the same features and add no watermark and a commercial license. Cards are billed through Stripe on the web, or through Google Play Billing / the Apple App Store inside the mobile apps."}}, {"@type": "Question", "name": "Can I get a refund?", "acceptedAnswer": {"@type": "Answer", "text": "The Refund Policy gives a 7-day window, but only for subscription credits and only if you have used 50 or fewer subscription credits; add-on credit packs are non-refundable, and if you have used certain non-credit paid features (such as embroidery file conversions) after purchase the purchase is not eligible unless the result has a clear quality problem. Approved refunds may carry a processing fee of up to 6% of the initial payment, and purchases made through the Apple App Store or Google Play are refunded by Apple or Google under their own policies. Note the /pricing page's '7-day money-back guarantee on all products' is broader than the policy."}}, {"@type": "Question", "name": "Is my content used to train AI models?", "acceptedAnswer": {"@type": "Answer", "text": "The Privacy Policy states that SharkFoto does not use your Input or Output to train or fine-tune AI models and that it instructs its model providers to process content solely to generate the requested output and not to train their models, 'to the extent we are able to do so under our agreements'. Your Input and Output are retained until you delete them, which you can do in account settings."}}, {"@type": "Question", "name": "Does SharkFoto run in the browser?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. The AI tools and the free file tools run in the browser, and there is also a mobile app (SharkFoto: AI Photo & Video, package com.sharkfoto.app) on Google Play and the App Store. The web free tools process common image formats (JPG, PNG, WebP) locally in the browser; advanced formats are uploaded and deleted shortly after conversion."}}]}</script>
 <link rel="stylesheet" href="../../css/share.css?v=821977be8e0f">
 <meta property="og:image" content="https://aitoolsessentials.com/assets/og-ai-tools.jpg"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:image" content="https://aitoolsessentials.com/assets/og-ai-tools.jpg"><!-- Google tag (gtag.js) -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-BZS7L3VVQE"></script>
 <script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
-
-  gtag('config', 'G-BZS7L3VVQE', {
-    allow_google_signals: false,
-    allow_ad_personalization_signals: false
-  });
+window.dataLayer = window.dataLayer || [];
+function gtag(){window.dataLayer.push(arguments);}
+(function () {
+  var KEY = 'aitoolsessentials.cookie_consent.v1';
+  var SRC = 'https://www.googletagmanager.com/gtag/js?id=G-BZS7L3VVQE';
+  function allowed() {
+    try { return localStorage.getItem(KEY) === 'accepted'; }
+    catch (e) { return false; }
+  }
+  window._aitools_ga_allowed = allowed;
+  function start() {
+    if (window._aitools_ga_started) return;
+    if (!allowed()) return;
+    var host = location.hostname.replace(/^www\./, '');
+    if (host !== 'aitoolsessentials.com') return;
+    window._aitools_ga_started = true;
+    var s = document.createElement('script');
+    s.async = true;
+    s.src = SRC;
+    document.head.appendChild(s);
+    gtag('js', new Date());
+    gtag('config', 'G-BZS7L3VVQE', {
+      allow_google_signals: false,
+      allow_ad_personalization_signals: false
+    });
+  }
+  window._aitools_ga_start = start;
+  start();
+})();
 </script>
 <!-- AIT STRUCTURED DATA START -->
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://aitoolsessentials.com/"},{"@type":"ListItem","position":2,"name":"Tools","item":"https://aitoolsessentials.com/tools/"},{"@type":"ListItem","position":3,"name":"SharkFoto review","item":"https://aitoolsessentials.com/tools/sharkfoto/"}]}</script>
@@ -187,7 +207,7 @@ document.querySelectorAll("[data-cite-copy]").forEach(function (button) {
 <div id="share-row" hidden></div>
   <footer class="footer" data-footer="site"><nav class="footer-row" aria-label="Site"><a href="/tools/">Tools</a><a href="/comparisons/">Compare</a><a href="/price-changes/">Price alerts</a><a href="/newsletter/">Newsletter</a><a href="/founders/">For founders</a><a href="/sponsor/" rel="nofollow">Sponsor us</a><a href="/submit-tool.html">Submit a tool</a><a href="/faq.html">FAQ</a><a href="/contact.html">Contact</a></nav><nav class="footer-row footer-row-small" aria-label="About"><a href="/legal/about.html">About</a><a href="/search/">Search</a><a href="/methodology/">How we review</a><a href="/legal/affiliate-disclosure.html">Affiliate disclosure</a><a href="/legal/corrections.html">Corrections</a><a href="mailto:contact@aitoolsessentials.com">Contact</a><a href="/legal/privacy.html">Privacy</a><a href="/legal/terms.html">Terms</a><a href="/embeds/">Embeds</a></nav><p class="footer-colophon">© 2026 AIToolsEssentials. Keep, Test, Cut by AIToolsEssentials, 1090 West Foothill, Claremont, CA 91711. Every email has an unsubscribe link.</p></footer>
 <script src="../../js/site.js?v=505d3293d6b1" defer></script>
-<script src="../../js/analytics.js?v=5c62975529f0" defer></script>
-<script src="../../js/cookie-consent.js?v=77caba4edcc9" defer></script>
+<script src="../../js/analytics.js?v=5251770fe5e5" defer></script>
+<script src="../../js/cookie-consent.js?v=ec8b965cd1f1" defer></script>
 <!-- AIT HEADER SEARCH SCRIPTS --><script src="/js/search-core.js?v=de9f1bb298af" defer></script><script src="/js/header-search.js?v=28a752f70fd3" defer></script></body>
 </html>

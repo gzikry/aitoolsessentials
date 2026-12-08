@@ -15,44 +15,73 @@ from pathlib import Path
 MEASUREMENT_ID = "G-BZS7L3VVQE"
 GTAG_SRC = f"https://www.googletagmanager.com/gtag/js?id={MEASUREMENT_ID}"
 
-# Official gtag.js snippet. The async loader and gtag('config') both sit in <head>.
+# The measurement id and gtag('config') sit in <head>. gtag.js is requested
+# only after the visitor accepts cookies, and only on the production host.
+# A stored decline leaves the request unsent on this visit and the next.
 GA_HEAD_SNIPPET = f"""<!-- Google tag (gtag.js) -->
-<script async src="{GTAG_SRC}"></script>
 <script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){{dataLayer.push(arguments);}}
-  gtag('js', new Date());
-
-  gtag('config', '{MEASUREMENT_ID}', {{
-    allow_google_signals: false,
-    allow_ad_personalization_signals: false
-  }});
+window.dataLayer = window.dataLayer || [];
+function gtag(){{window.dataLayer.push(arguments);}}
+(function () {{
+  var KEY = 'aitoolsessentials.cookie_consent.v1';
+  var SRC = '{GTAG_SRC}';
+  function allowed() {{
+    try {{ return localStorage.getItem(KEY) === 'accepted'; }}
+    catch (e) {{ return false; }}
+  }}
+  window._aitools_ga_allowed = allowed;
+  function start() {{
+    if (window._aitools_ga_started) return;
+    if (!allowed()) return;
+    var host = location.hostname.replace(/^www\\./, '');
+    if (host !== 'aitoolsessentials.com') return;
+    window._aitools_ga_started = true;
+    var s = document.createElement('script');
+    s.async = true;
+    s.src = SRC;
+    document.head.appendChild(s);
+    gtag('js', new Date());
+    gtag('config', '{MEASUREMENT_ID}', {{
+      allow_google_signals: false,
+      allow_ad_personalization_signals: false
+    }});
+  }}
+  window._aitools_ga_start = start;
+  start();
+}})();
 </script>
 """
 
 _HEAD_CLOSE = re.compile(r"</head>", re.I)
 _BODY_OPEN = re.compile(r"<body\b", re.I)
+_LIVE_LOADER = f'<script async src="{GTAG_SRC}"></script>'
 _GA_BLOCK = re.compile(
     r"<!-- Google tag \(gtag\.js\) -->\s*"
-    r"<script async src=\"https://www\.googletagmanager\.com/gtag/js\?id="
+    r"(?:<script async src=\"https://www\.googletagmanager\.com/gtag/js\?id="
     + re.escape(MEASUREMENT_ID)
-    + r"\"></script>\s*<script>.*?</script>\s*",
+    + r"\"></script>\s*)?"
+    r"<script>.*?</script>\s*",
     re.S,
 )
 
 
 def has_ga_tag(html: str) -> bool:
     return (
-        GTAG_SRC in html
+        "_aitools_ga_start" in html
+        and GTAG_SRC in html
         and f"gtag('config', '{MEASUREMENT_ID}'" in html
+        and _LIVE_LOADER not in html
     )
 
 
 def ensure_ga_tag(html: str) -> str:
-    """Insert the GA4 snippet before </head>. No-op when it is already there."""
-    if has_ga_tag(html):
-        return html
+    """Insert the consent-gated GA4 snippet. Replaces the ungated loader."""
     snippet = GA_HEAD_SNIPPET.strip("\n")
+    if "_aitools_ga_start" in html and _LIVE_LOADER not in html and MEASUREMENT_ID in html:
+        return html
+    updated, count = _GA_BLOCK.subn(snippet + "\n", html, count=1)
+    if count:
+        return updated
     match = _HEAD_CLOSE.search(html)
     if match:
         return html[: match.start()] + snippet + "\n" + html[match.start() :]

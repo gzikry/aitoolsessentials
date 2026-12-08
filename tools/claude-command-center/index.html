@@ -18,16 +18,36 @@
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "How much does CCC cost?", "acceptedAnswer": {"@type": "Answer", "text": "Nothing. The local dashboard is free at $0 with no tiers, no paid plan and no account, and the license (FSL-1.1-MIT) permits use, copying, modification and redistribution for any purpose other than building a competing product, with each version converting to MIT on its second anniversary. The optional CCC Cloud phone relay is account-based, and no price for it appears on any page fetched during this review."}}, {"@type": "Question", "name": "Is CCC really local, and what does it send home?", "acceptedAnswer": {"@type": "Answer", "text": "The app is local: it runs a stdlib-only Python server bound to 127.0.0.1 and keeps readable JSON state in ~/.claude/command-center/. It does send one anonymous beacon at most once per day containing the schema version, the app version, the platform string and two booleans saying whether this is the first beacon of the ISO week and of the month - no identifier, no prompts, no transcripts, no paths, no token or session counts. CCC_TELEMETRY_DISABLED=1 turns it off entirely. The website itself loads cookieless PostHog with memory-only persistence and no autocapture."}}, {"@type": "Question", "name": "Can I run it on a team or a shared machine?", "acceptedAnswer": {"@type": "Answer", "text": "Not safely as a shared service. The server has no authentication and no per-user accounts: anything that can reach the port can spawn sessions and, because headless spawns use --dangerously-skip-permissions, can run commands as your user. The vendor's advice is loopback only, or a trusted private network such as Tailscale, and chmod 700 on ~/.claude/command-center/ on a shared machine. For a team, treat it as a per-developer tool, not a control plane."}}, {"@type": "Question", "name": "Which coding agents does it actually support?", "acceptedAnswer": {"@type": "Answer", "text": "Claude Code is first-class. Codex, Cursor, Antigravity, Kilo Code, Kimi Code, OpenCode and Devin spawn and ingest with documented gaps, and the site says so rather than implying uniform support. The macOS app is the most complete path; Linux is headless and Windows installs through a PowerShell script."}}, {"@type": "Question", "name": "Do I need to hand over my Claude subscription or API key?", "acceptedAnswer": {"@type": "Answer", "text": "No. CCC runs your installed claude command, which reads its own login, and the vendor's docs/tos-boundary.md says the login token is never sent to the free router, another provider, CCC telemetry or another machine, and is never copied between machines. Free-model spawns strip ANTHROPIC_API_KEY, CLAUDE_CODE_OAUTH_TOKEN and CLAUDE_CODE_SESSION_KEY from the child process first."}}]}</script>
 <link rel="stylesheet" href="../../css/share.css?v=821977be8e0f">
 <meta property="og:image" content="https://aitoolsessentials.com/assets/og-ai-tools.jpg"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:image" content="https://aitoolsessentials.com/assets/og-ai-tools.jpg"><!-- Google tag (gtag.js) -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-BZS7L3VVQE"></script>
 <script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
-
-  gtag('config', 'G-BZS7L3VVQE', {
-    allow_google_signals: false,
-    allow_ad_personalization_signals: false
-  });
+window.dataLayer = window.dataLayer || [];
+function gtag(){window.dataLayer.push(arguments);}
+(function () {
+  var KEY = 'aitoolsessentials.cookie_consent.v1';
+  var SRC = 'https://www.googletagmanager.com/gtag/js?id=G-BZS7L3VVQE';
+  function allowed() {
+    try { return localStorage.getItem(KEY) === 'accepted'; }
+    catch (e) { return false; }
+  }
+  window._aitools_ga_allowed = allowed;
+  function start() {
+    if (window._aitools_ga_started) return;
+    if (!allowed()) return;
+    var host = location.hostname.replace(/^www\./, '');
+    if (host !== 'aitoolsessentials.com') return;
+    window._aitools_ga_started = true;
+    var s = document.createElement('script');
+    s.async = true;
+    s.src = SRC;
+    document.head.appendChild(s);
+    gtag('js', new Date());
+    gtag('config', 'G-BZS7L3VVQE', {
+      allow_google_signals: false,
+      allow_ad_personalization_signals: false
+    });
+  }
+  window._aitools_ga_start = start;
+  start();
+})();
 </script>
 <!-- AIT STRUCTURED DATA START -->
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://aitoolsessentials.com/"},{"@type":"ListItem","position":2,"name":"Tools","item":"https://aitoolsessentials.com/tools/"},{"@type":"ListItem","position":3,"name":"CCC (Claude Command Center) review","item":"https://aitoolsessentials.com/tools/claude-command-center/"}]}</script>
@@ -200,7 +220,7 @@ document.querySelectorAll("[data-cite-copy]").forEach(function (button) {
 <div id="share-row" hidden></div>
   <footer class="footer" data-footer="site"><nav class="footer-row" aria-label="Site"><a href="/tools/">Tools</a><a href="/comparisons/">Compare</a><a href="/price-changes/">Price alerts</a><a href="/newsletter/">Newsletter</a><a href="/founders/">For founders</a><a href="/sponsor/" rel="nofollow">Sponsor us</a><a href="/submit-tool.html">Submit a tool</a><a href="/faq.html">FAQ</a><a href="/contact.html">Contact</a></nav><nav class="footer-row footer-row-small" aria-label="About"><a href="/legal/about.html">About</a><a href="/search/">Search</a><a href="/methodology/">How we review</a><a href="/legal/affiliate-disclosure.html">Affiliate disclosure</a><a href="/legal/corrections.html">Corrections</a><a href="mailto:contact@aitoolsessentials.com">Contact</a><a href="/legal/privacy.html">Privacy</a><a href="/legal/terms.html">Terms</a><a href="/embeds/">Embeds</a></nav><p class="footer-colophon">© 2026 AIToolsEssentials. Keep, Test, Cut by AIToolsEssentials, 1090 West Foothill, Claremont, CA 91711. Every email has an unsubscribe link.</p></footer>
 <script src="../../js/site.js?v=505d3293d6b1" defer></script>
-<script src="../../js/analytics.js?v=5c62975529f0" defer></script>
-<script src="../../js/cookie-consent.js?v=77caba4edcc9" defer></script>
+<script src="../../js/analytics.js?v=5251770fe5e5" defer></script>
+<script src="../../js/cookie-consent.js?v=ec8b965cd1f1" defer></script>
 <!-- AIT HEADER SEARCH SCRIPTS --><script src="/js/search-core.js?v=de9f1bb298af" defer></script><script src="/js/header-search.js?v=28a752f70fd3" defer></script></body>
 </html>

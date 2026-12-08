@@ -18,16 +18,36 @@
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is GTA 6 AI Video?", "acceptedAnswer": {"@type": "Answer", "text": "A browser-based generator that makes 5- or 10-second GTA 6-style clips from a text prompt or from one uploaded photo used as the first frame. You choose one of eight prepared Vice City-style scenes or write your own prompt, set the camera, time of day, format and length, then sign in and spend credits to render. Finished clips download as 480p MP4 with generated sound. Building and copying prompts is free and needs no account."}}, {"@type": "Question", "name": "How much does it cost?", "acceptedAnswer": {"@type": "Answer", "text": "One-time credit packs only, with no subscription: 100 credits for $9.99, 300 for $29.49 or 600 for $58.49 in USD. A 5-second clip costs 15 credits and a 10-second clip 30, from a prompt or from a photo, so a 5-second render is roughly $1.46-$1.50 depending on pack. New accounts start with 0 credits, so there is no free render, and failed renders are refunded to your balance automatically."}}, {"@type": "Question", "name": "Is this an official GTA 6 tool?", "acceptedAnswer": {"@type": "Answer", "text": "No. The site states that it is a fan-made tool and is not affiliated with Rockstar Games or Take-Two Interactive, and it tells users not to use official logos, music or character names and to label posts as AI-generated fan content. The domain was registered on 2026-11-19, the day GTA 6 launched. The underlying video model is not named - the policies refer only to 'our AI video provider'."}}, {"@type": "Question", "name": "What happens to my photo and my clips?", "acceptedAnswer": {"@type": "Answer", "text": "An uploaded photo becomes the first frame of the clip, is sent to the site's AI video provider, and the site says it is deleted from its storage within 24 hours and is not used to train AI models. Generated clips are unlisted, so anyone with the link can open one, and you can request deletion of your data or delete the whole account from the account page."}}, {"@type": "Question", "name": "Can I get a refund?", "acceptedAnswer": {"@type": "Answer", "text": "Yes, within 14 days of purchase, if none of the pack's credits have been spent, if you were charged twice or bought the same pack by mistake, if you paid but the credits never arrived, or if the generator was broken in a way that stopped you using them. If part of a pack is used, the unused share can be refunded on request. Credits already spent on clips that rendered successfully are not refundable."}}]}</script>
 <link rel="stylesheet" href="../../css/share.css?v=821977be8e0f">
 <meta property="og:image" content="https://aitoolsessentials.com/assets/og-ai-tools.jpg"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:image" content="https://aitoolsessentials.com/assets/og-ai-tools.jpg"><!-- Google tag (gtag.js) -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-BZS7L3VVQE"></script>
 <script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
-
-  gtag('config', 'G-BZS7L3VVQE', {
-    allow_google_signals: false,
-    allow_ad_personalization_signals: false
-  });
+window.dataLayer = window.dataLayer || [];
+function gtag(){window.dataLayer.push(arguments);}
+(function () {
+  var KEY = 'aitoolsessentials.cookie_consent.v1';
+  var SRC = 'https://www.googletagmanager.com/gtag/js?id=G-BZS7L3VVQE';
+  function allowed() {
+    try { return localStorage.getItem(KEY) === 'accepted'; }
+    catch (e) { return false; }
+  }
+  window._aitools_ga_allowed = allowed;
+  function start() {
+    if (window._aitools_ga_started) return;
+    if (!allowed()) return;
+    var host = location.hostname.replace(/^www\./, '');
+    if (host !== 'aitoolsessentials.com') return;
+    window._aitools_ga_started = true;
+    var s = document.createElement('script');
+    s.async = true;
+    s.src = SRC;
+    document.head.appendChild(s);
+    gtag('js', new Date());
+    gtag('config', 'G-BZS7L3VVQE', {
+      allow_google_signals: false,
+      allow_ad_personalization_signals: false
+    });
+  }
+  window._aitools_ga_start = start;
+  start();
+})();
 </script>
 <!-- AIT STRUCTURED DATA START -->
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://aitoolsessentials.com/"},{"@type":"ListItem","position":2,"name":"Tools","item":"https://aitoolsessentials.com/tools/"},{"@type":"ListItem","position":3,"name":"GTA 6 AI Video (gta6aivideo.com) review","item":"https://aitoolsessentials.com/tools/gta6-ai-video-com/"}]}</script>
@@ -194,7 +214,7 @@ document.querySelectorAll("[data-cite-copy]").forEach(function (button) {
 <div id="share-row" hidden></div>
   <footer class="footer" data-footer="site"><nav class="footer-row" aria-label="Site"><a href="/tools/">Tools</a><a href="/comparisons/">Compare</a><a href="/price-changes/">Price alerts</a><a href="/newsletter/">Newsletter</a><a href="/founders/">For founders</a><a href="/sponsor/" rel="nofollow">Sponsor us</a><a href="/submit-tool.html">Submit a tool</a><a href="/faq.html">FAQ</a><a href="/contact.html">Contact</a></nav><nav class="footer-row footer-row-small" aria-label="About"><a href="/legal/about.html">About</a><a href="/search/">Search</a><a href="/methodology/">How we review</a><a href="/legal/affiliate-disclosure.html">Affiliate disclosure</a><a href="/legal/corrections.html">Corrections</a><a href="mailto:contact@aitoolsessentials.com">Contact</a><a href="/legal/privacy.html">Privacy</a><a href="/legal/terms.html">Terms</a><a href="/embeds/">Embeds</a></nav><p class="footer-colophon">© 2026 AIToolsEssentials. Keep, Test, Cut by AIToolsEssentials, 1090 West Foothill, Claremont, CA 91711. Every email has an unsubscribe link.</p></footer>
 <script src="../../js/site.js?v=505d3293d6b1" defer></script>
-<script src="../../js/analytics.js?v=5c62975529f0" defer></script>
-<script src="../../js/cookie-consent.js?v=77caba4edcc9" defer></script>
+<script src="../../js/analytics.js?v=5251770fe5e5" defer></script>
+<script src="../../js/cookie-consent.js?v=ec8b965cd1f1" defer></script>
 <!-- AIT HEADER SEARCH SCRIPTS --><script src="/js/search-core.js?v=de9f1bb298af" defer></script><script src="/js/header-search.js?v=28a752f70fd3" defer></script></body>
 </html>

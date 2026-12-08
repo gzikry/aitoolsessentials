@@ -18,16 +18,36 @@
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is Image Text Editor?", "acceptedAnswer": {"@type": "Answer", "text": "A browser editor for the words inside a finished picture rather than a text layer on top of it. You upload a JPG, PNG or WebP, the editor detects readable text blocks, you select one and type the replacement - or use the removal mode to erase it and rebuild the area - and it returns one flattened image to compare against the original. It is built for correcting a headline, price, date or label on a poster, screenshot, banner or product photo whose source file is gone; it is not a design application and the result is not editable as text afterwards."}}, {"@type": "Question", "name": "How much does Image Text Editor cost?", "acceptedAnswer": {"@type": "Answer", "text": "One-time packs cost $4.99 for 12 credits, $9.99 for 30 and $19.99 for 70, and never expire. Subscriptions are $9.99 / $19.99 / $39.99 a month for 40 / 90 / 200 monthly credits, or $99.90 / $199.90 / $399.90 a year - exactly ten monthly payments. A saved 1K result costs 1 credit and 2K costs 2; credits are reserved at generation and charged only when a result is saved, and a failed generation releases them."}}, {"@type": "Question", "name": "Is there a free tier?", "acceptedAnswer": {"@type": "Answer", "text": "Eligible new accounts get one free credit - one Standard 1K result - plus capacity to scan three images, and the sample demo runs locally without signing in and without any AI call. Editing your own image requires a Google account, which the site says protects AI processing capacity."}}, {"@type": "Question", "name": "How long are my files kept?", "acceptedAnswer": {"@type": "Answer", "text": "Original uploads are stored privately for up to 24 hours. Saved results last 7 days without a subscription, or 30 / 60 / 90 days on Basic / Pro / Studio, with the expiry shown in the dashboard; cancelling later does not shorten a result already saved. Private diagnostic copies used for troubleshooting are kept up to 7 days, and you can delete saved images and their diagnostics from Generation history yourself."}}, {"@type": "Question", "name": "What shouldn't I use it for?", "acceptedAnswer": {"@type": "Answer", "text": "Anything unlawful or deceptive: the Terms ban impersonation, forged records, misleading product claims, removing required legal disclosures, and the whole document class - IDs, passports, certificates, receipts, bank statements. The Acceptable Use Policy also covers adult and non-consensual content. Separately, the download is flattened with no text layer, so it is not a substitute for keeping your editable source."}}, {"@type": "Question", "name": "What should I check before paying?", "acceptedAnswer": {"@type": "Answer", "text": "Three things. Whether you need the longer retention (30/60/90 days) that only subscriptions give, since packs stop at 7 days of saved results. Whether you accept that no company, jurisdiction or named AI provider is published and that refunds are approved case by case. And whether you are comfortable with analytics - Google Analytics, Microsoft Clarity session replay and Plausible - running by default until you use the Reject control."}}]}</script>
 <link rel="stylesheet" href="../../css/share.css?v=821977be8e0f">
 <meta property="og:image" content="https://aitoolsessentials.com/assets/og-ai-tools.jpg"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:image" content="https://aitoolsessentials.com/assets/og-ai-tools.jpg"><!-- Google tag (gtag.js) -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-BZS7L3VVQE"></script>
 <script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
-
-  gtag('config', 'G-BZS7L3VVQE', {
-    allow_google_signals: false,
-    allow_ad_personalization_signals: false
-  });
+window.dataLayer = window.dataLayer || [];
+function gtag(){window.dataLayer.push(arguments);}
+(function () {
+  var KEY = 'aitoolsessentials.cookie_consent.v1';
+  var SRC = 'https://www.googletagmanager.com/gtag/js?id=G-BZS7L3VVQE';
+  function allowed() {
+    try { return localStorage.getItem(KEY) === 'accepted'; }
+    catch (e) { return false; }
+  }
+  window._aitools_ga_allowed = allowed;
+  function start() {
+    if (window._aitools_ga_started) return;
+    if (!allowed()) return;
+    var host = location.hostname.replace(/^www\./, '');
+    if (host !== 'aitoolsessentials.com') return;
+    window._aitools_ga_started = true;
+    var s = document.createElement('script');
+    s.async = true;
+    s.src = SRC;
+    document.head.appendChild(s);
+    gtag('js', new Date());
+    gtag('config', 'G-BZS7L3VVQE', {
+      allow_google_signals: false,
+      allow_ad_personalization_signals: false
+    });
+  }
+  window._aitools_ga_start = start;
+  start();
+})();
 </script>
 <!-- AIT STRUCTURED DATA START -->
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://aitoolsessentials.com/"},{"@type":"ListItem","position":2,"name":"Tools","item":"https://aitoolsessentials.com/tools/"},{"@type":"ListItem","position":3,"name":"Image Text Editor review","item":"https://aitoolsessentials.com/tools/image-text-editor/"}]}</script>
@@ -191,7 +211,7 @@ document.querySelectorAll("[data-cite-copy]").forEach(function (button) {
 <div id="share-row" hidden></div>
   <footer class="footer" data-footer="site"><nav class="footer-row" aria-label="Site"><a href="/tools/">Tools</a><a href="/comparisons/">Compare</a><a href="/price-changes/">Price alerts</a><a href="/newsletter/">Newsletter</a><a href="/founders/">For founders</a><a href="/sponsor/" rel="nofollow">Sponsor us</a><a href="/submit-tool.html">Submit a tool</a><a href="/faq.html">FAQ</a><a href="/contact.html">Contact</a></nav><nav class="footer-row footer-row-small" aria-label="About"><a href="/legal/about.html">About</a><a href="/search/">Search</a><a href="/methodology/">How we review</a><a href="/legal/affiliate-disclosure.html">Affiliate disclosure</a><a href="/legal/corrections.html">Corrections</a><a href="mailto:contact@aitoolsessentials.com">Contact</a><a href="/legal/privacy.html">Privacy</a><a href="/legal/terms.html">Terms</a><a href="/embeds/">Embeds</a></nav><p class="footer-colophon">© 2026 AIToolsEssentials. Keep, Test, Cut by AIToolsEssentials, 1090 West Foothill, Claremont, CA 91711. Every email has an unsubscribe link.</p></footer>
 <script src="../../js/site.js?v=505d3293d6b1" defer></script>
-<script src="../../js/analytics.js?v=5c62975529f0" defer></script>
-<script src="../../js/cookie-consent.js?v=77caba4edcc9" defer></script>
+<script src="../../js/analytics.js?v=5251770fe5e5" defer></script>
+<script src="../../js/cookie-consent.js?v=ec8b965cd1f1" defer></script>
 <!-- AIT HEADER SEARCH SCRIPTS --><script src="/js/search-core.js?v=de9f1bb298af" defer></script><script src="/js/header-search.js?v=28a752f70fd3" defer></script></body>
 </html>

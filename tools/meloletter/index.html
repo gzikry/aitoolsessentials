@@ -18,16 +18,36 @@
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What does MeloLetter cost?", "acceptedAnswer": {"@type": "Answer", "text": "Two published prices: $19.90 for one song pack as a one-time purchase, or $9.90 per month for three song packs a month that renews monthly. A pack includes two generated versions, one included regenerate, MP3 downloads and a shareable gift page. Lyrics and a 30-second preview of both versions are free before you pay. Both figures appear on /pricing and on the Chinese pricing page."}}, {"@type": "Question", "name": "Can I hear the song before I pay?", "acceptedAnswer": {"@type": "Answer", "text": "Partly - you can hear 30 seconds of each of the two versions for free, and the lyric draft is free and editable. Full playback and the MP3 downloads unlock with a paid pack. That is enough to judge whether the song feels personal, but not enough to judge the whole arrangement, so treat the preview as a fit check rather than a full audition."}}, {"@type": "Question", "name": "Is there a free trial or a free plan?", "acceptedAnswer": {"@type": "Answer", "text": "No trial of the paid product. The free path is the lyric draft plus the 30-second previews, and it is 'subject to rolling 24-hour limits and daily capacity' with no published allowance. If you need to compare several songs in one session, expect the preview budget to be the constraint."}}, {"@type": "Question", "name": "Who runs MeloLetter, and where is it based?", "acceptedAnswer": {"@type": "Answer", "text": "Not stated. Neither the Privacy Policy (last updated September 23, 2026) nor the Terms (September 21, 2026) names a company, an individual, a country or a governing law, and there is no postal address. Support runs through support@meloletter.com, which is also the contact for data requests and content-safety reports."}}, {"@type": "Question", "name": "Can I get a refund?", "acceptedAnswer": {"@type": "Answer", "text": "There is no refund policy page - /refund 404s - and the Terms say only that payments 'are not automatically refundable after generation work has started or a paid credit has been used'. That leaves a narrow window in principle (a pack bought and not yet used) but no published process, deadline or address for asking, so treat a purchase as final."}}, {"@type": "Question", "name": "Are the songs on the site real customer examples?", "acceptedAnswer": {"@type": "Answer", "text": "No, and the site says so. The examples page and llms.txt label every demo 'illustrative' and state they 'are not customer testimonials', and the About page notes its editorial byline is organizational rather than a named expert. That is unusually candid for this category - but it also means there is no independent sample of what a paid song sounds like."}}, {"@type": "Question", "name": "Which AI models does it use?", "acceptedAnswer": {"@type": "Answer", "text": "Songs: Suno v5.5, model identifier chirp-v5.5, accessed through the YourMusic API. Lyrics: OpenAI GPT-5.5, model identifier gpt-5.5. Both are named in the Terms and referenced in the privacy policy, which also discloses that generation inputs go to those third parties. The Terms reserve the right to change generation providers."}}, {"@type": "Question", "name": "Who can see a gift page once I send it?", "acceptedAnswer": {"@type": "Answer", "text": "Anyone with the link. The site states in pricing, privacy and About that published gift pages are public and are 'not recipient-only or password-protected', and a page may show the recipient name, sender name, message, cover image, audio and a lyrics snapshot. Keep that in mind before writing in private detail."}}]}</script>
 <link rel="stylesheet" href="../../css/share.css?v=821977be8e0f">
 <meta property="og:image" content="https://aitoolsessentials.com/assets/og-ai-tools.jpg"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:image" content="https://aitoolsessentials.com/assets/og-ai-tools.jpg"><!-- Google tag (gtag.js) -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-BZS7L3VVQE"></script>
 <script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
-
-  gtag('config', 'G-BZS7L3VVQE', {
-    allow_google_signals: false,
-    allow_ad_personalization_signals: false
-  });
+window.dataLayer = window.dataLayer || [];
+function gtag(){window.dataLayer.push(arguments);}
+(function () {
+  var KEY = 'aitoolsessentials.cookie_consent.v1';
+  var SRC = 'https://www.googletagmanager.com/gtag/js?id=G-BZS7L3VVQE';
+  function allowed() {
+    try { return localStorage.getItem(KEY) === 'accepted'; }
+    catch (e) { return false; }
+  }
+  window._aitools_ga_allowed = allowed;
+  function start() {
+    if (window._aitools_ga_started) return;
+    if (!allowed()) return;
+    var host = location.hostname.replace(/^www\./, '');
+    if (host !== 'aitoolsessentials.com') return;
+    window._aitools_ga_started = true;
+    var s = document.createElement('script');
+    s.async = true;
+    s.src = SRC;
+    document.head.appendChild(s);
+    gtag('js', new Date());
+    gtag('config', 'G-BZS7L3VVQE', {
+      allow_google_signals: false,
+      allow_ad_personalization_signals: false
+    });
+  }
+  window._aitools_ga_start = start;
+  start();
+})();
 </script>
 <!-- AIT STRUCTURED DATA START -->
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://aitoolsessentials.com/"},{"@type":"ListItem","position":2,"name":"Tools","item":"https://aitoolsessentials.com/tools/"},{"@type":"ListItem","position":3,"name":"MeloLetter review","item":"https://aitoolsessentials.com/tools/meloletter/"}]}</script>
@@ -198,7 +218,7 @@ document.querySelectorAll("[data-cite-copy]").forEach(function (button) {
 <div id="share-row" hidden></div>
   <footer class="footer" data-footer="site"><nav class="footer-row" aria-label="Site"><a href="/tools/">Tools</a><a href="/comparisons/">Compare</a><a href="/price-changes/">Price alerts</a><a href="/newsletter/">Newsletter</a><a href="/founders/">For founders</a><a href="/sponsor/" rel="nofollow">Sponsor us</a><a href="/submit-tool.html">Submit a tool</a><a href="/faq.html">FAQ</a><a href="/contact.html">Contact</a></nav><nav class="footer-row footer-row-small" aria-label="About"><a href="/legal/about.html">About</a><a href="/search/">Search</a><a href="/methodology/">How we review</a><a href="/legal/affiliate-disclosure.html">Affiliate disclosure</a><a href="/legal/corrections.html">Corrections</a><a href="mailto:contact@aitoolsessentials.com">Contact</a><a href="/legal/privacy.html">Privacy</a><a href="/legal/terms.html">Terms</a><a href="/embeds/">Embeds</a></nav><p class="footer-colophon">© 2026 AIToolsEssentials. Keep, Test, Cut by AIToolsEssentials, 1090 West Foothill, Claremont, CA 91711. Every email has an unsubscribe link.</p></footer>
 <script src="../../js/site.js?v=505d3293d6b1" defer></script>
-<script src="../../js/analytics.js?v=5c62975529f0" defer></script>
-<script src="../../js/cookie-consent.js?v=77caba4edcc9" defer></script>
+<script src="../../js/analytics.js?v=5251770fe5e5" defer></script>
+<script src="../../js/cookie-consent.js?v=ec8b965cd1f1" defer></script>
 <!-- AIT HEADER SEARCH SCRIPTS --><script src="/js/search-core.js?v=de9f1bb298af" defer></script><script src="/js/header-search.js?v=28a752f70fd3" defer></script></body>
 </html>

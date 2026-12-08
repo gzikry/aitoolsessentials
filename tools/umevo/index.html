@@ -18,16 +18,36 @@
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What does UMEVO cost, and what does the AI cost after year one?", "acceptedAnswer": {"@type": "Answer", "text": "The hardware is a one-time purchase: Note $79, Note Plus $109 against a $169 list price, Note ONE $159 against $179, plus $20 for a case or accessory kit and a $5 shipping line. AI minutes are separate after the included period. Note Plus includes the Max plan free for year one, then drops to the free Starter plan at 400 transcription minutes a month; Note ONE gives 30,000 minutes a month for three months, then the same 400 free minutes. Paid tiers and minute packs are published on both product pages, but the two pages quote different figures for them - $7.99/$19.99 a month on Note ONE against 'Pro $2.50/mo or Max $5.83/mo billed annually' on Note Plus - so confirm which applies to the model you are buying before checkout."}}, {"@type": "Question", "name": "Where do my recordings actually go?", "acceptedAnswer": {"@type": "Answer", "text": "Into the companion phone app, and the app for Note Plus is a third party: AI DVR Link, developed by Dongguan Kinghal Electronic Technology Co., Ltd., not by UMEVO. UMEVO's footer privacy notice says so in section 10, and that app's own policy states data is stored in the United States and retained about one month after you cancel your account. Note ONE generates notes after the recording is transferred over Wi-Fi rather than live. Two things are not on umevo.ai at all: a stated retention period for audio and transcripts on UMEVO's own side, and any statement about model training - the vendor told us in writing that recordings are not used to train models, but no published page says it."}}, {"@type": "Question", "name": "Who is the seller, and which law applies?", "acceptedAnswer": {"@type": "Answer", "text": "The site gives three answers, and we are recording the contradiction rather than resolving it in the vendor's favour. The footer Terms name UME Technology Inc.; the store policy page for terms names Huasengdi Technology Co., Ltd. of Sheridan, Wyoming as the administrator and the entity accountable for data under the EULA; and both governing-law clauses say 'the laws of the United States' without naming a state. UME Technology Inc. is a real Colorado company (registration 20251272831, in good standing) and the vendor has confirmed in writing that it is the seller and operator, that 1312 17th St, Unit 2955, Denver is the current address and that Colorado law governs. Until that reaches the pages, treat the contracting party as UME Technology Inc. on the vendor's written word, not on the terms you are asked to accept."}}, {"@type": "Question", "name": "Can it record phone calls, and is that legal where I live?", "acceptedAnswer": {"@type": "Answer", "text": "The Plus and ONE have a dedicated call mode that captures both sides of a phone conversation, which is the job meeting bots cannot do at all. Legality is on you: call-recording rules differ by state and country, several US states require every party to consent, and some countries require it of all parties regardless of where you are calling from. The product pages and the terms carry no consent warning at all - the only mention on the site is a blog post about one-party and all-party consent laws - so check your jurisdiction before recording anyone."}}, {"@type": "Question", "name": "How does this compare with Otter, Fireflies or Fathom?", "acceptedAnswer": {"@type": "Answer", "text": "Those are meeting bots: they join your video call as a participant, produce a transcript, and are free or inexpensive to start. UMEVO is a physical recorder that captures rooms and phone calls, costs $79-$159 up front, and puts nothing in the attendee list. If your meetings are on Zoom or Teams with a laptop open, a meeting bot is cheaper and easier. If the conversations that matter happen in a room, on a phone call, or somewhere a laptop would be intrusive, a recorder is the only one of the two that can do the job."}}]}</script>
 <link rel="stylesheet" href="../../css/share.css?v=821977be8e0f">
 <meta property="og:image" content="https://aitoolsessentials.com/assets/og-ai-tools.jpg"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:image" content="https://aitoolsessentials.com/assets/og-ai-tools.jpg"><!-- Google tag (gtag.js) -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-BZS7L3VVQE"></script>
 <script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
-
-  gtag('config', 'G-BZS7L3VVQE', {
-    allow_google_signals: false,
-    allow_ad_personalization_signals: false
-  });
+window.dataLayer = window.dataLayer || [];
+function gtag(){window.dataLayer.push(arguments);}
+(function () {
+  var KEY = 'aitoolsessentials.cookie_consent.v1';
+  var SRC = 'https://www.googletagmanager.com/gtag/js?id=G-BZS7L3VVQE';
+  function allowed() {
+    try { return localStorage.getItem(KEY) === 'accepted'; }
+    catch (e) { return false; }
+  }
+  window._aitools_ga_allowed = allowed;
+  function start() {
+    if (window._aitools_ga_started) return;
+    if (!allowed()) return;
+    var host = location.hostname.replace(/^www\./, '');
+    if (host !== 'aitoolsessentials.com') return;
+    window._aitools_ga_started = true;
+    var s = document.createElement('script');
+    s.async = true;
+    s.src = SRC;
+    document.head.appendChild(s);
+    gtag('js', new Date());
+    gtag('config', 'G-BZS7L3VVQE', {
+      allow_google_signals: false,
+      allow_ad_personalization_signals: false
+    });
+  }
+  window._aitools_ga_start = start;
+  start();
+})();
 </script>
 <!-- AIT STRUCTURED DATA START -->
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://aitoolsessentials.com/"},{"@type":"ListItem","position":2,"name":"Tools","item":"https://aitoolsessentials.com/tools/"},{"@type":"ListItem","position":3,"name":"UMEVO review","item":"https://aitoolsessentials.com/tools/umevo/"}]}</script>
@@ -186,7 +206,7 @@ document.querySelectorAll("[data-cite-copy]").forEach(function (button) {
 <div id="share-row" hidden></div>
   <footer class="footer" data-footer="site"><nav class="footer-row" aria-label="Site"><a href="/tools/">Tools</a><a href="/comparisons/">Compare</a><a href="/price-changes/">Price alerts</a><a href="/newsletter/">Newsletter</a><a href="/founders/">For founders</a><a href="/sponsor/" rel="nofollow">Sponsor us</a><a href="/submit-tool.html">Submit a tool</a><a href="/faq.html">FAQ</a><a href="/contact.html">Contact</a></nav><nav class="footer-row footer-row-small" aria-label="About"><a href="/legal/about.html">About</a><a href="/search/">Search</a><a href="/methodology/">How we review</a><a href="/legal/affiliate-disclosure.html">Affiliate disclosure</a><a href="/legal/corrections.html">Corrections</a><a href="mailto:contact@aitoolsessentials.com">Contact</a><a href="/legal/privacy.html">Privacy</a><a href="/legal/terms.html">Terms</a><a href="/embeds/">Embeds</a></nav><p class="footer-colophon">© 2026 AIToolsEssentials. Keep, Test, Cut by AIToolsEssentials, 1090 West Foothill, Claremont, CA 91711. Every email has an unsubscribe link.</p></footer>
 <script src="../../js/site.js?v=505d3293d6b1" defer></script>
-<script src="../../js/analytics.js?v=5c62975529f0" defer></script>
-<script src="../../js/cookie-consent.js?v=77caba4edcc9" defer></script>
+<script src="../../js/analytics.js?v=5251770fe5e5" defer></script>
+<script src="../../js/cookie-consent.js?v=ec8b965cd1f1" defer></script>
 <!-- AIT HEADER SEARCH SCRIPTS --><script src="/js/search-core.js?v=de9f1bb298af" defer></script><script src="/js/header-search.js?v=28a752f70fd3" defer></script></body>
 </html>

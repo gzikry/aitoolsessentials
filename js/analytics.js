@@ -70,6 +70,7 @@
 
   function track(goal) {
     if (typeof gtag !== 'function') return;
+    if (typeof window._aitools_ga_allowed === 'function' && !window._aitools_ga_allowed()) return;
     gtag('event', 'conversion_' + goal);
   }
 

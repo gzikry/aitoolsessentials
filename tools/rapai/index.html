@@ -18,16 +18,36 @@
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What does RapAI cost?", "acceptedAnswer": {"@type": "Answer", "text": "Three one-time credit packs: Lite $6.90 for 390 credits, Pro $14.90 for 1,000 and Ultra $29.90 for 2,200, with credits valid 365 days. A 15-second clip costs 390 credits at 480p, 825 at 720p and 2,055 at 1080p, and a 5-second 480p clip costs 130 - so the smallest pack buys exactly one 15-second 480p video, or three 5-second ones. Nothing renews automatically and there is no subscription."}}, {"@type": "Question", "name": "Is there a free trial?", "acceptedAnswer": {"@type": "Answer", "text": "No. The FAQ says so directly - 'RapAI doesn't have a free plan right now' - and the cheapest entry is the $6.90 Lite pack. Credit cost is shown before you generate and failed runs return their credits, but there is no free render to judge quality with."}}, {"@type": "Question", "name": "Can I see an example video before paying?", "acceptedAnswer": {"@type": "Answer", "text": "Not on the site. Every page we fetched serves still images only - there are no video elements and no .mp4 or .webm files referenced anywhere - so the output has to be judged from your own first paid render. Treat the $6.90 pack as the sample."}}, {"@type": "Question", "name": "Can I use the videos commercially?", "acceptedAnswer": {"@type": "Answer", "text": "No, not currently. The Terms, the AI Technology Disclosure and the FAQ all state that commercial output licensing is not offered. You keep whatever rights you already hold in your photos and lyrics, and the site says to check the Terms before any commercial use - which for client work or advertising means waiting for a licence that does not exist yet."}}, {"@type": "Question", "name": "Which AI model makes the video?", "acceptedAnswer": {"@type": "Answer", "text": "The site will not claim one. It generates through SeeAPI's 'rap-video' template and its own AI Technology Disclosure says the underlying model vendor and version 'have not been disclosed in the template documentation available to us' and that it cannot substantiate Veo, Kling, Seedance or any other named model. That is an honest answer rather than a borrowed brand name, but it also means quality cannot be predicted from the model."}}, {"@type": "Question", "name": "How long are my photos kept?", "acceptedAnswer": {"@type": "Answer", "text": "Uploaded photos are stored in Cloudflare R2 and deleted automatically 7 days after upload, with Cloudflare usually completing removal about a day later; re-uploading the same image in that window reuses the copy without extending the clock. You can email for earlier deletion. Finished videos are held through SeeAPI's links, whose retention is set by SeeAPI rather than by RapAI."}}, {"@type": "Question", "name": "What do I need to supply?", "acceptedAnswer": {"@type": "Answer", "text": "One clear, front-facing photo of both performers (or two portraits, one per person), plus optionally a background. JPG, PNG or WEBP, up to 10 MB each, and you need permission from everyone in the photo - the terms make that your responsibility."}}, {"@type": "Question", "name": "Who operates RapAI?", "acceptedAnswer": {"@type": "Answer", "text": "Tom Lai, named as the operator in both the Terms and the Privacy Policy. No company, postal address or governing-law clause is published, and the only contact route is support@airapvideo.design."}}]}</script>
 <link rel="stylesheet" href="../../css/share.css?v=821977be8e0f">
 <meta property="og:image" content="https://aitoolsessentials.com/assets/og-ai-tools.jpg"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:image" content="https://aitoolsessentials.com/assets/og-ai-tools.jpg"><!-- Google tag (gtag.js) -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-BZS7L3VVQE"></script>
 <script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
-
-  gtag('config', 'G-BZS7L3VVQE', {
-    allow_google_signals: false,
-    allow_ad_personalization_signals: false
-  });
+window.dataLayer = window.dataLayer || [];
+function gtag(){window.dataLayer.push(arguments);}
+(function () {
+  var KEY = 'aitoolsessentials.cookie_consent.v1';
+  var SRC = 'https://www.googletagmanager.com/gtag/js?id=G-BZS7L3VVQE';
+  function allowed() {
+    try { return localStorage.getItem(KEY) === 'accepted'; }
+    catch (e) { return false; }
+  }
+  window._aitools_ga_allowed = allowed;
+  function start() {
+    if (window._aitools_ga_started) return;
+    if (!allowed()) return;
+    var host = location.hostname.replace(/^www\./, '');
+    if (host !== 'aitoolsessentials.com') return;
+    window._aitools_ga_started = true;
+    var s = document.createElement('script');
+    s.async = true;
+    s.src = SRC;
+    document.head.appendChild(s);
+    gtag('js', new Date());
+    gtag('config', 'G-BZS7L3VVQE', {
+      allow_google_signals: false,
+      allow_ad_personalization_signals: false
+    });
+  }
+  window._aitools_ga_start = start;
+  start();
+})();
 </script>
 <!-- AIT STRUCTURED DATA START -->
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://aitoolsessentials.com/"},{"@type":"ListItem","position":2,"name":"Tools","item":"https://aitoolsessentials.com/tools/"},{"@type":"ListItem","position":3,"name":"RapAI review","item":"https://aitoolsessentials.com/tools/rapai/"}]}</script>
@@ -199,7 +219,7 @@ document.querySelectorAll("[data-cite-copy]").forEach(function (button) {
 <div id="share-row" hidden></div>
   <footer class="footer" data-footer="site"><nav class="footer-row" aria-label="Site"><a href="/tools/">Tools</a><a href="/comparisons/">Compare</a><a href="/price-changes/">Price alerts</a><a href="/newsletter/">Newsletter</a><a href="/founders/">For founders</a><a href="/sponsor/" rel="nofollow">Sponsor us</a><a href="/submit-tool.html">Submit a tool</a><a href="/faq.html">FAQ</a><a href="/contact.html">Contact</a></nav><nav class="footer-row footer-row-small" aria-label="About"><a href="/legal/about.html">About</a><a href="/search/">Search</a><a href="/methodology/">How we review</a><a href="/legal/affiliate-disclosure.html">Affiliate disclosure</a><a href="/legal/corrections.html">Corrections</a><a href="mailto:contact@aitoolsessentials.com">Contact</a><a href="/legal/privacy.html">Privacy</a><a href="/legal/terms.html">Terms</a><a href="/embeds/">Embeds</a></nav><p class="footer-colophon">© 2026 AIToolsEssentials. Keep, Test, Cut by AIToolsEssentials, 1090 West Foothill, Claremont, CA 91711. Every email has an unsubscribe link.</p></footer>
 <script src="../../js/site.js?v=505d3293d6b1" defer></script>
-<script src="../../js/analytics.js?v=5c62975529f0" defer></script>
-<script src="../../js/cookie-consent.js?v=77caba4edcc9" defer></script>
+<script src="../../js/analytics.js?v=5251770fe5e5" defer></script>
+<script src="../../js/cookie-consent.js?v=ec8b965cd1f1" defer></script>
 <!-- AIT HEADER SEARCH SCRIPTS --><script src="/js/search-core.js?v=de9f1bb298af" defer></script><script src="/js/header-search.js?v=28a752f70fd3" defer></script></body>
 </html>
