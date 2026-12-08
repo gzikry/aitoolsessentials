@@ -5,14 +5,33 @@ function gtag(){window.dataLayer.push(arguments);}
 (function () {
   var KEY = 'aitoolsessentials.cookie_consent.v1';
   var SRC = 'https://www.googletagmanager.com/gtag/js?id=G-BZS7L3VVQE';
-  function allowed() {
-    try { return localStorage.getItem(KEY) === 'accepted'; }
-    catch (e) { return false; }
+  gtag('consent', 'default', {
+    analytics_storage: 'denied',
+    ad_storage: 'denied',
+    ad_user_data: 'denied',
+    ad_personalization: 'denied',
+    region: ['AT','BE','BG','HR','CY','CZ','DK','EE','FI','FR','DE','GR','HU','IS','IE','IT','LV','LI','LT','LU','MT','NL','NO','PL','PT','RO','SK','SI','ES','SE','GB','CH']
+  });
+  gtag('consent', 'default', {
+    analytics_storage: 'granted',
+    ad_storage: 'denied',
+    ad_user_data: 'denied',
+    ad_personalization: 'denied'
+  });
+  function stored() {
+    try { return localStorage.getItem(KEY); }
+    catch (e) { return null; }
   }
-  window._aitools_ga_allowed = allowed;
+  function applyStored() {
+    if (window._aitools_ga_consent_applied) return;
+    window._aitools_ga_consent_applied = true;
+    var choice = stored();
+    if (choice === 'accepted') gtag('consent', 'update', { analytics_storage: 'granted' });
+    else if (choice === 'declined') gtag('consent', 'update', { analytics_storage: 'denied' });
+  }
   function start() {
     if (window._aitools_ga_started) return;
-    if (!allowed()) return;
+    applyStored();
     var host = location.hostname.replace(/^www\./, '');
     if (host !== 'aitoolsessentials.com') return;
     window._aitools_ga_started = true;
@@ -22,6 +41,7 @@ function gtag(){window.dataLayer.push(arguments);}
     document.head.appendChild(s);
     gtag('js', new Date());
     gtag('config', 'G-BZS7L3VVQE', {
+      page_location: location.origin + location.pathname,
       allow_google_signals: false,
       allow_ad_personalization_signals: false
     });
@@ -78,8 +98,8 @@ function gtag(){window.dataLayer.push(arguments);}
 <a class="button button-ghost-dark" href="/services/audit-intake.html" style="margin-left:8px">Start the audit intake</a></p></div>
 </div></section>
 </main><div id="share-row" hidden></div>
-  <footer class="site-footer"><p>AIToolsEssentials · AI tools research and strategy.</p><a href="../legal/about.html">About</a><a href="../legal/corrections.html">Corrections</a><a href="mailto:contact@aitoolsessentials.com">Contact</a><a href="/sponsor/" rel="nofollow">Sponsor us</a><a href="/embeds/">Embeds</a></footer><script src="/js/site.js?v=505d3293d6b1" defer></script><script src="/js/analytics.js?v=5251770fe5e5" defer></script>
+  <footer class="site-footer"><p>AIToolsEssentials · AI tools research and strategy.</p><a href="../legal/about.html">About</a><a href="../legal/corrections.html">Corrections</a><a href="mailto:contact@aitoolsessentials.com">Contact</a><a href="/sponsor/" rel="nofollow">Sponsor us</a><a href="/embeds/">Embeds</a></footer><script src="/js/site.js?v=505d3293d6b1" defer></script><script src="/js/analytics.js?v=a198189b0ed0" defer></script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"Service","name":"AI Stack Audit","serviceType":"AI tooling strategy audit","provider":{"@type":"Organization","name":"AIToolsEssentials","url":"https://aitoolsessentials.com"},"areaServed":"Worldwide","description":"A written AI Stack Audit for $497: keep/cut/defer decisions with money attached, a direct answer to every workflow you named, and a 30-day plan. Strategy only \u2014 no implementation, no logins, no fabricated savings.","offers":{"@type":"Offer","price":497,"priceCurrency":"USD","availability":"https://schema.org/InStock","url":"https://aitoolsessentials.com/services/paid-audit.html"}}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How is this different from the free Stack Audit?","acceptedAnswer":{"@type":"Answer","text":"The free instant audit at /stack-audit.html scores one stack in your browser and stays on your device. It is a scorecard. This is a written audit: we read your actual inventory, costs, renewals, and the bottleneck you ranked, and return specific keep/cut decisions with money attached."}},{"@type":"Question","name":"Why is the discovery questionnaire required?","acceptedAnswer":{"@type":"Answer","text":"Because the alternative failed. A previous audit was built on an intake that left the systems, vendors, costs, and budget blank, so it could not say what to cut or what anything cost, and the client found it unhelpful. We now require the fields that make the answer specific. If discovery is incomplete we say so before you pay."}},{"@type":"Question","name":"What if I do not know my renewal dates or exact costs?","acceptedAnswer":{"@type":"Answer","text":"Say so. We will show the field as unknown rather than estimate it, and the decision becomes 'find this out first' with a specific way to find it. We do not invent savings."}},{"@type":"Question","name":"Do you need access to my tools?","acceptedAnswer":{"@type":"Answer","text":"No, and we will never ask. We work from what you tell us plus public vendor documentation, pricing pages, and terms."}},{"@type":"Question","name":"What if the recommendation is that I should buy nothing?","acceptedAnswer":{"@type":"Answer","text":"Then that is the recommendation, and it will be specific: which subscription to keep, which to cancel, and what to measure before revisiting. Several of our best findings are cancellations. But you also get a direct answer to each goal you named \u2014 a refusal is a conclusion, not the whole deliverable."}},{"@type":"Question","name":"How long does it take?","acceptedAnswer":{"@type":"Answer","text":"We confirm receipt within 1 business day and confirm the audit is buildable. The written audit follows within 5 business days of that confirmation."}}]}</script>
-<script src="../js/cookie-consent.js?v=ec8b965cd1f1" defer></script>
+<script src="../js/cookie-consent.js?v=d5b92a3c5dca" defer></script>
 <!-- AIT HEADER SEARCH SCRIPTS --><script src="/js/search-core.js?v=de9f1bb298af" defer></script><script src="/js/header-search.js?v=28a752f70fd3" defer></script></body></html>

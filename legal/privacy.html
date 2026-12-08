@@ -6,14 +6,33 @@ function gtag(){window.dataLayer.push(arguments);}
 (function () {
   var KEY = 'aitoolsessentials.cookie_consent.v1';
   var SRC = 'https://www.googletagmanager.com/gtag/js?id=G-BZS7L3VVQE';
-  function allowed() {
-    try { return localStorage.getItem(KEY) === 'accepted'; }
-    catch (e) { return false; }
+  gtag('consent', 'default', {
+    analytics_storage: 'denied',
+    ad_storage: 'denied',
+    ad_user_data: 'denied',
+    ad_personalization: 'denied',
+    region: ['AT','BE','BG','HR','CY','CZ','DK','EE','FI','FR','DE','GR','HU','IS','IE','IT','LV','LI','LT','LU','MT','NL','NO','PL','PT','RO','SK','SI','ES','SE','GB','CH']
+  });
+  gtag('consent', 'default', {
+    analytics_storage: 'granted',
+    ad_storage: 'denied',
+    ad_user_data: 'denied',
+    ad_personalization: 'denied'
+  });
+  function stored() {
+    try { return localStorage.getItem(KEY); }
+    catch (e) { return null; }
   }
-  window._aitools_ga_allowed = allowed;
+  function applyStored() {
+    if (window._aitools_ga_consent_applied) return;
+    window._aitools_ga_consent_applied = true;
+    var choice = stored();
+    if (choice === 'accepted') gtag('consent', 'update', { analytics_storage: 'granted' });
+    else if (choice === 'declined') gtag('consent', 'update', { analytics_storage: 'denied' });
+  }
   function start() {
     if (window._aitools_ga_started) return;
-    if (!allowed()) return;
+    applyStored();
     var host = location.hostname.replace(/^www\./, '');
     if (host !== 'aitoolsessentials.com') return;
     window._aitools_ga_started = true;
@@ -23,6 +42,7 @@ function gtag(){window.dataLayer.push(arguments);}
     document.head.appendChild(s);
     gtag('js', new Date());
     gtag('config', 'G-BZS7L3VVQE', {
+      page_location: location.origin + location.pathname,
       allow_google_signals: false,
       allow_ad_personalization_signals: false
     });
@@ -45,7 +65,7 @@ function gtag(){window.dataLayer.push(arguments);}
 <div class="content-article"><article>
 <h2>Information you provide</h2><p>If you email us, submit a tool, or request a human AI Stack Audit report, we receive the information you choose to send. This may include your name, email address, company or website, product information, current software stack, workflows, budget range, and questions.</p>
 <h2>Forms and email delivery</h2><p>Public forms are transmitted through FormSubmit to <a href="mailto:contact@aitoolsessentials.com">contact@aitoolsessentials.com</a>. Do not submit passwords, API keys, payment-card data, confidential client data, health information, or other sensitive material. The AI Stack Audit is strategy-only and never requires account access.</p>
-<h2>Analytics</h2><p>Public pages include the Google Analytics 4 tag, measurement ID G-BZS7L3VVQE. It requests gtag.js and records a page view only after you choose Accept, and only on aitoolsessentials.com. Decline is stored in this browser. The tag does not start on that visit or on later visits. When it runs, Google Analytics sets cookies and records aggregate page views and referrals. We do not use it to build advertising profiles. Ad personalization signals are turned off.</p><p>The same tag records a small number of coarse events: a click that leads to our pricing, premium, newsletter, Stack Audit, Stack Builder, cost calculator, compare-shortlist or automation-cost-decoder pages, plus Stack Audit steps (started, completed, export, a call to action). Those events carry the event name only. They do not carry the tool names, spend figures or use cases you enter into any calculator. The Stack Audit itself is described in full below.</p><p>We may additionally enable Cloudflare Web Analytics on the production domain as a second, independent baseline. It is cookieless, it sets no client-side identifier, and it reports aggregate page views, referrers, paths, countries and device class only. When enabled it is named here rather than left implicit.</p><p>No advertising, remarketing or session-replay script runs on this site. We do not use Microsoft Clarity or an ad-conversion tag.</p>
+<h2>Analytics</h2><p>Public pages include the Google Analytics 4 tag, measurement ID G-BZS7L3VVQE. Google Analytics runs by default to count visits, and only on aitoolsessentials.com. Visitors in the EEA, UK and Switzerland are asked first: analytics cookies stay off there until they accept. Decline turns it off, and that choice is stored in this browser for later visits. The tag still loads on the production host so Google can honor the choice. When analytics storage is allowed, Google Analytics sets cookies and records aggregate page views and referrals. The page address sent to Google omits the query string and the fragment. We do not use it to build advertising profiles. Ad personalization stays off.</p><p>The same tag records a small number of coarse events: a click that leads to our pricing, premium, newsletter, Stack Audit, Stack Builder, cost calculator, compare-shortlist or automation-cost-decoder pages, plus Stack Audit steps (started, completed, export, a call to action). Those events carry the event name only. They do not carry the tool names, spend figures or use cases you enter into any calculator. Consent mode governs the cookies. The Stack Audit itself is described in full below.</p><p>We may additionally enable Cloudflare Web Analytics on the production domain as a second, independent baseline. It is cookieless, it sets no client-side identifier, and it reports aggregate page views, referrers, paths, countries and device class only. When enabled it is named here rather than left implicit.</p><p>No advertising, remarketing or session-replay script runs on this site. We do not use Microsoft Clarity or an ad-conversion tag.</p>
 <h2>Local browser storage</h2><p>The site may use local browser storage to count outbound-link interactions on your device. This data stays in the browser unless a separate analytics event is explicitly enabled.</p>
 <h2>Free Stack Audit on your device</h2><p>The public <a href="/stack-audit.html">Stack Audit</a> runs entirely in your browser. In-progress answers are kept in sessionStorage for that browser session. A lasting save uses localStorage only if you click “Save on this device.” Share links store state in the URL fragment; exact spend is omitted unless you explicitly opt in. Print, PDF, JSON, CSV, and text exports are created locally. AIToolsEssentials does not receive or store Stack Audit answers, tool names, spend, or use cases from that page. Analytics events from the audit, when enabled on the production domain, are coarse only (started, completed, export, CTA) and do not include tool names, spend, or use cases.</p>
 <h2>Payments and memberships</h2><p>Keep, Test, Cut is a separate free weekly email. The instant Stack Audit stays on your device. If you join Paid Premium through Stripe, payment and membership information is handled by Stripe under its own privacy terms. AIToolsEssentials should not receive or store full payment-card details.</p>
@@ -59,4 +79,4 @@ function gtag(){window.dataLayer.push(arguments);}
 <div id="share-row" hidden></div>
   </main>
 <footer class="footer" data-footer="site"><nav class="footer-row" aria-label="Site"><a href="/tools/">Tools</a><a href="/comparisons/">Compare</a><a href="/price-changes/">Price alerts</a><a href="/newsletter/">Newsletter</a><a href="/founders/">For founders</a><a href="/sponsor/" rel="nofollow">Sponsor us</a><a href="/submit-tool.html">Submit a tool</a><a href="/faq.html">FAQ</a><a href="/contact.html">Contact</a></nav><nav class="footer-row footer-row-small" aria-label="About"><a href="/legal/about.html">About</a><a href="/search/">Search</a><a href="/methodology/">How we review</a><a href="/legal/affiliate-disclosure.html">Affiliate disclosure</a><a href="/legal/corrections.html">Corrections</a><a href="mailto:contact@aitoolsessentials.com">Contact</a><a href="/legal/privacy.html">Privacy</a><a href="/legal/terms.html">Terms</a><a href="/embeds/">Embeds</a></nav><p class="footer-colophon">© 2026 AIToolsEssentials. Keep, Test, Cut by AIToolsEssentials, 1090 West Foothill, Claremont, CA 91711. Every email has an unsubscribe link.</p></footer>
-<script src="../js/site.js?v=505d3293d6b1"></script><script src="/js/cookie-consent.js?v=ec8b965cd1f1" defer"></script><script src="../js/analytics.js?v=5251770fe5e5" defer></script><!-- AIT HEADER SEARCH SCRIPTS --><script src="/js/search-core.js?v=de9f1bb298af" defer></script><script src="/js/header-search.js?v=28a752f70fd3" defer></script></body></html>
+<script src="../js/site.js?v=505d3293d6b1"></script><script src="/js/cookie-consent.js?v=d5b92a3c5dca" defer"></script><script src="../js/analytics.js?v=a198189b0ed0" defer></script><!-- AIT HEADER SEARCH SCRIPTS --><script src="/js/search-core.js?v=de9f1bb298af" defer></script><script src="/js/header-search.js?v=28a752f70fd3" defer></script></body></html>

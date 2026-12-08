@@ -6,6 +6,12 @@ that emit a full page do not each paste the tag: cleanup_html.py and the
 last step of daily_content_update.py insert this snippet before </head>.
 A new public page gets it on the next generation pass. admin/, go/, and
 other non-public paths are left alone.
+
+gtag.js is requested on aitoolsessentials.com only. Consent Mode v2 sets
+analytics storage denied for the EEA, UK and Switzerland, and granted
+everywhere else. A stored Accept or Decline updates that choice before
+config. Ad storage and ad personalization stay denied. page_location is
+the origin plus the path, so the query string and fragment are not sent.
 """
 from __future__ import annotations
 
@@ -14,25 +20,58 @@ from pathlib import Path
 
 MEASUREMENT_ID = "G-BZS7L3VVQE"
 GTAG_SRC = f"https://www.googletagmanager.com/gtag/js?id={MEASUREMENT_ID}"
+CONSENT_KEY = "aitoolsessentials.cookie_consent.v1"
 
-# The measurement id and gtag('config') sit in <head>. gtag.js is requested
-# only after the visitor accepts cookies, and only on the production host.
-# A stored decline leaves the request unsent on this visit and the next.
+# EEA (EU plus Iceland, Liechtenstein, Norway), the UK, and Switzerland.
+# Google Consent Mode regions use ISO 3166-1 alpha-2, so the UK is GB.
+CONSENT_REGIONS = (
+    "AT", "BE", "BG", "HR", "CY", "CZ", "DK", "EE", "FI", "FR", "DE", "GR",
+    "HU", "IS", "IE", "IT", "LV", "LI", "LT", "LU", "MT", "NL", "NO", "PL",
+    "PT", "RO", "SK", "SI", "ES", "SE", "GB", "CH",
+)
+
+
+def _region_js() -> str:
+    return "[" + ",".join(f"'{code}'" for code in CONSENT_REGIONS) + "]"
+
+
+# Consent defaults run before gtag.js is requested and before config.
+# The region command is first: Google uses the first default whose region
+# matches, then the command with no region for everyone else.
 GA_HEAD_SNIPPET = f"""<!-- Google tag (gtag.js) -->
 <script>
 window.dataLayer = window.dataLayer || [];
 function gtag(){{window.dataLayer.push(arguments);}}
 (function () {{
-  var KEY = 'aitoolsessentials.cookie_consent.v1';
+  var KEY = '{CONSENT_KEY}';
   var SRC = '{GTAG_SRC}';
-  function allowed() {{
-    try {{ return localStorage.getItem(KEY) === 'accepted'; }}
-    catch (e) {{ return false; }}
+  gtag('consent', 'default', {{
+    analytics_storage: 'denied',
+    ad_storage: 'denied',
+    ad_user_data: 'denied',
+    ad_personalization: 'denied',
+    region: {_region_js()}
+  }});
+  gtag('consent', 'default', {{
+    analytics_storage: 'granted',
+    ad_storage: 'denied',
+    ad_user_data: 'denied',
+    ad_personalization: 'denied'
+  }});
+  function stored() {{
+    try {{ return localStorage.getItem(KEY); }}
+    catch (e) {{ return null; }}
   }}
-  window._aitools_ga_allowed = allowed;
+  function applyStored() {{
+    if (window._aitools_ga_consent_applied) return;
+    window._aitools_ga_consent_applied = true;
+    var choice = stored();
+    if (choice === 'accepted') gtag('consent', 'update', {{ analytics_storage: 'granted' }});
+    else if (choice === 'declined') gtag('consent', 'update', {{ analytics_storage: 'denied' }});
+  }}
   function start() {{
     if (window._aitools_ga_started) return;
-    if (!allowed()) return;
+    applyStored();
     var host = location.hostname.replace(/^www\\./, '');
     if (host !== 'aitoolsessentials.com') return;
     window._aitools_ga_started = true;
@@ -42,6 +81,7 @@ function gtag(){{window.dataLayer.push(arguments);}}
     document.head.appendChild(s);
     gtag('js', new Date());
     gtag('config', '{MEASUREMENT_ID}', {{
+      page_location: location.origin + location.pathname,
       allow_google_signals: false,
       allow_ad_personalization_signals: false
     }});
@@ -66,22 +106,18 @@ _GA_BLOCK = re.compile(
 
 
 def has_ga_tag(html: str) -> bool:
-    return (
-        "_aitools_ga_start" in html
-        and GTAG_SRC in html
-        and f"gtag('config', '{MEASUREMENT_ID}'" in html
-        and _LIVE_LOADER not in html
-    )
+    snippet = GA_HEAD_SNIPPET.strip("\n")
+    return snippet in html and _LIVE_LOADER not in html
 
 
 def ensure_ga_tag(html: str) -> str:
-    """Insert the consent-gated GA4 snippet. Replaces the ungated loader."""
+    """Insert the Consent Mode snippet. Replaces an older gated loader."""
     snippet = GA_HEAD_SNIPPET.strip("\n")
-    if "_aitools_ga_start" in html and _LIVE_LOADER not in html and MEASUREMENT_ID in html:
+    if snippet in html and _LIVE_LOADER not in html:
         return html
     updated, count = _GA_BLOCK.subn(snippet + "\n", html, count=1)
     if count:
-        return updated
+        return updated.replace(_LIVE_LOADER, "")
     match = _HEAD_CLOSE.search(html)
     if match:
         return html[: match.start()] + snippet + "\n" + html[match.start() :]

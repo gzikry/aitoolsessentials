@@ -537,7 +537,7 @@
 
   function track(name) {
     try {
-      if (typeof gtag === "function" && window._aitools_ga_allowed && window._aitools_ga_allowed()) {
+      if (typeof gtag === "function") {
         gtag("event", "stack_audit_" + name);
       }
     } catch (err) {}

@@ -22,14 +22,33 @@ function gtag(){window.dataLayer.push(arguments);}
 (function () {
   var KEY = 'aitoolsessentials.cookie_consent.v1';
   var SRC = 'https://www.googletagmanager.com/gtag/js?id=G-BZS7L3VVQE';
-  function allowed() {
-    try { return localStorage.getItem(KEY) === 'accepted'; }
-    catch (e) { return false; }
+  gtag('consent', 'default', {
+    analytics_storage: 'denied',
+    ad_storage: 'denied',
+    ad_user_data: 'denied',
+    ad_personalization: 'denied',
+    region: ['AT','BE','BG','HR','CY','CZ','DK','EE','FI','FR','DE','GR','HU','IS','IE','IT','LV','LI','LT','LU','MT','NL','NO','PL','PT','RO','SK','SI','ES','SE','GB','CH']
+  });
+  gtag('consent', 'default', {
+    analytics_storage: 'granted',
+    ad_storage: 'denied',
+    ad_user_data: 'denied',
+    ad_personalization: 'denied'
+  });
+  function stored() {
+    try { return localStorage.getItem(KEY); }
+    catch (e) { return null; }
   }
-  window._aitools_ga_allowed = allowed;
+  function applyStored() {
+    if (window._aitools_ga_consent_applied) return;
+    window._aitools_ga_consent_applied = true;
+    var choice = stored();
+    if (choice === 'accepted') gtag('consent', 'update', { analytics_storage: 'granted' });
+    else if (choice === 'declined') gtag('consent', 'update', { analytics_storage: 'denied' });
+  }
   function start() {
     if (window._aitools_ga_started) return;
-    if (!allowed()) return;
+    applyStored();
     var host = location.hostname.replace(/^www\./, '');
     if (host !== 'aitoolsessentials.com') return;
     window._aitools_ga_started = true;
@@ -39,6 +58,7 @@ function gtag(){window.dataLayer.push(arguments);}
     document.head.appendChild(s);
     gtag('js', new Date());
     gtag('config', 'G-BZS7L3VVQE', {
+      page_location: location.origin + location.pathname,
       allow_google_signals: false,
       allow_ad_personalization_signals: false
     });
@@ -62,5 +82,5 @@ function gtag(){window.dataLayer.push(arguments);}
 </div><!-- AIT COMPARISON EVIDENCE START --><section class="comparison-evidence"><h2>Evidence status</h2><div class="decision-grid"><div><strong>Perplexity</strong><p>Official support lists Standard/Free, individual Pro, individual Max, Enterprise Pro, and Enterprise Max. Max includes everything in Pro plus the highest access to advanced models, Comet Max Assistant, Create files and apps, and Brain. The reviewed public consumer-plan pages did not expose current Pro or Max dollar prices. An official organization-onboarding article lists Enterprise Pro at $40/seat monthly or $400/seat annually.</p><span>Last checked 2026-12-01</span><div class="official-source-links"><a href="https://www.perplexity.ai/help-center/en/articles/11187416-which-perplexity-subscription-plan-is-right-for-you" target="_blank" rel="external noopener">Pricing ↗</a><a href="https://perplexity.ai/help-center/en" target="_blank" rel="external noopener">Docs ↗</a><a href="https://perplexity.ai/help-center/en/articles/11564572-data-collection-at-perplexity" target="_blank" rel="external noopener">Privacy ↗</a><a href="https://www.perplexity.ai/hub/legal/terms-of-service" target="_blank" rel="external noopener">Rights ↗</a></div></div><div><strong>You.com</strong><p>Checked 2026-12-01 at you.com/pricing: the public page now sells API access only and no longer lists chat-subscription prices - there is a free MCP tier (100 Web Search API queries/day, no API key) and pay-as-you-go API rates: Web Search US$5/1,000 calls, Answer US$5/1,000 calls, Extract US$0.90/1,000 URLs plus US$0.50/1,000 PDF pages on the default Standard parse, Research US$12 (Lite), US$50 (Standard), US$100 (Deep), US$450 (Exhaustive) and US$1,200 (Frontier) per 1,000 calls, Finance Research US$110 (Deep) and US$500 (Exhaustive) per 1,000 calls, and an Inference Router priced by model. Enterprise is custom. The previously recorded Contents US$1/1,000 pages line no longer appears and is superseded by the Extract API rates.</p><span>Last checked 2026-12-01</span><div class="official-source-links"><a href="https://you.com/pricing" target="_blank" rel="external noopener">Pricing ↗</a><a href="https://home.you.com/support" target="_blank" rel="external noopener">Docs ↗</a><a href="https://you.com/privacy" target="_blank" rel="external noopener">Privacy ↗</a><a href="https://you.com/terms" target="_blank" rel="external noopener">Rights ↗</a></div></div></div></section><!-- AIT COMPARISON EVIDENCE END --><h2>How to decide</h2><p>Match each platform to your actual workflow constraints: editor preference and model access for coding tools; task-based versus credit-based versus execution-based pricing, self-hosting needs, and technical depth for automation. Run one real workflow in each finalist before paying.</p><h2>Quick recommendation</h2><p>Use the trial checklist on each review page and the free scorecard to record time-to-result, corrections needed, and monthly cost at your expected volume before committing to a plan.</p><!-- AIT FOUNDER DESK START --><p class="founder-desk">Building an AI tool? <a href="/founders/">Get it reviewed</a>.</p><!-- AIT FOUNDER DESK END --><p><a class="button button-blue" href="../tools/perplexity/">Read Perplexity review</a> <a class="button button-blue" href="../tools/you-com/">Read You.com review</a> <a class="button button-dark" href="../downloads/ai-tool-evaluation-scorecard.html">Open scorecard</a></p></div></section>
 </main><div id="share-row" hidden></div>
   <footer class="footer" data-footer="site"><nav class="footer-row" aria-label="Site"><a href="/tools/">Tools</a><a href="/comparisons/">Compare</a><a href="/price-changes/">Price alerts</a><a href="/newsletter/">Newsletter</a><a href="/founders/">For founders</a><a href="/sponsor/" rel="nofollow">Sponsor us</a><a href="/submit-tool.html">Submit a tool</a><a href="/faq.html">FAQ</a><a href="/contact.html">Contact</a></nav><nav class="footer-row footer-row-small" aria-label="About"><a href="/legal/about.html">About</a><a href="/search/">Search</a><a href="/methodology/">How we review</a><a href="/legal/affiliate-disclosure.html">Affiliate disclosure</a><a href="/legal/corrections.html">Corrections</a><a href="mailto:contact@aitoolsessentials.com">Contact</a><a href="/legal/privacy.html">Privacy</a><a href="/legal/terms.html">Terms</a><a href="/embeds/">Embeds</a></nav><p class="footer-colophon">© 2026 AIToolsEssentials. Keep, Test, Cut by AIToolsEssentials, 1090 West Foothill, Claremont, CA 91711. Every email has an unsubscribe link.</p></footer><script src="../js/site.js?v=505d3293d6b1" defer></script>
-<script src="../js/analytics.js?v=5251770fe5e5" defer></script><script src="../js/cookie-consent.js?v=ec8b965cd1f1" defer></script>
+<script src="../js/analytics.js?v=a198189b0ed0" defer></script><script src="../js/cookie-consent.js?v=d5b92a3c5dca" defer></script>
 <!-- AIT HEADER SEARCH SCRIPTS --><script src="/js/search-core.js?v=de9f1bb298af" defer></script><script src="/js/header-search.js?v=28a752f70fd3" defer></script></body></html>
