@@ -1249,21 +1249,37 @@ def main():
         if "hasAttribute('data-outbound')" not in analytics_text:
             errors.append('js/analytics.js must exclude data-outbound affiliate links from goals')
 
-    # Every public page must load the analytics loader. Pages that skip it are live and
-    # sitemap-listed but invisible in traffic reports, which corrupts every editorial
-    # decision made from those numbers. admin/ paste packs and go/ redirect stubs are not
-    # public pages.
+    # Every public page loads the Google tag and the on-site click helper.
+    # admin/ and go/ must not. The dead Plausible script must not come back.
+    from analytics_tag import MEASUREMENT_ID, has_ga_tag
+    analytics_src = (ROOT / 'js' / 'analytics.js').read_text()
+    if 'plausible.io/js/script.js' in analytics_src:
+        errors.append('js/analytics.js still loads the dead Plausible script')
     untracked_pages = []
+    plausible_pages = []
+    private_tagged = []
     for page in ROOT.rglob('*.html'):
-        parts = page.relative_to(ROOT).parts
-        if 'admin' in parts or 'go' in parts or is_working_rel(page.relative_to(ROOT)):
-            continue
+        rel = page.relative_to(ROOT)
+        parts = rel.parts
         text = page.read_text()
-        if 'js/analytics.js' not in text and 'plausible.io/js/script.js' not in text:
-            untracked_pages.append(str(page.relative_to(ROOT)))
+        if parts and parts[0] in {'admin', 'go'}:
+            if MEASUREMENT_ID in text or 'googletagmanager.com/gtag/js' in text:
+                private_tagged.append(str(rel))
+            continue
+        if is_working_rel(rel):
+            continue
+        if not has_ga_tag(text) or 'js/analytics.js' not in text:
+            untracked_pages.append(str(rel))
+        if 'plausible.io/js/script.js' in text:
+            plausible_pages.append(str(rel))
     if untracked_pages:
-        errors.append(f'Public pages missing analytics loader: {sorted(untracked_pages)[:10]}'
+        errors.append(f'Public pages missing the Google tag: {sorted(untracked_pages)[:10]}'
                       f' ({len(untracked_pages)} total)')
+    if plausible_pages:
+        errors.append(f'Public pages still load Plausible: {sorted(plausible_pages)[:10]}'
+                      f' ({len(plausible_pages)} total)')
+    if private_tagged:
+        errors.append(f'Private pages must not load Google Analytics: {sorted(private_tagged)[:10]}')
 
     sitemap = ROOT/'sitemap.xml'
     if sitemap.exists():

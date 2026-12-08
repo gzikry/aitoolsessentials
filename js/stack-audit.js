@@ -537,7 +537,7 @@
 
   function track(name) {
     try {
-      if (typeof plausible === "function") plausible("stack_audit_" + name);
+      if (typeof gtag === "function") gtag("event", "stack_audit_" + name);
     } catch (err) {}
   }
   function markStarted() {

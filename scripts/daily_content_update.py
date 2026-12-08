@@ -666,6 +666,9 @@ print('Revenue surfaces:', _revenue_surfaces(root))
 # viral.js can change during generation; its earlier stamped links then go stale.
 print(f'Stamped final asset hashes on {_stamp_after_policy(root)} pages')
 
+from analytics_tag import apply_public as _apply_ga_tag
+print(f'Google tag on {_apply_ga_tag(root)} public pages')
+
 from generate_search_index import main as _build_search_index  # noqa: E402
 if _build_search_index() != 0:
     raise RuntimeError('Search index build failed (a catalog tool has no index entry)')
