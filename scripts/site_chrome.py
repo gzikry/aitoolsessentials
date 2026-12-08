@@ -73,7 +73,9 @@ CANONICAL_FOOTER = (
     '<a href="/newsletter/">Newsletter</a>'
     '<a href="/founders/">For founders</a>'
     '<a href="/sponsor/" rel="nofollow">Sponsor us</a>'
-    '<a href="/submit/">Submit a tool</a>'
+    '<a href="/submit-tool.html">Submit a tool</a>'
+    '<a href="/faq.html">FAQ</a>'
+    '<a href="/contact.html">Contact</a>'
     "</nav>"
     '<nav class="footer-row footer-row-small" aria-label="About">'
     '<a href="/legal/about.html">About</a>'

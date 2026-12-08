@@ -214,7 +214,9 @@ def build(root: Path) -> list[dict]:
             continue
 
         page = path.read_text(errors="ignore")
-        if 'name="robots" content="noindex' in page:
+        # Redirect stubs are not results. noindex,follow pages stay searchable;
+        # the hubs omit them, search is how a reader still opens them.
+        if 'http-equiv="refresh"' in page:
             continue
         title = _title(page)
         if not title:

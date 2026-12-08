@@ -132,6 +132,12 @@ def intentional_orphan_reason(url: str, html: str) -> str | None:
     # from the rest of the site. /checkout/complete/ stays the Premium return.
     if url in {"/sponsor/thanks/", "/services/audit-thanks/"} and 'name="robots" content="noindex' in html:
         return "post-payment receipt"
+    # Hubs only list the index allowlist. Everything else is noindex,follow and
+    # stays reachable from search and from tool pages, not from the hub grids.
+    from index_allowlist import allowlist_paths
+    root = Path(__file__).resolve().parents[1]
+    if url not in allowlist_paths(root):
+        return "outside the index allowlist"
     return None
 
 

@@ -85,6 +85,12 @@ def stale_figure(d: dict, f: dict) -> str | None:
     m = re.search(r"of the (\d{2,3}) AI tools", d["body"], re.I)
     if m and int(m.group(1)) != f["n_tools"]:
         return f"quotes {m.group(1)} tools, dataset holds {f['n_tools']}"
+    # Also cover the common "58 of 142 tracked AI tools" phrasing. The former
+    # guard only recognised "of the 142 AI tools" and silently passed this form.
+    m = re.search(r"(\d{1,3}) of (\d{2,3}) tracked AI tools", d["body"], re.I)
+    if m and (int(m.group(1)) != f["n_paid"] or int(m.group(2)) != f["n_tools"]):
+        return (f"quotes {m.group(1)} of {m.group(2)} tools, dataset holds "
+                f"{f['n_paid']} of {f['n_tools']}")
     m = re.search(r"median[^$]{0,40}\$(\d+(?:\.\d+)?)", d["body"], re.I)
     if m and f["median"] is not None and abs(float(m.group(1)) - f["median"]) > 0.005:
         return f"quotes median ${m.group(1)}, dataset yields ${f['median']:.2f}"

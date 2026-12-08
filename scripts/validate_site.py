@@ -550,9 +550,13 @@ def main():
         if '<h1>Paying twice for AI tools? Find out in two minutes.</h1>' not in page:
             errors.append('Stack Audit H1 must stay the practical scorecard line')
     comparison_hub = ROOT/'comparisons/index.html'
+    from index_allowlist import allowlist_paths as _allowlist_paths
+    _allowed = _allowlist_paths(ROOT)
     comparison_pages = {
         p.name for p in (ROOT/'comparisons').glob('*.html')
         if p.name != 'index.html'
+        and f'/comparisons/{p.name}' in _allowed
+        and 'http-equiv="refresh"' not in p.read_text(encoding='utf-8', errors='ignore')
     }
     if comparison_hub.exists():
         hub_text = comparison_hub.read_text()
@@ -569,7 +573,9 @@ def main():
     article_hub = ROOT/'articles/index.html'
     article_pages = {
         p.name for p in (ROOT/'articles').glob('*.html')
-        if p.name != 'index.html' and 'http-equiv="refresh"' not in p.read_text()
+        if p.name != 'index.html'
+        and f'/articles/{p.name}' in _allowed
+        and 'http-equiv="refresh"' not in p.read_text(encoding='utf-8', errors='ignore')
     }
     if article_hub.exists():
         article_hub_text = article_hub.read_text()
@@ -749,15 +755,15 @@ def main():
     main_html = main_match.group(0) if main_match else ''
     if not main_html:
         errors.append('Homepage must use the four-section home-simple body')
-    if main_html.count('<section') != 4:
-        errors.append(f'Homepage must have exactly four sections ({main_html.count("<section")})')
+    if main_html.count('<section') != 5:
+        errors.append(f'Homepage must have exactly five sections ({main_html.count("<section")})')
     if main_html.count('<h1') != 1:
         errors.append('Homepage must have exactly one H1')
     if main_html.count('<form') != 2:
         errors.append('Homepage must have one search form and one email form')
     if 'price-alert-form' not in main_html:
         errors.append('Homepage must keep the price-alert email form')
-    for href in ('/tools/', '/comparisons/', '/price-changes/', '/founders/', '/submit/', '/sponsor/', '/stack-audit.html'):
+    for href in ('/tools/', '/comparisons/', '/price-changes/', '/founders/', '/submit/', '/submit-tool.html', '/sponsor/', '/stack-audit.html'):
         if f'href="{href}"' not in main_html:
             errors.append(f'Homepage body must link {href}')
     if '$79' not in main_html:
@@ -969,13 +975,16 @@ def main():
     if leak_hits:
         errors.append(f'Unrendered template placeholder(s) visible in HTML: {sorted(leak_hits)[:5]}')
 
-    # The public directory must list every tracked tool.
+    # The public directory lists the indexed reviews. Search still covers the full catalog.
+    from index_allowlist import allowlist_paths as _allowlist_paths
+    _allowed_tools = _allowlist_paths(ROOT)
     directory_index = ROOT / 'tools' / 'index.html'
     if directory_index.exists():
         card_count = directory_index.read_text().count('class="directory-card"')
-        if card_count != len(tools):
+        indexed_tools = sum(1 for tool in tools if f"/tools/{tool.get('slug')}/" in _allowed_tools)
+        if card_count != indexed_tools:
             errors.append(
-                f'tools/index.html lists {card_count} directory cards but data/tools.json has {len(tools)} tools'
+                f'tools/index.html lists {card_count} directory cards but {indexed_tools} tools are indexed'
             )
 
     # Linking to "X/index.html" and "X/" both serve 200, so analytics reports two

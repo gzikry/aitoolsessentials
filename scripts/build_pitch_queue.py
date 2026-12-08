@@ -1123,11 +1123,9 @@ def render(queue: list[dict], ledger: dict) -> str:
                               + re.escape(slug) + r"(?![a-z0-9\-])", _newest_txt))
 
     late_send = [q for q in live if q.get("page_live") and _has_real_draft(q["url"])]
-    # A to-do list ranks by what to do first, not by relevance band: on 2026-11-10 this sort put the
-    # only fresh sendable row (0d, low-medium) last, behind two 13/14-day late sends with a higher
-    # band. Sendable first, then age.
-    late_send.sort(key=lambda q: (0 if _sendable(q) else 1,
-                                  q["days_old"] if q["days_old"] is not None else 999))
+    # Keep sendable rows above late sends; within each group use the same
+    # feed-membership, relevance, page-age order as the actionable queue.
+    late_send.sort(key=lambda q: (0 if _sendable(q) else 1, *key(q)))
     if late_send:
         _n_late = sum(1 for q in late_send if (q.get("days_old") or 0) > STALE_DAYS)
         _n_fresh = len(late_send) - _n_late

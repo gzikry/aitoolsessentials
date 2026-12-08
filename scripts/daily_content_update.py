@@ -646,16 +646,30 @@ print('Homepage body:', _generate_homepage(root))
 from plain_copy import apply as _plain_copy
 print('Plain copy:', _plain_copy(root))
 
+# Generators stamp today's date into "Updated" lines and dateModified even when
+# the review text did not change. Put those bytes back, then write lastmod from
+# the content-date store and tell IndexNow only about allowlisted URLs that moved.
+from sync_index_allowlist import sync as _sync_index_allowlist
+print('Index allowlist sync:', _sync_index_allowlist(root))
+from apply_index_policy import apply as _apply_index_policy
+print('Index policy:', _apply_index_policy(root))
+from asset_rev import stamp_tree as _stamp_after_policy
+print(f'Stamped content hashes after index policy on {_stamp_after_policy(root)} pages')
+
+from freshness import ping_changed_allowlist, read_sitemap_before_refresh, stabilize_freshness, sync_lastmod_store
+_sitemap_before = read_sitemap_before_refresh(root)
+print(f'Restored freshness stamps on {stabilize_freshness(root)} files')
+
+from revenue_surfaces import apply as _revenue_surfaces
+print('Revenue surfaces:', _revenue_surfaces(root))
+# Last page/asset pass must happen after all page-writing generators. In particular,
+# viral.js can change during generation; its earlier stamped links then go stale.
+print(f'Stamped final asset hashes on {_stamp_after_policy(root)} pages')
+
 from generate_search_index import main as _build_search_index  # noqa: E402
 if _build_search_index() != 0:
     raise RuntimeError('Search index build failed (a catalog tool has no index entry)')
 
-# Generators stamp today's date into "Updated" lines and dateModified even when
-# the review text did not change. Put those bytes back, then write lastmod from
-# the content-date store and tell IndexNow only about allowlisted URLs that moved.
-from freshness import ping_changed_allowlist, read_sitemap_before_refresh, stabilize_freshness, sync_lastmod_store
-_sitemap_before = read_sitemap_before_refresh(root)
-print(f'Restored freshness stamps on {stabilize_freshness(root)} files')
 sync_lastmod_store(root)
 _sitemap_urls_final = refresh_sitemap(root)
 print(f'Sitemap lastmod from content dates: {len(_sitemap_urls_final)} URLs')

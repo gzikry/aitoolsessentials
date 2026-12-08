@@ -1,0 +1,23 @@
+{
+  "new_rows": {
+    "healthtech-and-medtech-innovators-feature-personal-stories": {
+      "who": "Anna Sizova / PITCH TO ANNA (publication not stated)",
+      "category": "Podcast/feature / HealthTech founder stories",
+      "contact": "PM the author on the original platform; Sourcee publishes no direct post, handle or address.",
+      "relevance": "low",
+      "notes": "A podcast/feature invitation for healthtech founders and AI people to tell a personal story, not a request for data or comment. The only AI token in the body is the word 'AI' inside a list of desired guests; no pricing question and no route.",
+      "template": "No pitch: no healthtech founder story or first-person testimony."
+    }
+  },
+  "not_requests": [],
+  "new_this_run": [
+    "One AI-body request page in the 11-slug window (healthtech-and-medtech-innovators-feature-personal-stories); the window itself carried zero AI-token and zero AI+spend slugs. Six other feed-visible AI requests are carried rows already in tracking, all previously judged low."
+  ],
+  "why_not_drafted": [
+    "The window's only AI-body page is a podcast invitation with no route and no economics ask. No carried live row with relevance above low has a resolved route inside the 10-day line; the two routable late sends (Telegraph Money 12d, Personnel Today 13d) are re-drafted from today's figures rather than replaced."
+  ],
+  "extra_actions": [
+    "Mailbox sweep 2026-12-06: jansuski.com positive control returned its two known messages (uids 368, 369, both in [Gmail]/Trash), every other recipient domain 0 across 4 folders - real zero, no reply to any sent pitch since 2026-10-11.",
+    "Platform check: Sourcee 200; AI feed 200 (50 slugs, 7 in today's window); HARO/Connectively landing pages 200 marketing shells with the query list still behind the email wall; Source of Sources 404 at /requests; Qwoted 404 at the app; Medialyst MCP 401; MentionMatch 200 account-gated; ResponseSource 200 paywalled."
+  ]
+}

@@ -167,6 +167,9 @@ def refresh(o: dict, verified: dict, feed: set[str], today: str) -> dict:
     # once, the older one wrong. Only the poster's own stated cutoff survives the strip.
     prefix = re.sub(r"Page fetched today:.*?= \d+ days?\.", "", prefix)
     prefix = re.sub(r"PAGE-VERIFIED 20\d{2}-\d{2}-\d{2}:.*$", "", prefix)
+    # A dead row's prior verdict sits before RE-VERIFIED; without removing it, each
+    # subsequent run prepends another "DEAD ON THE PLATFORM" to the deadline.
+    prefix = re.sub(r"(?:DEAD ON THE PLATFORM\s*[—-]\s*)+$", "", prefix)
     prefix = " ".join(prefix.split()).strip() or "No cutoff stated."
     # A dead row's deadline field used to assert "HTTP 200, live=True" as typed text, whatever the
     # probe returned: on 2026-11-14 the mistral row had been `_page_live: False` in three consecutive
@@ -418,6 +421,11 @@ def main() -> None:
     for s in candidates:
         if s in existing:
             continue
+        # A keyword hit is not necessarily a sourcing request. Exclude explicitly reviewed
+        # opinion posts rather than manufacturing an opportunity from a non-request.
+        if s in (notes.get("not_requests") or []):
+            print(f"  - {s}: reviewed; not a journalist sourcing request")
+            continue
         _rec = verified.get(s) or {}
         if _rec.get("live") is False:
             # Measured dead before it was ever tracked. On 2026-11-05 Sourcee began serving 404 for
@@ -445,7 +453,8 @@ def main() -> None:
             "url": SITE + s, "slug": s, "query_text": core(s)[:900],
             "journalist_publication": spec.get("who") or "Not named on the page.",
             "category": spec.get("category") or "AI / Unclassified",
-            "deadline": _dl(s),
+            "deadline": (spec.get("deadline", "").strip() + " " +
+                         (_dl(s).replace("No cutoff stated. ", "", 1) if spec.get("deadline") else _dl(s))).strip(),
             "contact_method": (spec.get("contact") or "") + " " + contact_evidence(s),
             "relevance": spec.get("relevance") or "low",
             "relevance_notes": spec.get("notes") or "",

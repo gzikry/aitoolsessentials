@@ -158,11 +158,15 @@ def generate_review_page(root: Path, tool: dict, tools: list, today: str) -> Non
     if articles_dir.exists():
         name_key = name.lower().replace(' ', '-')
         from consolidate_duplicates import PAIRS, is_redirect_stub
+        from apply_index_policy import consolidation_rows
         losers = {loser: winner for loser, winner, _title in PAIRS}
+        sources = {rel for rel, _target in consolidation_rows(root)}
         seen_hrefs = set()
         for a in sorted(articles_dir.glob('*.html')):
             a_html = a.read_text()
             rel = f'articles/{a.name}'
+            if rel in sources:
+                continue
             if rel not in losers and is_redirect_stub(a_html):
                 continue
             if f'/tools/{slug}/' not in a_html and f'/{slug}' not in a_html and rel not in losers:

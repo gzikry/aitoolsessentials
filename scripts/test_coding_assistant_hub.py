@@ -232,8 +232,10 @@ def main() -> None:
             except json.JSONDecodeError as exc:
                 errors.append(f"hub JSON-LD {exc}")
     sitemap = (REPO / "sitemap.xml").read_text(encoding="utf-8")
-    if "https://aitoolsessentials.com/compare/ai-coding-assistants/" not in sitemap:
-        errors.append("sitemap missing the coding-assistant hub")
+    if "https://aitoolsessentials.com/compare/ai-coding-assistants/" in sitemap:
+        errors.append("sitemap still lists the noindex coding-assistant calculator")
+    if 'name="robots" content="noindex' not in page:
+        errors.append("coding-assistant calculator should be noindex")
     comparisons = (REPO / "comparisons" / "index.html").read_text(encoding="utf-8")
     if 'href="/compare/ai-coding-assistants/"' not in comparisons:
         errors.append("comparison hub missing the calculator")

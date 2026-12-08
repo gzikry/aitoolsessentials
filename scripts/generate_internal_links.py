@@ -231,9 +231,12 @@ def apply(root: Path) -> str:
 
     articles_dir = root / "articles"
     article_pages = []
+    from apply_index_policy import consolidation_rows
+    consolidate_to = {rel: target for rel, target in consolidation_rows(root)}
     for path in sorted(articles_dir.glob("*.html")):
         page_html = path.read_text(encoding="utf-8", errors="ignore")
-        if path.name == "index.html" or is_redirect_stub(page_html):
+        rel = path.relative_to(root).as_posix()
+        if path.name == "index.html" or is_redirect_stub(page_html) or rel in consolidate_to:
             continue
         counts = _article_slugs(path.stem, page_html, by_slug)
         article_pages.append((path, page_html, counts))
@@ -251,6 +254,10 @@ def apply(root: Path) -> str:
         strong = [row for row in scored if row[0] >= floor] or scored
         for _shared, _name, _other, other_html in sorted(strong, key=lambda item: (-item[0], item[1]))[:4]:
             links.append((f"/articles/{_name}", _title(other_html, _name.replace("-", " ").removesuffix(".html"))))
+        links = [
+            (("/" + consolidate_to[href.lstrip("/")]) if href.lstrip("/") in consolidate_to else href, label)
+            for href, label in links
+        ]
         if counts:
             primary = counts.most_common(1)[0][0]
             tool = by_slug[primary]

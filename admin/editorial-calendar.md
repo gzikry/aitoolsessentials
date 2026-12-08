@@ -129,3 +129,8 @@ Still open (unchanged): Month 2 (Oct) Premium member drop — Cursor vs Copilot 
 21. Handing off an AI-assisted client deliverable ✅ shipped 2026-11-27 (workflow, articles/ai-client-deliverable-handoff-workflow.html; added to Learn hub)
 22. Can you trust AI-generated citations? ✅ shipped 2026-11-27 (question-intent, articles/can-you-trust-ai-citations.html; added to Learn hub)
 Next up: an audience guide, then another workflow piece. Month 2 Premium Cursor vs Copilot hands-on results remain gated on the logged test protocol.
+
+## Backlog: batch 9 (2026-12-04)
+23. Best AI tools for operations managers — drafted 2026-12-04; not published (articles/best-ai-tools-for-operations-managers.html)
+24. Turning AI meeting notes into a decision and action register — drafted 2026-12-04; not published (articles/ai-meeting-decision-action-register.html)
+Publishing is blocked because both new URLs must be added to data/index_allowlist.json for the generated Guides hub, indexability policy, and sitemap; this job's content-only scope explicitly prohibits changing data/*.json. The drafts and content-list changes are local and uncommitted. Next up after resolving the scope: publish these two, then a question-intent interleave and another workflow piece. Month 2 Premium Cursor vs Copilot results remain gated on the logged test protocol.

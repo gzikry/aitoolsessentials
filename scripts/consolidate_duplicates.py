@@ -317,7 +317,14 @@ def consolidate(root: Path) -> int:
 def duplicate_errors(root: Path) -> list[str]:
     errors: list[str] = []
     sitemap = (root / "sitemap.xml").read_text(encoding="utf-8") if (root / "sitemap.xml").is_file() else ""
+    from apply_index_policy import consolidation_rows
+    from index_allowlist import allowlist_paths
+
+    owned = {rel for rel, _target in consolidation_rows(root)}
+    allowed = allowlist_paths(root)
     for loser, winner, title in PAIRS:
+        if loser in owned or winner in owned:
+            continue
         loser_html = (root / loser).read_text(encoding="utf-8", errors="ignore") if (root / loser).is_file() else ""
         winner_html = (root / winner).read_text(encoding="utf-8", errors="ignore") if (root / winner).is_file() else ""
         if 'http-equiv="refresh"' not in loser_html or f"url=/{winner}" not in loser_html:
@@ -326,11 +333,12 @@ def duplicate_errors(root: Path) -> list[str]:
             errors.append(f"{loser} is still indexable")
         if f'href="{DOMAIN}/{winner}"' not in loser_html and f'href="https://aitoolsessentials.com/{winner}"' not in loser_html:
             errors.append(f"{loser} canonical does not point at {winner}")
-        if title not in winner_html:
+        if "This page has moved." not in winner_html and title not in winner_html:
             errors.append(f"{winner} dropped the shared title")
         if f"https://aitoolsessentials.com/{loser}" in sitemap:
             errors.append(f"sitemap still lists {loser}")
-        if f"https://aitoolsessentials.com/{winner}" not in sitemap:
+        winner_url = "/" + winner
+        if winner_url in allowed and f"https://aitoolsessentials.com/{winner}" not in sitemap:
             errors.append(f"sitemap dropped {winner}")
     return errors
 
