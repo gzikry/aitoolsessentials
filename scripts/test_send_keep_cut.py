@@ -186,8 +186,34 @@ def main() -> None:
             errors.append(f"w50 subject was {subject!r}")
     if (REPO / "admin" / "newsletter" / "2026-w50.approved").exists():
         errors.append("w50 approval file must not be committed")
+    drafts = sorted((REPO / "admin" / "newsletter").glob("*-draft.html"))
+    if not drafts:
+        errors.append("no newsletter drafts to balance")
+    for path in drafts:
+        depth = _table_depth(path.read_text(encoding="utf-8"))
+        if depth != 0:
+            errors.append(f"{path.name} table tags are unbalanced ({depth:+d})")
     if errors:
         raise SystemExit("\n".join(errors))
+
+
+def _table_depth(html: str) -> int:
+    depth = 0
+    i = 0
+    lower = html.lower()
+    while True:
+        open_at = lower.find("<table", i)
+        close_at = lower.find("</table>", i)
+        if open_at == -1 and close_at == -1:
+            return depth
+        if close_at != -1 and (open_at == -1 or close_at < open_at):
+            depth -= 1
+            if depth < 0:
+                return depth
+            i = close_at + len("</table>")
+            continue
+        depth += 1
+        i = open_at + len("<table")
 
 
 if __name__ == "__main__":
