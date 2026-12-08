@@ -930,6 +930,7 @@ def main():
     if newsletter_hub.exists():
         hub_html = newsletter_hub.read_text()
         for slug, title in (
+            ('2026-w50.html', "Firefly's $9.99 window closed Sunday"),
             ('2026-w49.html', 'Two price cards, one company'),
             ('2026-w48.html', 'Firefly Pro is $9.99 until 6 Dec'),
             ('2026-w47.html', 'Gemini now has a $4.99 plan'),

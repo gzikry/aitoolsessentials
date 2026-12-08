@@ -1,0 +1,49 @@
+KEEP, TEST, CUT · Issue 13 · Tue 8 Dec 2026
+
+Firefly's $9.99 window closed Sunday
+The six-month Pro intro ran out on 6 Dec. If you got in, you bought six cheap months, and the bill has two dates in it.
+
+THIS WEEK'S CALL: ADOBE FIREFLY PRO
+KEEP: Pro, if you locked the $9.99 intro before 6 Dec and make images most weeks.
+TEST FIRST: Standard at $9.99 a month for 2,000 credits, checked 1 Dec, if you're new.
+CUT: Pro at its $19.99 list if you'd use half its 4,000 credits.
+
+Two weeks ago we told you Firefly Pro was $9.99 a month until 6 Dec. That window has closed. On our 1 Dec check, Adobe's US page listed Pro at $19.99 a month for 4,000 generative credits, with $9.99 for the first six months on offer until Sunday. Pro Plus ran the same kind of deal: $19.99 for six months against a $49.99 list.
+
+If you took it, good. You didn't buy a cheap plan, though. You bought a cheap half-year.
+
+THE PRICE MOVES IN MONTH SEVEN, THE PERK ENDS IN MONTH THIRTEEN
+
+The first date is easy. Six months after you joined, Pro goes to $19.99. That's twice what Standard costs, and Standard at $9.99 gets you 2,000 credits, half of Pro's 4,000. So the question next June isn't whether Firefly is good. It's whether you spent more than 2,000 credits in a normal month. If you didn't, drop to Standard the week before the price moves and keep the same app for half the money.
+
+The second date is quieter. Pro's unlimited image generations on select models are for the first year, per the same page. That's the perk that makes Pro feel generous, and it ends on its own schedule, six months after the price has already doubled. Write both dates down now, while you still remember the day you signed up.
+
+If you didn't take it, you didn't miss much. Standard is still $9.99, it isn't a promo, and 2,000 credits a month is plenty to find out whether Firefly earns a spot. Move up only after a month where you ran out.
+
+AN INTRO PRICE ASSUMES YOU WON'T CHECK
+
+Firefly's not alone this week. Synthesia's Starter showed $9 for the first month and $19 after that on 1 Dec, with yearly billing at $14 a month, $168 up front, badged as a Cyber Week saving. The page didn't agree with itself, either. Its annual cards and its FAQ gave totals that don't match, so we didn't print a corrected number.
+
+That's the pattern. The first payment is what's advertised, and the renewal is what you pay for as long as you forget. None of these deals are bad. They just bet you won't look again, and most of the time they win.
+
+So pay monthly through the intro, put the renewal date in your calendar the day you sign up, and judge the tool at the price you'd renew at. If it's still worth it at $19.99, you've lost nothing. If it isn't, you found out for $9.99.
+
+PRICING WATCH
+- Adobe Firefly Pro (https://aitoolsessentials.com/tools/adobe-firefly/) · $19.99/mo list; $9.99 for six months offered until 6 Dec · 1 Dec · Promo ended
+- Mistral Vibe, formerly Le Chat (https://aitoolsessentials.com/tools/mistral-le-chat/) · Pro $14.99/mo; verified students $5.99/mo · 1 Dec · Renamed
+- You.com (https://aitoolsessentials.com/tools/you-com/) · Chat plan prices gone from the public page; Web Search API $5 per 1,000 calls · 1 Dec · Changed
+- Synthesia Starter (https://aitoolsessentials.com/tools/synthesia/) · $9 first month, then $19/mo; $14/mo billed yearly ($168) · 1 Dec · New intro
+- HOL Guard (https://aitoolsessentials.com/tools/hol-guard/) · Local client free; Cloud Solo $4.99/mo ($4.17/mo billed yearly) · 5 Dec · New listing
+Every row is from the vendor's own pricing page on the date shown. The full log is on Pricing Watch (https://aitoolsessentials.com/pricing-watch/).
+
+WORTH A LOOK
+HOL Guard (https://aitoolsessentials.com/tools/hol-guard/) sits between your AI coding agent and your machine. It checks shell commands, file access, package installs and MCP tool calls before they run, then allows them, blocks them or pauses for your approval. The local client is open source, free and needs no account. On our 5 Dec check, Guard Cloud, which adds shared history and team policy, was $4.99 a month for Solo ($4.17 billed yearly), $15 for Pro and $30 a seat for Team. Claude Code, Codex and Cursor are on its support list. We haven't run it ourselves yet. Install the local client, trigger a harmless flagged command, and see whether the prompt shows up before you pay.
+
+ONE THING TO DO THIS WEEK
+Go through your card statement and find every AI charge that's sitting on an intro price: first month, first six months, Black Friday, Cyber Week. Next to each one, write the date it ends and what it renews at. Put those dates in your calendar a week early, with the renewal price in the title, so the reminder tells you what's at stake. Then run the free Stack Audit (https://aitoolsessentials.com/stack-audit.html). It stays in your browser, needs no login, and shows which seats overlap before they renew.
+
+Got a question about a tool on your card? Write to aitoolsessentials@gmail.com.
+— AIToolsEssentials
+
+You’re getting this because you subscribed to Keep, Test, Cut at aitoolsessentials.com. Past issues: https://aitoolsessentials.com/newsletter/  Get it free: https://aitoolsessentials.com/subscribe/
+AIToolsEssentials, 1090 West Foothill, Claremont, CA 91711 · Unsubscribe: {{{RESEND_UNSUBSCRIBE_URL}}}
