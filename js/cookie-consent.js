@@ -13,7 +13,7 @@
     banner.setAttribute('role', 'dialog');
     banner.setAttribute('aria-label', 'Cookie consent');
     banner.innerHTML = '<div class="cookie-box">' +
-      '<span class="cookie-text">Google Analytics runs by default to count visits. Visitors in the EEA, UK and Switzerland are asked first. Decline turns it off. No advertising cookies. ' +
+      '<span class="cookie-text">Google Analytics runs by default to count visits. Visitors in the EEA, UK and Switzerland are asked first. Decline turns analytics cookies off. A cookieless visit count can still be sent. No advertising cookies. ' +
       '<a href="/legal/privacy.html">Privacy policy</a></span>' +
       '<div class="cookie-actions">' +
       '<button class="button button-blue" id="cookie-accept">Accept</button> ' +

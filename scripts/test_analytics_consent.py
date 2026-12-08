@@ -121,7 +121,8 @@ def main() -> None:
     for sentence in (
         "Google Analytics runs by default to count visits.",
         "Visitors in the EEA, UK and Switzerland are asked first.",
-        "Decline turns it off.",
+        "Decline turns analytics cookies off.",
+        "A cookieless visit count can still be sent.",
         "id=\"cookie-accept\"",
         "id=\"cookie-decline\"",
         "gtag('consent', 'update', { analytics_storage: 'granted' })",
@@ -129,7 +130,7 @@ def main() -> None:
     ):
         if sentence not in banner:
             errors.append(f"cookie banner missing {sentence!r}")
-    if "only if you accept" in banner or "George" in banner:
+    if "only if you accept" in banner or "Decline turns it off" in banner or "George" in banner:
         errors.append("cookie banner is stale or names George")
 
     privacy = (ROOT / "legal" / "privacy.html").read_text(encoding="utf-8")
@@ -137,14 +138,15 @@ def main() -> None:
         "Effective 2026-12-08",
         "Google Analytics runs by default to count visits",
         "Visitors in the EEA, UK and Switzerland are asked first",
-        "Decline turns it off",
+        "Decline turns analytics cookies off",
+        "cookieless visit count",
         "omits the query string and the fragment",
         "Ad personalization stays off",
         "Consent mode governs the cookies",
     ):
         if sentence not in privacy:
             errors.append(f"privacy page missing {sentence!r}")
-    if "only after you choose Accept" in privacy or "George" in privacy:
+    if "only after you choose Accept" in privacy or "Decline turns it off" in privacy or "George" in privacy:
         errors.append("privacy page still describes the old gate or names George")
 
     analytics = (ROOT / "js" / "analytics.js").read_text(encoding="utf-8")
