@@ -123,7 +123,7 @@ def main() -> None:
         errors.append("traps page invented a rollover rule")
 
     archive_html = archive.read_text(encoding="utf-8")
-    for slug in ("2026-w49.html", "2026-w48.html", "2026-w47.html", "2026-w45.html", "2026-w44.html", "2026-w43.html", "2026-w42.html", "2026-w38.html", "2026-w35.html"):
+    for slug in ("2026-w50.html", "2026-w49.html", "2026-w48.html", "2026-w47.html", "2026-w45.html", "2026-w44.html", "2026-w43.html", "2026-w42.html", "2026-w38.html", "2026-w35.html"):
         _need(archive_html, f"/newsletter/{slug}", errors, "archive")
     _need(archive_html, "Issues 2 and 3 were not published.", errors, "archive")
     _need(archive_html, 'name="company_website"', errors, "archive")
@@ -152,15 +152,20 @@ def main() -> None:
     _need(issue11, 'href="/newsletter/">← All past issues', errors, "issue 11")
     _need(issue11, "Previous · Issue 10 ·", errors, "issue 11")
     _need(issue11, "Next · Issue 12 ·", errors, "issue 11")
-    latest = (ROOT / "newsletter" / "2026-w49.html").read_text(encoding="utf-8")
-    _need(latest, 'href="/newsletter/">← All past issues', errors, "issue 12")
-    _need(latest, "Previous · Issue 11 ·", errors, "issue 12")
+    issue12 = (ROOT / "newsletter" / "2026-w49.html").read_text(encoding="utf-8")
+    _need(issue12, 'href="/newsletter/">← All past issues', errors, "issue 12")
+    _need(issue12, "Previous · Issue 11 ·", errors, "issue 12")
+    _need(issue12, "Next · Issue 13 ·", errors, "issue 12")
+    latest = (ROOT / "newsletter" / "2026-w50.html").read_text(encoding="utf-8")
+    _need(latest, 'href="/newsletter/">← All past issues', errors, "issue 13")
+    _need(latest, "Previous · Issue 12 ·", errors, "issue 13")
     if "newsletter-pager-next" in latest:
-        errors.append("issue 12 invented a next issue")
+        errors.append("issue 13 invented a next issue")
 
     sub_html = subscribe.read_text(encoding="utf-8")
     _need(sub_html, "ledger-mast", errors, "subscribe")
     _need(sub_html, "Recent issues", errors, "subscribe")
+    _need(sub_html, "/newsletter/2026-w50.html", errors, "subscribe")
     _need(sub_html, "/newsletter/2026-w49.html", errors, "subscribe")
     _need(sub_html, "/newsletter/2026-w48.html", errors, "subscribe")
     _need(sub_html, "/newsletter/2026-w47.html", errors, "subscribe")
