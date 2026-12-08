@@ -47,6 +47,9 @@ def today() -> str:
 
 def strip_stamps(text: str) -> str:
     """Blank freshness stamps so a date-only rewrite compares equal."""
+    from analytics_tag import strip_ga_tag
+
+    text = strip_ga_tag(text)
     text = _UPDATED.sub(r"\1DATE", text)
     text = _JSON_DATE.sub(r"\1DATE", text)
     text = _GENERATED.sub(r"\1DATE", text)

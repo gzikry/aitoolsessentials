@@ -17,7 +17,38 @@
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "FicWeave", "applicationCategory": "Productivity", "description": "FicWeave is a single-purpose writing workspace for fanfiction. You give it a fandom or an original universe, the characters, a relationship or trope and a one-line what-if, and it writes a first chapter you can read without an account; saving the story creates a private library and a continuation workspace. Each continuation is assembled from selected Story Memory - Characters, Relationships, Important Facts, Open Threads and a bounded summary, with every AI-created item labelled by the chapter it came from - plus recent chapters (one on Free, up to six on paid plans). The claim being sold is workflow, not prose: the FAQ says outright that FicWeave 'does not promise better prose than ChatGPT or perfect continuity', and its own case-study page discloses an earlier failed extraction and a remaining continuity error rather than presenting a clean benchmark. All three paid plans run 'the same Pro writing model capability', so the ladder buys credits and editable-story slots rather than a better model. It is 18+, the Content Policy bans explicit sexual content and any sexualisation of minors or identifiable real people, and the Terms state that FicWeave is not affiliated with or endorsed by any fandom, franchise or author a user writes with.", "url": "https://aitoolsessentials.com/tools/ficweave/", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD", "description": "Subscriptions only, in USD, plus a one-time free allowance rather than a trial. Free after sign-in: 3 starter credits that do not expire, 1 editable story, read-only Story Memory and up to one recent chapter of context. Pro $7.99/month for 100 credits per subscription month and up to 20 editable stories; Pro+ $14.99/month for 200 credits and 50 stories; Max $24.99/month for 400 credits and 100 stories. Annual billing charges once and grants credits monthly: $79.90, $149.90 and $249.90, which is exactly ten monthly payments and matches the 'Save 16.7%' badge on every card; the /zh/pricing mirror prints the same figures to the cent and the Terms restate both columns. A saved standard continuation costs 1 credit; a failed or cancelled attempt returns its reservation to its original source and expiry; Story Memory updates cost nothing. Subscription credits expire at each monthly window with no rollover, on annual plans too. One-time Credit Packs are no longer sold - /pricing, /terms, /refund-policy and /contact each say so - and only prior purchases keep their historical terms. All six SKUs (three plans x monthly/annual) report ready:true at /api/payment/checkout-readiness; the Choose buttons ship disabled in the served HTML and enable after the client-side account check. Waffo Pancake is the merchant of record for checkout, tax and the customer portal. No purchase was attempted."}, "publisher": {"@type": "Organization", "name": "AIToolsEssentials", "url": "https://aitoolsessentials.com/"}, "sameAs": "https://ficweave.com/"}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What does FicWeave cost?", "acceptedAnswer": {"@type": "Answer", "text": "Subscriptions only, in USD: Pro $7.99/month for 100 credits per subscription month and up to 20 editable stories, Pro+ $14.99/month for 200 credits and 50 stories, Max $24.99/month for 400 credits and 100 stories. Annual billing is $79.90, $149.90 and $249.90, charged once with credits granted monthly - exactly ten monthly payments, the 'Save 16.7%' the cards advertise. A saved standard continuation costs 1 credit. One-time credit packs are no longer sold, and subscription credits expire at each monthly window without rollover."}}, {"@type": "Question", "name": "Is there a free trial?", "acceptedAnswer": {"@type": "Answer", "text": "No trial and no card-free paid tier. What exists is a one-time free allowance: the first chapter can be generated and read with no account at all, and after sign-in Free includes 3 starter credits that do not expire, 1 editable story, read-only Story Memory and up to one recent chapter of context. A card is only involved when you buy a paid plan."}}, {"@type": "Question", "name": "Can I keep my stories and chapters if I stop paying?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Saved stories, chapters and Story Memory stay readable, and stories outside your plan's editable set become read-only rather than deleted - the pricing page and Terms both say the content is not removed. New chapters and edits need credits and an editable slot."}}, {"@type": "Question", "name": "Does FicWeave train on my stories?", "acceptedAnswer": {"@type": "Answer", "text": "The privacy policy says private story text is not used to train a FicWeave model and that personal information is not sold. Story input and context are sent to OpenRouter, which routes to the selected model provider, and the policy states that those providers' retention and data-use rules differ by model and endpoint - so the vendor's promise covers its own model, not the whole chain."}}, {"@type": "Question", "name": "Does it write explicit content?", "acceptedAnswer": {"@type": "Answer", "text": "No. The Content Policy allows romance, dark themes, fictional violence and non-explicit mature themes, and refuses explicit sexual content, any sexualisation of minors, non-consensual explicit content, sexualisation of identifiable real people and instructions for evading moderation. The Terms require users to be 18 or older."}}, {"@type": "Question", "name": "How is this different from writing fanfiction in a chat window?", "acceptedAnswer": {"@type": "Answer", "text": "A saved library, chapter navigation, a continuation workspace and a source-linked memory panel you can read and correct - versus re-supplying context in every prompt. The vendor frames this as a workflow difference and explicitly does not claim better prose than ChatGPT or perfect continuity; continuation uses selected memory, a summary and recent chapters rather than the whole manuscript."}}]}</script>
 <link rel="stylesheet" href="../../css/share.css?v=821977be8e0f">
-<meta property="og:image" content="https://aitoolsessentials.com/assets/og-ai-tools.jpg"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:image" content="https://aitoolsessentials.com/assets/og-ai-tools.jpg">
+<meta property="og:image" content="https://aitoolsessentials.com/assets/og-ai-tools.jpg"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:image" content="https://aitoolsessentials.com/assets/og-ai-tools.jpg"><!-- Google tag (gtag.js) -->
+<script>
+window.dataLayer = window.dataLayer || [];
+function gtag(){window.dataLayer.push(arguments);}
+(function () {
+  var KEY = 'aitoolsessentials.cookie_consent.v1';
+  var SRC = 'https://www.googletagmanager.com/gtag/js?id=G-BZS7L3VVQE';
+  function allowed() {
+    try { return localStorage.getItem(KEY) === 'accepted'; }
+    catch (e) { return false; }
+  }
+  window._aitools_ga_allowed = allowed;
+  function start() {
+    if (window._aitools_ga_started) return;
+    if (!allowed()) return;
+    var host = location.hostname.replace(/^www\./, '');
+    if (host !== 'aitoolsessentials.com') return;
+    window._aitools_ga_started = true;
+    var s = document.createElement('script');
+    s.async = true;
+    s.src = SRC;
+    document.head.appendChild(s);
+    gtag('js', new Date());
+    gtag('config', 'G-BZS7L3VVQE', {
+      allow_google_signals: false,
+      allow_ad_personalization_signals: false
+    });
+  }
+  window._aitools_ga_start = start;
+  start();
+})();
+</script>
 <!-- AIT STRUCTURED DATA START -->
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://aitoolsessentials.com/"},{"@type":"ListItem","position":2,"name":"Tools","item":"https://aitoolsessentials.com/tools/"},{"@type":"ListItem","position":3,"name":"FicWeave review","item":"https://aitoolsessentials.com/tools/ficweave/"}]}</script>
 <!-- AIT STRUCTURED DATA END -->
@@ -33,7 +64,7 @@
 <p class="kicker light">Productivity</p>
 <h1>FicWeave review</h1>
 <p>FicWeave is a single-purpose writing workspace for fanfiction. You give it a fandom or an original universe, the characters, a relationship or trope and a one-line what-if, and it writes a first chapter you can read without an account; saving the story creates a private library and a continuation workspace. Each continuation is assembled from selected Story Memory - Characters, Relationships, Important Facts, Open Threads and a bounded summary, with every AI-created item labelled by the chapter it came from - plus recent chapters (one on Free, up to six on paid plans). The claim being sold is workflow, not prose: the FAQ says outright that FicWeave 'does not promise better prose than ChatGPT or perfect continuity', and its own case-study page discloses an earlier failed extraction and a remaining continuity error rather than presenting a clean benchmark. All three paid plans run 'the same Pro writing model capability', so the ladder buys credits and editable-story slots rather than a better model. It is 18+, the Content Policy bans explicit sexual content and any sexualisation of minors or identifiable real people, and the Terms state that FicWeave is not affiliated with or endorsed by any fandom, franchise or author a user writes with.</p>
-<p class="last-updated">Editorial review · Updated 2026-12-07 · <a href="../../legal/testing-protocol.html">Hands-on result not yet published</a></p>
+<p class="last-updated">Editorial review · Updated 2026-12-08 · <a href="../../legal/testing-protocol.html">Hands-on result not yet published</a></p>
 </section>
 <div class="review-layout">
 <article class="review-content">
@@ -177,7 +208,7 @@ document.querySelectorAll("[data-cite-copy]").forEach(function (button) {
 <div id="share-row" hidden></div>
   <footer class="footer" data-footer="site"><nav class="footer-row" aria-label="Site"><a href="/tools/">Tools</a><a href="/comparisons/">Compare</a><a href="/price-changes/">Price alerts</a><a href="/newsletter/">Newsletter</a><a href="/founders/">For founders</a><a href="/sponsor/" rel="nofollow">Sponsor us</a><a href="/submit-tool.html">Submit a tool</a><a href="/faq.html">FAQ</a><a href="/contact.html">Contact</a></nav><nav class="footer-row footer-row-small" aria-label="About"><a href="/legal/about.html">About</a><a href="/search/">Search</a><a href="/methodology/">How we review</a><a href="/legal/affiliate-disclosure.html">Affiliate disclosure</a><a href="/legal/corrections.html">Corrections</a><a href="mailto:contact@aitoolsessentials.com">Contact</a><a href="/legal/privacy.html">Privacy</a><a href="/legal/terms.html">Terms</a><a href="/embeds/">Embeds</a></nav><p class="footer-colophon">© 2026 AIToolsEssentials. Keep, Test, Cut by AIToolsEssentials, 1090 West Foothill, Claremont, CA 91711. Every email has an unsubscribe link.</p></footer>
 <script src="../../js/site.js?v=505d3293d6b1" defer></script>
-<script src="../../js/analytics.js?v=00855b06fbaf" defer></script>
-<script src="../../js/cookie-consent.js?v=5fb7d8beb19d" defer></script>
+<script src="../../js/analytics.js?v=5251770fe5e5" defer></script>
+<script src="../../js/cookie-consent.js?v=ec8b965cd1f1" defer></script>
 <!-- AIT HEADER SEARCH SCRIPTS --><script src="/js/search-core.js?v=de9f1bb298af" defer></script><script src="/js/header-search.js?v=28a752f70fd3" defer></script></body>
 </html>

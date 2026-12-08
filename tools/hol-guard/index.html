@@ -17,7 +17,38 @@
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "HOL Guard", "applicationCategory": "AI Agents", "description": "HOL Guard is a local-first runtime policy layer for AI coding agents: it inspects shell commands, file access, package installs and MCP tool calls before they execute, then allows, blocks or pauses them for approval and records a receipt. The client is open source and works without an account; Guard Cloud adds shared history, alerts and team policy. Built by Hashgraph Online DAO LLC and installed as an agent hook, wrapper or MCP proxy across a documented support matrix that includes Claude Code, Codex, Cursor, Hermes and OpenClaw.", "url": "https://aitoolsessentials.com/tools/hol-guard/", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD", "description": "Free forever for local protection (open source, Apache-2.0; no account). Guard Cloud: Solo $4.99/month or $4.17/month billed annually; Pro $15/month or $12/month billed annually; Team $30/seat/month or $24/seat/month billed annually ('2 months free' annual view). Enterprise by security review. Checked 2026-12-05."}, "publisher": {"@type": "Organization", "name": "AIToolsEssentials", "url": "https://aitoolsessentials.com/"}, "sameAs": "https://hol.org/guard"}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Is HOL Guard free?", "acceptedAnswer": {"@type": "Answer", "text": "The local Guard client is free forever and open source under Apache-2.0, with no account required. Paid Guard Cloud tiers add synced history, alerts, longer retention and team policy at $4.99 to $30 per user per month."}}, {"@type": "Question", "name": "Does it send my code or secrets to the cloud?", "acceptedAnswer": {"@type": "Answer", "text": "HOL says local decisions stay on the machine and that Guard Cloud syncs redacted decision summaries rather than source code or secret material. Enabling Cloud is optional; the privacy policy and subprocessor list describe what is processed and where."}}, {"@type": "Question", "name": "Can it stop every risky agent action?", "acceptedAnswer": {"@type": "Answer", "text": "No. Guard checks the events each supported harness exposes, and both the product documentation and the terms say no security tool can detect every risk or guarantee an action is safe. It is an approval and evidence layer, not a sandbox."}}, {"@type": "Question", "name": "Who operates HOL Guard?", "acceptedAnswer": {"@type": "Answer", "text": "Hashgraph Online DAO LLC, the company that operates hol.org and the HOL Registry. Its terms name the Marshall Islands as the place of organization and governing law and publish a business address in Majuro."}}]}</script>
 <link rel="stylesheet" href="../../css/share.css?v=821977be8e0f">
-<meta property="og:image" content="https://aitoolsessentials.com/assets/og-ai-tools.jpg"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:image" content="https://aitoolsessentials.com/assets/og-ai-tools.jpg">
+<meta property="og:image" content="https://aitoolsessentials.com/assets/og-ai-tools.jpg"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:image" content="https://aitoolsessentials.com/assets/og-ai-tools.jpg"><!-- Google tag (gtag.js) -->
+<script>
+window.dataLayer = window.dataLayer || [];
+function gtag(){window.dataLayer.push(arguments);}
+(function () {
+  var KEY = 'aitoolsessentials.cookie_consent.v1';
+  var SRC = 'https://www.googletagmanager.com/gtag/js?id=G-BZS7L3VVQE';
+  function allowed() {
+    try { return localStorage.getItem(KEY) === 'accepted'; }
+    catch (e) { return false; }
+  }
+  window._aitools_ga_allowed = allowed;
+  function start() {
+    if (window._aitools_ga_started) return;
+    if (!allowed()) return;
+    var host = location.hostname.replace(/^www\./, '');
+    if (host !== 'aitoolsessentials.com') return;
+    window._aitools_ga_started = true;
+    var s = document.createElement('script');
+    s.async = true;
+    s.src = SRC;
+    document.head.appendChild(s);
+    gtag('js', new Date());
+    gtag('config', 'G-BZS7L3VVQE', {
+      allow_google_signals: false,
+      allow_ad_personalization_signals: false
+    });
+  }
+  window._aitools_ga_start = start;
+  start();
+})();
+</script>
 <!-- AIT STRUCTURED DATA START -->
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://aitoolsessentials.com/"},{"@type":"ListItem","position":2,"name":"Tools","item":"https://aitoolsessentials.com/tools/"},{"@type":"ListItem","position":3,"name":"HOL Guard review","item":"https://aitoolsessentials.com/tools/hol-guard/"}]}</script>
 <!-- AIT STRUCTURED DATA END -->
@@ -33,7 +64,7 @@
 <p class="kicker light">AI Agents</p>
 <h1>HOL Guard review</h1>
 <p>HOL Guard is a local-first runtime policy layer for AI coding agents: it inspects shell commands, file access, package installs and MCP tool calls before they execute, then allows, blocks or pauses them for approval and records a receipt. The client is open source and works without an account; Guard Cloud adds shared history, alerts and team policy. Built by Hashgraph Online DAO LLC and installed as an agent hook, wrapper or MCP proxy across a documented support matrix that includes Claude Code, Codex, Cursor, Hermes and OpenClaw.</p>
-<p class="last-updated">Editorial review · Updated 2026-12-07 · <a href="../../legal/testing-protocol.html">Hands-on result not yet published</a></p>
+<p class="last-updated">Editorial review · Updated 2026-12-08 · <a href="../../legal/testing-protocol.html">Hands-on result not yet published</a></p>
 </section>
 <div class="review-layout">
 <article class="review-content">
@@ -161,7 +192,7 @@ document.querySelectorAll("[data-cite-copy]").forEach(function (button) {
 <div id="share-row" hidden></div>
   <footer class="footer" data-footer="site"><nav class="footer-row" aria-label="Site"><a href="/tools/">Tools</a><a href="/comparisons/">Compare</a><a href="/price-changes/">Price alerts</a><a href="/newsletter/">Newsletter</a><a href="/founders/">For founders</a><a href="/sponsor/" rel="nofollow">Sponsor us</a><a href="/submit-tool.html">Submit a tool</a><a href="/faq.html">FAQ</a><a href="/contact.html">Contact</a></nav><nav class="footer-row footer-row-small" aria-label="About"><a href="/legal/about.html">About</a><a href="/search/">Search</a><a href="/methodology/">How we review</a><a href="/legal/affiliate-disclosure.html">Affiliate disclosure</a><a href="/legal/corrections.html">Corrections</a><a href="mailto:contact@aitoolsessentials.com">Contact</a><a href="/legal/privacy.html">Privacy</a><a href="/legal/terms.html">Terms</a><a href="/embeds/">Embeds</a></nav><p class="footer-colophon">© 2026 AIToolsEssentials. Keep, Test, Cut by AIToolsEssentials, 1090 West Foothill, Claremont, CA 91711. Every email has an unsubscribe link.</p></footer>
 <script src="../../js/site.js?v=505d3293d6b1" defer></script>
-<script src="../../js/analytics.js?v=00855b06fbaf" defer></script>
-<script src="../../js/cookie-consent.js?v=5fb7d8beb19d" defer></script>
+<script src="../../js/analytics.js?v=5251770fe5e5" defer></script>
+<script src="../../js/cookie-consent.js?v=ec8b965cd1f1" defer></script>
 <!-- AIT HEADER SEARCH SCRIPTS --><script src="/js/search-core.js?v=de9f1bb298af" defer></script><script src="/js/header-search.js?v=28a752f70fd3" defer></script></body>
 </html>

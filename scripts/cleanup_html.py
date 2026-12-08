@@ -6,6 +6,7 @@ import re
 from pathlib import Path
 
 from site_scope import is_working_rel
+from analytics_tag import ensure_ga_tag
 
 ROOT = Path(__file__).resolve().parents[1]
 EMAIL = 'contact@aitoolsessentials.com'
@@ -252,9 +253,9 @@ def fix_page(p: Path) -> bool:
     if 'cookie-consent.js' not in h:
         h = h.replace('</body>', f'<script src="{prefix}js/cookie-consent.js" defer></script>\n</body>')
     # Analytics must reach every public page, not only the ones whose owning generator
-    # happens to emit it. Legacy and second-template pages (43 sitemap-listed URLs) had
-    # no Plausible loader at all, so their traffic was invisible in every report.
-    if 'js/analytics.js' not in h and 'plausible.io/js/script.js' not in h:
+    # happens to emit it. The Google tag is inserted below; this script records
+    # coarse on-site clicks and does not load a third-party tracker by itself.
+    if 'js/analytics.js' not in h:
         if '</body>' in h:
             h = h.replace('</body>', f'<script src="{prefix}js/analytics.js" defer></script>\n</body>')
         elif '</html>' in h:
@@ -304,6 +305,10 @@ def fix_page(p: Path) -> bool:
 
     # Normalize trailing horizontal whitespace so generated diffs stay clean.
     h = re.sub(r'[ \t]+(?=\r?$)', '', h, flags=re.M)
+
+    # Google tag on public pages. admin/ and go/ are not passed in here.
+    if 'admin' not in rel_parts and 'go' not in rel_parts:
+        h = ensure_ga_tag(h)
 
     if h != orig:
         p.write_text(h)

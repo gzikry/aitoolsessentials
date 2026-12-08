@@ -17,7 +17,38 @@
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "Dreamlock", "applicationCategory": "Productivity", "description": "Dreamlock is a private dream journal for iPhone: record a half-asleep voice note, and the app transcribes it, writes a retelling with symbols and interpretation, and paints a dream card. Face ID locks the journal, there is no account to create, and iCloud sync is optional and encrypted. The data-flow disclosure is the standout: the policy names the exact pipeline (a small Vercel relay forwards the transcribed text to Anthropic's Claude for the writing and OpenAI's image model for the card, with only a scene description sent for the painting), states the data is never used for advertising or training, and accurately disclosed the two analytics scripts (cookieless Ahrefs and GA4) that we independently found in the page heads. The App Store page names the individual seller, and the terms set Delaware governing law. What keeps it below the top tier: it is a small new single-platform app, interpretation requires a server round-trip by design, and the seller is a natural person with no company structure.", "url": "https://aitoolsessentials.com/tools/dreamlock/", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD", "description": "Free tier forever: unlimited dream capture, 3 painted dream cards per week, 10 questions. Dreamlock Plus: $4.99/month or $39.99/year (7-day free trial on the annual plan), billed by Apple In-App Purchase, cancelable in iOS Settings. Verified 2026-11-02 on the homepage."}, "publisher": {"@type": "Organization", "name": "AIToolsEssentials", "url": "https://aitoolsessentials.com/"}, "sameAs": "https://dreamlock.app/"}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Does Dreamlock send my dreams to a server?", "acceptedAnswer": {"@type": "Answer", "text": "Yes - and it says so plainly: the transcribed text goes over an encrypted connection to a small Vercel relay, then to Anthropic (writes the card) and OpenAI (paints the image from a short scene description only). The policy states the data is never used for advertising or training, and both vendors' API terms prohibit training on it."}}, {"@type": "Question", "name": "What does Dreamlock cost?", "acceptedAnswer": {"@type": "Answer", "text": "Free forever tier: unlimited capture, 3 painted cards a week, 10 questions. Plus is $4.99/month or $39.99/year with a 7-day free trial on annual, billed through Apple - pricing is shown in the app before purchase."}}, {"@type": "Question", "name": "Do I need an account?", "acceptedAnswer": {"@type": "Answer", "text": "No. The journal is Face ID-locked on-device, with optional encrypted iCloud sync under your Apple ID."}}]}</script>
 <link rel="stylesheet" href="../../css/share.css?v=821977be8e0f">
-<meta property="og:image" content="https://aitoolsessentials.com/assets/og-ai-tools.jpg"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:image" content="https://aitoolsessentials.com/assets/og-ai-tools.jpg">
+<meta property="og:image" content="https://aitoolsessentials.com/assets/og-ai-tools.jpg"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:image" content="https://aitoolsessentials.com/assets/og-ai-tools.jpg"><!-- Google tag (gtag.js) -->
+<script>
+window.dataLayer = window.dataLayer || [];
+function gtag(){window.dataLayer.push(arguments);}
+(function () {
+  var KEY = 'aitoolsessentials.cookie_consent.v1';
+  var SRC = 'https://www.googletagmanager.com/gtag/js?id=G-BZS7L3VVQE';
+  function allowed() {
+    try { return localStorage.getItem(KEY) === 'accepted'; }
+    catch (e) { return false; }
+  }
+  window._aitools_ga_allowed = allowed;
+  function start() {
+    if (window._aitools_ga_started) return;
+    if (!allowed()) return;
+    var host = location.hostname.replace(/^www\./, '');
+    if (host !== 'aitoolsessentials.com') return;
+    window._aitools_ga_started = true;
+    var s = document.createElement('script');
+    s.async = true;
+    s.src = SRC;
+    document.head.appendChild(s);
+    gtag('js', new Date());
+    gtag('config', 'G-BZS7L3VVQE', {
+      allow_google_signals: false,
+      allow_ad_personalization_signals: false
+    });
+  }
+  window._aitools_ga_start = start;
+  start();
+})();
+</script>
 <!-- AIT STRUCTURED DATA START -->
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://aitoolsessentials.com/"},{"@type":"ListItem","position":2,"name":"Tools","item":"https://aitoolsessentials.com/tools/"},{"@type":"ListItem","position":3,"name":"Dreamlock review","item":"https://aitoolsessentials.com/tools/dreamlock/"}]}</script>
 <!-- AIT STRUCTURED DATA END -->
@@ -33,7 +64,7 @@
 <p class="kicker light">Productivity</p>
 <h1>Dreamlock review</h1>
 <p>Dreamlock is a private dream journal for iPhone: record a half-asleep voice note, and the app transcribes it, writes a retelling with symbols and interpretation, and paints a dream card. Face ID locks the journal, there is no account to create, and iCloud sync is optional and encrypted. The data-flow disclosure is the standout: the policy names the exact pipeline (a small Vercel relay forwards the transcribed text to Anthropic's Claude for the writing and OpenAI's image model for the card, with only a scene description sent for the painting), states the data is never used for advertising or training, and accurately disclosed the two analytics scripts (cookieless Ahrefs and GA4) that we independently found in the page heads. The App Store page names the individual seller, and the terms set Delaware governing law. What keeps it below the top tier: it is a small new single-platform app, interpretation requires a server round-trip by design, and the seller is a natural person with no company structure.</p>
-<p class="last-updated">Editorial review · Updated 2026-12-07 · <a href="../../legal/testing-protocol.html">Hands-on result not yet published</a></p>
+<p class="last-updated">Editorial review · Updated 2026-12-08 · <a href="../../legal/testing-protocol.html">Hands-on result not yet published</a></p>
 </section>
 <div class="review-layout">
 <article class="review-content">
@@ -164,7 +195,7 @@ document.querySelectorAll("[data-cite-copy]").forEach(function (button) {
 <div id="share-row" hidden></div>
   <footer class="footer" data-footer="site"><nav class="footer-row" aria-label="Site"><a href="/tools/">Tools</a><a href="/comparisons/">Compare</a><a href="/price-changes/">Price alerts</a><a href="/newsletter/">Newsletter</a><a href="/founders/">For founders</a><a href="/sponsor/" rel="nofollow">Sponsor us</a><a href="/submit-tool.html">Submit a tool</a><a href="/faq.html">FAQ</a><a href="/contact.html">Contact</a></nav><nav class="footer-row footer-row-small" aria-label="About"><a href="/legal/about.html">About</a><a href="/search/">Search</a><a href="/methodology/">How we review</a><a href="/legal/affiliate-disclosure.html">Affiliate disclosure</a><a href="/legal/corrections.html">Corrections</a><a href="mailto:contact@aitoolsessentials.com">Contact</a><a href="/legal/privacy.html">Privacy</a><a href="/legal/terms.html">Terms</a><a href="/embeds/">Embeds</a></nav><p class="footer-colophon">© 2026 AIToolsEssentials. Keep, Test, Cut by AIToolsEssentials, 1090 West Foothill, Claremont, CA 91711. Every email has an unsubscribe link.</p></footer>
 <script src="../../js/site.js?v=505d3293d6b1" defer></script>
-<script src="../../js/analytics.js?v=00855b06fbaf" defer></script>
-<script src="../../js/cookie-consent.js?v=5fb7d8beb19d" defer></script>
+<script src="../../js/analytics.js?v=5251770fe5e5" defer></script>
+<script src="../../js/cookie-consent.js?v=ec8b965cd1f1" defer></script>
 <!-- AIT HEADER SEARCH SCRIPTS --><script src="/js/search-core.js?v=de9f1bb298af" defer></script><script src="/js/header-search.js?v=28a752f70fd3" defer></script></body>
 </html>

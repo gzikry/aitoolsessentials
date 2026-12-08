@@ -17,7 +17,38 @@
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "GearDex", "applicationCategory": "Productivity", "description": "A camera-specific inventory and studio-operations app: every body, lens, filter, drone and accessory gets a record with serial number, purchase details, condition, storage location, photos, receipts and warranty files, plus loan status and service history. On top of that sit shoot planning with sun and weather, packing and readiness checks, QR labels and scan check-out, value trends and an insurance-ready PDF, and - on Studio - a client CRM, booking, quotes, contracts and invoices. An assistant called Iris answers questions about your own kit, including lens-to-camera mount compatibility, and a free browser tier covers 25 items with export on every plan.", "url": "https://aitoolsessentials.com/tools/geardex/", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD", "description": "Starter free (25 gear items, 10 categories, 25 AI actions a week, one 50 MB client gallery, a 3-page site); Pro $4/mo or $39/yr; Studio $19/mo or $179/yr; no free trial on paid plans"}, "publisher": {"@type": "Organization", "name": "AIToolsEssentials", "url": "https://aitoolsessentials.com/"}, "sameAs": "https://www.geardex.app/"}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "How much does GearDex cost?", "acceptedAnswer": {"@type": "Answer", "text": "Starter is free with up to 25 gear items in 10 categories, 3 shoot plans, one 50 MB client gallery, one gear document and 25 AI actions a week. Pro is $4 a month or $39 a year; Studio is $19 a month or $179 a year. A year of Pro saves $9 against twelve monthly payments and a year of Studio saves $49. The pricing page's structured data, the plan cards and the billing policy all carry the same figures."}}, {"@type": "Question", "name": "Is there a free trial on the paid plans?", "acceptedAnswer": {"@type": "Answer", "text": "No. The billing policy states plainly that GearDex does not offer a free trial on paid plans, and that the free Starter tier is the way to evaluate it. Refunds are also not automatic once a billing period has begun, and the money-back guarantee clause is conditional rather than advertised on the pricing page."}}, {"@type": "Question", "name": "Can GearDex replace a gear spreadsheet?", "acceptedAnswer": {"@type": "Answer", "text": "For a working kit, largely yes: the record holds serial, receipt, value, condition, location, documents, loan status and service history, and a CSV import brings an existing list across with row-level validation. What it adds over a spreadsheet is gear-specific structure - mounts, warranty expiry, loans, maintenance - and what it does not do is appraise your gear: recorded values are your own figures, and the site says plainly that it does not provide insurance or guarantee a claim."}}, {"@type": "Question", "name": "What does GearDex do with the photos and serial numbers I upload?", "acceptedAnswer": {"@type": "Answer", "text": "Inventory data, including serials, purchase prices, values and receipt files, is stored in the account in the United States with Supabase. AI features send a request to NVIDIA only for Iris chat, Smart Add, AI descriptions, receipt reading, and a scheduled suggestion job on Pro and Studio; the policy lists what each one includes, that existing serials are not sent for receipt matching, and that NVIDIA's terms allow it to improve its models with request content. Starter inventory is not sent unless you start an AI feature."}}, {"@type": "Question", "name": "Does GearDex take a cut of client payments?", "acceptedAnswer": {"@type": "Answer", "text": "No. Invoices and deposits are paid through the photographer's own payment link with Stripe, PayPal, Venmo, Square, Cash App or any https link, and the Terms state that GearDex is not a party to the client agreement, so disputes and chargebacks sit between the photographer, the client and that provider."}}]}</script>
 <link rel="stylesheet" href="../../css/share.css?v=821977be8e0f">
-<meta property="og:image" content="https://aitoolsessentials.com/assets/og-ai-tools.jpg"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:image" content="https://aitoolsessentials.com/assets/og-ai-tools.jpg">
+<meta property="og:image" content="https://aitoolsessentials.com/assets/og-ai-tools.jpg"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:image" content="https://aitoolsessentials.com/assets/og-ai-tools.jpg"><!-- Google tag (gtag.js) -->
+<script>
+window.dataLayer = window.dataLayer || [];
+function gtag(){window.dataLayer.push(arguments);}
+(function () {
+  var KEY = 'aitoolsessentials.cookie_consent.v1';
+  var SRC = 'https://www.googletagmanager.com/gtag/js?id=G-BZS7L3VVQE';
+  function allowed() {
+    try { return localStorage.getItem(KEY) === 'accepted'; }
+    catch (e) { return false; }
+  }
+  window._aitools_ga_allowed = allowed;
+  function start() {
+    if (window._aitools_ga_started) return;
+    if (!allowed()) return;
+    var host = location.hostname.replace(/^www\./, '');
+    if (host !== 'aitoolsessentials.com') return;
+    window._aitools_ga_started = true;
+    var s = document.createElement('script');
+    s.async = true;
+    s.src = SRC;
+    document.head.appendChild(s);
+    gtag('js', new Date());
+    gtag('config', 'G-BZS7L3VVQE', {
+      allow_google_signals: false,
+      allow_ad_personalization_signals: false
+    });
+  }
+  window._aitools_ga_start = start;
+  start();
+})();
+</script>
 <!-- AIT STRUCTURED DATA START -->
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://aitoolsessentials.com/"},{"@type":"ListItem","position":2,"name":"Tools","item":"https://aitoolsessentials.com/tools/"},{"@type":"ListItem","position":3,"name":"GearDex review","item":"https://aitoolsessentials.com/tools/geardex/"}]}</script>
 <!-- AIT STRUCTURED DATA END -->
@@ -33,7 +64,7 @@
 <p class="kicker light">Productivity</p>
 <h1>GearDex review</h1>
 <p>A camera-specific inventory and studio-operations app: every body, lens, filter, drone and accessory gets a record with serial number, purchase details, condition, storage location, photos, receipts and warranty files, plus loan status and service history. On top of that sit shoot planning with sun and weather, packing and readiness checks, QR labels and scan check-out, value trends and an insurance-ready PDF, and - on Studio - a client CRM, booking, quotes, contracts and invoices. An assistant called Iris answers questions about your own kit, including lens-to-camera mount compatibility, and a free browser tier covers 25 items with export on every plan.</p>
-<p class="last-updated">Editorial review · Updated 2026-12-07 · <a href="../../legal/testing-protocol.html">Hands-on result not yet published</a></p>
+<p class="last-updated">Editorial review · Updated 2026-12-08 · <a href="../../legal/testing-protocol.html">Hands-on result not yet published</a></p>
 </section>
 <div class="review-layout">
 <article class="review-content">
@@ -184,7 +215,7 @@ document.querySelectorAll("[data-cite-copy]").forEach(function (button) {
 <div id="share-row" hidden></div>
   <footer class="footer" data-footer="site"><nav class="footer-row" aria-label="Site"><a href="/tools/">Tools</a><a href="/comparisons/">Compare</a><a href="/price-changes/">Price alerts</a><a href="/newsletter/">Newsletter</a><a href="/founders/">For founders</a><a href="/sponsor/" rel="nofollow">Sponsor us</a><a href="/submit-tool.html">Submit a tool</a><a href="/faq.html">FAQ</a><a href="/contact.html">Contact</a></nav><nav class="footer-row footer-row-small" aria-label="About"><a href="/legal/about.html">About</a><a href="/search/">Search</a><a href="/methodology/">How we review</a><a href="/legal/affiliate-disclosure.html">Affiliate disclosure</a><a href="/legal/corrections.html">Corrections</a><a href="mailto:contact@aitoolsessentials.com">Contact</a><a href="/legal/privacy.html">Privacy</a><a href="/legal/terms.html">Terms</a><a href="/embeds/">Embeds</a></nav><p class="footer-colophon">© 2026 AIToolsEssentials. Keep, Test, Cut by AIToolsEssentials, 1090 West Foothill, Claremont, CA 91711. Every email has an unsubscribe link.</p></footer>
 <script src="../../js/site.js?v=505d3293d6b1" defer></script>
-<script src="../../js/analytics.js?v=00855b06fbaf" defer></script>
-<script src="../../js/cookie-consent.js?v=5fb7d8beb19d" defer></script>
+<script src="../../js/analytics.js?v=5251770fe5e5" defer></script>
+<script src="../../js/cookie-consent.js?v=ec8b965cd1f1" defer></script>
 <!-- AIT HEADER SEARCH SCRIPTS --><script src="/js/search-core.js?v=de9f1bb298af" defer></script><script src="/js/header-search.js?v=28a752f70fd3" defer></script></body>
 </html>
