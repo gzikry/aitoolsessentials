@@ -41,8 +41,7 @@ def _also(items: list[str]) -> str:
     lis = "".join(f"<li>{item}</li>" for item in items)
     return (
         "<h2>Other buying decisions checked on 2026-12-13</h2>"
-        "<p>These are different jobs. A storage cap, credit, or seat rule on one page does not move to the next. "
-        "There is no page at /research/ai-subscription-price-gap-2026-12/ on main, so that address is not linked.</p>"
+        "<p>These are different jobs. A storage cap, credit, or seat rule on one page does not move to the next.</p>"
         f"<ul>{lis}</ul>"
     )
 
@@ -240,11 +239,11 @@ ARTICLE_EXTRAS["heygen-vs-synthesia-deep-comparison.html"] = f"""
 <tr><td>HeyGen Business</td><td>$149 a month for 1,500 credits, plus $20 per seat per month.</td><td>Not printed as a separate annual total on the fetch.</td><td>Videos up to 60 minutes. 5 custom video avatars. Shared workspace, SAML/SSO, SCORM export. 1+ seats on the comparison table.</td><td>{L(HG_PRICE, "HeyGen pricing")}</td></tr>
 <tr><td>Synthesia Basic</td><td>$0 a month.</td><td>Not an annual paid plan.</td><td>500 credits a month, 10 minutes of Studio video or dubbing, 3 survey responses, and 1 Syren video described as a limited promo. Syren videos capped at 3 minutes. Watermark. Downloads and logo removal are listed on Starter, not Basic.</td><td>{L(SY_PRICE, "Synthesia pricing")}</td></tr>
 <tr><td>Synthesia Starter</td><td>The card shows $9 for the first month, then $19 a month, with 1,250 credits a month.</td><td>$14 a month, $168 billed yearly, with 15,000 credits a year.</td><td>Download, logo removal, no 3-minute Syren cap, 125+ avatars, 3 guests.</td><td>{L(SY_PRICE, "Synthesia pricing")}</td></tr>
-<tr><td>Synthesia Pro</td><td>The card shows $19 for the first month, then $89 a month, with 6,000 credits a month.</td><td>$44 a month, $528 billed yearly, with 72,000 credits a year.</td><td>5 personal avatars, 180+ stock avatars, 5 guests, interactive video. The printed offer terms limit the discount to the first billing period.</td><td>{L(SY_PRICE, "Synthesia pricing")}</td></tr>
+<tr><td>Synthesia Pro</td><td>List price on the 2026-12-13 page: $49 the first month, then $89 a month. A promo-only layer and the banner price the 6,000-credit tier at $19 the first month, then the same $89.</td><td>List price: $59 a month, $708 billed yearly. The promo layer shows $44 a month, $528 billed yearly.</td><td>6,000 credits a month, or 72,000 credits a year on the annual card. 5 personal avatars, 180+ stock avatars, 5 guests, interactive video. The promo is the first billing period only, then the standard rate, through 10:00 GMT on 21 December 2026.</td><td>{L(SY_PRICE, "Synthesia pricing")}</td></tr>
 </tbody>
 </table>
 <p>HeyGen's FAQ says monthly unused credits roll over for one more month, while annual credits accumulate until the renewal date. Credits do not carry over after cancellation. The credit cost of a video is not a fixed number. It varies by model, duration, and complexity. {L(HG_PRICE, "HeyGen pricing")}</p>
-<p>Synthesia's Pro section printed offer terms: valid from 11:00 GMT on 9 December 2026 to 10:00 GMT on 21 December 2026, for new customers and free-plan users upgrading, not for someone who already has a paid subscription. The discount applies to the first billing period, then the standard rate. A holiday banner also said Team from $29. That banner is not treated here as the standing Team list price, because the fetch did not show a separate Team price table. The billing help article does say an extra Team member on annual billing is charged once a year at $240, which it writes as $20 times 12. {L(SY_PRICE, "Synthesia pricing")} {L(SY_BILL, "Synthesia billing help")}</p>
+<p>Fetched 2026-12-13 from the Synthesia pricing page. The comparison-table markup lists Pro at $49 the first month, then $89 a month, and $59 a month ($708 billed yearly). A promo-only layer, labeled limited time, and the banner "Get Pro from $19" put $19 on the first month of the 6,000-credit tier, with an annual promo of $44 a month ($528 billed yearly). The printed offer runs from 11:00 GMT on 9 December 2026 to 10:00 GMT on 21 December 2026, for new customers and free-plan users upgrading, and then renews at the standard rate. A holiday banner also said Team from $29. That banner is not the standing Team list price. The billing help article says an extra Team member on annual billing is $240 a year, written as $20 times 12. {L(SY_PRICE, "Synthesia pricing")} {L(SY_BILL, "Synthesia billing help")}</p>
 <h2>What the cheaper plan leaves out</h2>
 <ul>
 <li>HeyGen Free videos are watermarked, limited to 3 a month, and limited to 1 minute. 1080p without branding starts on Creator. {L(HG_PRICE, "HeyGen pricing")}</li>
@@ -268,7 +267,7 @@ ARTICLE_EXTRAS["heygen-vs-synthesia-deep-comparison.html"] = f"""
 <h3>Is HeyGen Creator cheaper on an annual plan?</h3>
 <p>The pricing FAQ says Creator is $29 a month, or $24 a month if you pay annually. It does not print a Pro or Business annual total. Those cards show $49 and $149 a month. {L(HG_PRICE, "HeyGen pricing")}</p>
 <h3>What is Synthesia's price after the first month?</h3>
-<p>The comparison table says Starter is $9 for the first month, then $19 a month, or $14 a month at $168 a year. Pro is $19 for the first month, then $89 a month, or $44 a month at $528 a year. The dated first-period offer under Pro runs to 10:00 GMT on 21 December 2026. {L(SY_PRICE, "Synthesia pricing")}</p>
+<p>On the 2026-12-13 pricing page, Starter is $9 for the first month, then $19 a month, or $14 a month at $168 a year. Pro's list price is $49 for the first month, then $89 a month, or $59 a month at $708 a year. The $19 first month, and $44 a month ($528 a year), are the holiday price on the 6,000-credit tier and the banner, not the list price. That offer runs until 10:00 GMT on 21 December 2026, then renews at the standard rate. {L(SY_PRICE, "Synthesia pricing")}</p>
 <h3>Do I get a refund if I cancel?</h3>
 <p>HeyGen's refund article says payments are generally non-refundable, with a 15-day window for HeyGen and Google Play purchases and 14 days for Apple. Synthesia's refund article says purchases are non-refundable, including when you did not use the subscription. {L(HG_REFUND, "HeyGen refund help")} {L(SY_REFUND, "Synthesia refund help")}</p>
 {_article_also("avatar")}

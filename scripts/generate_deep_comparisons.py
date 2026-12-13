@@ -1236,13 +1236,44 @@ ARTICLES["hermes-agent-vs-openclaw-deep-comparison.html"] = {
 }
 
 
+_H2_SPLIT = re.compile(r"(<h2>.*?</h2>)", re.S)
+_FAQ_HEADS = {"faq", "frequently asked questions", "buyer questions"}
+_FAQ_PAIR = re.compile(r"<h3>([^<]*)</h3>\s*<p>(.*?)</p>", re.S)
+
+
+def _faq_pairs(body: str) -> list[tuple[str, str]]:
+    """Pair each FAQ heading with the paragraph that follows it.
+
+    Only h2 sections titled FAQ, Frequently asked questions, or Buyer questions
+    are read. A product heading such as "Fireflies" under "Where each one wins"
+    is not a question, even when a later paragraph could satisfy a dotall match.
+    """
+    pairs: list[tuple[str, str]] = []
+    in_faq = False
+    for part in _H2_SPLIT.split(body):
+        if part.startswith("<h2>"):
+            heading = re.sub(r"<[^>]+>", "", part)
+            heading = re.sub(r"\s+", " ", heading).strip().lower()
+            in_faq = heading in _FAQ_HEADS
+            continue
+        if not in_faq:
+            continue
+        for question, answer in _FAQ_PAIR.findall(part):
+            question = re.sub(r"\s+", " ", question).strip()
+            answer = re.sub(r"<[^>]+>", "", answer)
+            answer = re.sub(r"\s+", " ", answer).strip()
+            if question and answer:
+                pairs.append((question, answer))
+    return pairs
+
+
 def _build_page(fname: str, article: dict) -> str:
     title = article["title"]
     desc = article["desc"]
     updated = article["updated"]
     comparison_href = f"../comparisons/{article['comparison']}"
     body = article["body"] + ARTICLE_EXTRAS.get(fname, "")
-    faq_pairs = re.findall(r"<h3>(.*?)</h3>\s*<p>(.*?)</p>", body, flags=re.S)
+    faq_pairs = _faq_pairs(body)
     faq_schema = json.dumps(
         {
             "@context": "https://schema.org",
@@ -1250,8 +1281,8 @@ def _build_page(fname: str, article: dict) -> str:
             "mainEntity": [
                 {
                     "@type": "Question",
-                    "name": re.sub(r"<[^>]+>", "", q).strip(),
-                    "acceptedAnswer": {"@type": "Answer", "text": re.sub(r"<[^>]+>", "", a).strip()},
+                    "name": q,
+                    "acceptedAnswer": {"@type": "Answer", "text": a},
                 }
                 for q, a in faq_pairs
             ],
