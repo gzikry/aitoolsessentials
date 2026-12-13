@@ -645,6 +645,8 @@ from generate_homepage import generate as _generate_homepage
 print('Homepage body:', _generate_homepage(root))
 from plain_copy import apply as _plain_copy
 print('Plain copy:', _plain_copy(root))
+from generate_tool_compare import apply as _apply_tool_compare
+print('Tool compare and breadcrumbs:', _apply_tool_compare(root))
 
 # Generators stamp today's date into "Updated" lines and dateModified even when
 # the review text did not change. Put those bytes back, then write lastmod from

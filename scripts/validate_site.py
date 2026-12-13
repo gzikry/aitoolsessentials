@@ -750,13 +750,15 @@ def main():
                         errors.append('premium/faq.html Offer missing digital-goods shippingDetails')
 
     home_html = (ROOT / 'index.html').read_text()
-    # Homepage, Nov 24 2026 cleanup: four sections, one email ask, the shared header.
+    # Homepage: intro, prices we re-check, popular comparisons, price changes, founders, start.
     main_match = re.search(r'<main class="home-simple">.*?</main>', home_html, flags=re.S)
     main_html = main_match.group(0) if main_match else ''
     if not main_html:
-        errors.append('Homepage must use the four-section home-simple body')
-    if main_html.count('<section') != 5:
-        errors.append(f'Homepage must have exactly five sections ({main_html.count("<section")})')
+        errors.append('Homepage must use the home-simple body')
+    if main_html.count('<section') != 6:
+        errors.append(f'Homepage must have exactly six sections ({main_html.count("<section")})')
+    if 'Prices we re-check' not in main_html:
+        errors.append('Homepage must include the Prices we re-check section')
     if main_html.count('<h1') != 1:
         errors.append('Homepage must have exactly one H1')
     if main_html.count('<form') != 2:

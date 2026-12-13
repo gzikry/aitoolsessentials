@@ -106,9 +106,16 @@ def _dir_has_index(path_accum: list) -> bool:
     return d.is_dir() and (d / 'index.html').exists()
 
 
-def breadcrumb_schema(rel: Path, html: str):
+def breadcrumb_schema(rel: Path, html: str, by_slug: dict | None = None):
     if rel.name == 'index.html' and len(rel.parts) == 1:
         return None
+    if by_slug and len(rel.parts) == 3 and rel.parts[0] == 'tools' and rel.parts[2] == 'index.html':
+        tool = by_slug.get(rel.parts[1])
+        if tool:
+            from generate_tool_compare import tool_breadcrumb_schema
+            schema = tool_breadcrumb_schema(tool, ROOT)
+            if schema:
+                return schema
     crumbs = [{"@type": "ListItem", "position": 1, "name": "Home", "item": f"{DOMAIN}/"}]
     parts = list(rel.parts)
     is_index = parts[-1] == 'index.html'
@@ -243,7 +250,7 @@ def main():
     for p in public_pages():
         rel = p.relative_to(ROOT)
         html = p.read_text()
-        schemas = [breadcrumb_schema(rel, html), itemlist_for_page(rel, tools, by_slug)]
+        schemas = [breadcrumb_schema(rel, html, by_slug), itemlist_for_page(rel, tools, by_slug)]
         if len(rel.parts) == 3 and rel.parts[0] == 'tools' and rel.parts[2] == 'index.html':
             slug = rel.parts[1]
             # Ignore the AIT block we are about to replace. Only skip if
