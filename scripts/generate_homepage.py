@@ -36,7 +36,7 @@ RECHECK = (
     ("/pricing-watch/", "Pricing Watch",
      "Dated price snapshots for the tools on this site, and the log of prices that changed."),
     ("/research/ai-subscription-price-gap-2026-12/", "AI subscription price gap",
-     "Where the published subscription price differs from the last vendor page we checked."),
+     "How much more monthly AI plans cost than the same plan billed annually."),
 )
 
 # Pages people open most often. Each line says who the page is for, in plain words.
