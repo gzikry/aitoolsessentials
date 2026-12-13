@@ -93,6 +93,13 @@ CANONICAL_FOOTER = (
     "Every email has an unsubscribe link.</p>"
     "</footer>"
 )
+# Homepage only: a Data link to the December 2026 price-gap table.
+HOMEPAGE_FOOTER = CANONICAL_FOOTER.replace(
+    '<a href="/embeds/">Embeds</a>',
+    '<a href="/research/ai-subscription-price-gap-2026-12/">Data</a>'
+    '<a href="/embeds/">Embeds</a>',
+    1,
+)
 _FOOTER_RE = re.compile(r'<footer class="footer"[^>]*>.*?</footer>', re.S)
 
 
@@ -185,7 +192,8 @@ def unify_headers(root: Path) -> int:
                 contained = 'data-nav="contained"' in match.group(0) or rel.as_posix() == "sponsor/index.html"
                 replacement = canonical_header(contained)
             updated = _HEADER_RE.sub(replacement, html, count=1)
-        updated = _FOOTER_RE.sub(lambda _m: CANONICAL_FOOTER, updated, count=1)
+        footer = HOMEPAGE_FOOTER if rel.as_posix() == "index.html" else CANONICAL_FOOTER
+        updated = _FOOTER_RE.sub(lambda _m: footer, updated, count=1)
         if rel.as_posix() in FOOTER_SPONSOR_PAGES:
             updated = _restore_footer_sponsor(updated)
         updated = _ensure_newsletter_footer(updated)

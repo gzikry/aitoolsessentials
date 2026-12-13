@@ -120,6 +120,28 @@ def _benchmark_html(root: Path, slug: str, category: str) -> str:
     return f'''<div class="review-benchmark"><span class="evidence-label">Relevant benchmark coverage</span><h3>Use category-specific evidence</h3><p>{links}</p><p>{arena_definition}<a href="../../benchmarks/">See benchmark policy →</a></p></div>'''
 
 
+def _price_gap_link(slug: str) -> str:
+    """Link the five tools with the largest verified monthly-to-annual gap."""
+    path = Path(__file__).resolve().parents[1] / "data" / "monthly_annual_pairs.json"
+    if not path.is_file():
+        return ""
+    data = json.loads(path.read_text(encoding="utf-8"))
+    ranked = [row for row in data.get("pairs") or [] if row.get("include_in_stats") is not False]
+    ranked.sort(key=lambda row: (-float(row["ratio"]), row["slug"]))
+    top: list[str] = []
+    for row in ranked:
+        if row["slug"] not in top:
+            top.append(row["slug"])
+        if len(top) == 5:
+            break
+    if slug not in top:
+        return ""
+    return (
+        ' This plan is one of the five largest gaps in the '
+        '<a href="../../research/ai-subscription-price-gap-2026-12/">December 2026 price-gap table</a>.'
+    )
+
+
 def generate_review_page(root: Path, tool: dict, tools: list, today: str) -> None:
     slug = tool['slug']
     name = tool.get('name', '')
@@ -400,7 +422,7 @@ def generate_review_page(root: Path, tool: dict, tools: list, today: str) -> Non
 <h2>Pricing</h2>
 {price_html}
 {product_links_html}
-<p class="affiliate-inline">Pricing changes often — verify current plans on the official site before buying. Dated snapshots: <a href="../../pricing-watch/">Pricing Watch</a>.</p>
+<p class="affiliate-inline">Pricing changes often — verify current plans on the official site before buying. Dated snapshots: <a href="../../pricing-watch/">Pricing Watch</a>.{_price_gap_link(slug)}</p>
 
 <h2>Use cases</h2>
 <ul>

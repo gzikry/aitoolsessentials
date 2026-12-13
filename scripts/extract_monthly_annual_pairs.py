@@ -22,7 +22,7 @@ import sys
 from datetime import date
 from pathlib import Path
 
-S = Path("/Users/georgezikry/aitoolessentials/site")
+S = Path(__file__).resolve().parents[1]
 snaps = json.loads((S / "data" / "pricing_snapshots.json").read_text())["snapshots"]
 
 # (slug, plan label, monthly USD, annual-billed monthly-equivalent USD, must-appear substring)
@@ -33,24 +33,24 @@ PAIRS = [
     ("slack-ai",        "Business+",   18.0,   15.0, "$15/user/month annually or $18 monthly"),
     ("slack-ai",        "Pro",          8.75,   7.25, "$7.25/user/month when paid annually or $8.75 when paid monthly"),
     ("heygen",          "Creator",     29.0,   24.0, "Creator is $29/month or $24/month billed annually"),
-    ("fathom",          "premium",     20.0,   16.0, "$20/user/month monthly or $16/user/month billed annually"),
+    ("fathom",          "Premium",     20.0,   16.0, "$20/user/month monthly or $16/user/month billed annually"),
     # replit-ai CORRECTED 2026-09-22: the snapshot was refreshed on 2026-09-21 and both figures moved
     # (Core $25/$20 -> $20/$18, and Pro is now quoted as a second pair at $100/$90). The old needles
     # failed the assertion, which is how this was caught — but the script then wrote the stale range
     # to monthly_annual_pairs.json anyway and exited 1, so a run that ignored the exit code would have
     # published a wrong floor. The write is now gated on a clean assertion run.
-    ("replit-ai",       "Core",        20.0,   18.0, "Core: $20/month, or $18/month billed annually"),
-    ("replit-ai",       "Pro",        100.0,   90.0, "Pro: $100/month, or $90/month billed annually"),
-    ("runway",          "Standard",    15.0,   12.0, "Standard $15 monthly or $12/month billed annually"),
-    ("runway",          "Pro",         35.0,   28.0, "Pro $35 monthly or $28/month billed annually"),
-    ("browse-ai",       "Professional", 87.0,   69.0, "$87/month or $69/month billed annually"),
-    ("browse-ai",       "Personal",     48.0,   19.0, "$48/month or $19/month billed annually"),
+    ("replit-ai",       "Core",        20.0,   18.0, "Core $20/month ($18/month billed annually)"),
+    ("replit-ai",       "Pro",        100.0,   90.0, "Pro $100/month ($90 billed annually)"),
+    ("runway",          "Standard",    15.0,   12.0, "Standard is $15/month or $12/month billed annually"),
+    ("runway",          "Pro",         35.0,   28.0, "Pro is $35/month or $28/month billed annually"),
+    ("browse-ai",       "Professional", 87.0,   69.0, "Professional is $87/month or $69/month billed annually"),
+    ("browse-ai",       "Personal",     48.0,   19.0, "Personal monthly is $48/month"),
     ("rows",            "Plus",         8.0,    6.0, "$8/month per user billed monthly or $6/month billed annually"),
     ("descript",        "Hobbyist",    24.0,   16.0, "$24/month or $16/person/month billed annually"),
     ("magicschool",     "Plus",        12.99,   8.33, "$8.33 USD/user/month billed annually or $12.99 USD/month billed monthly"),
-    ("fireflies",       "pro",         18.0,   10.0, "$18/seat/month monthly or $10/seat/month billed annually"),
-    ("otter-ai",        "pro",         16.99,   8.33, "$16.99/user/month monthly or $8.33/user/month billed annually"),
-    ("synthesia",       "Starter",     29.0,   18.0, "$29/month with 1,200 credits/month, or $18/month"),
+    ("fireflies",       "Pro",         18.0,   10.0, "$18/seat/month monthly or $10/seat/month billed annually"),
+    ("otter-ai",        "Pro",         16.99,   8.33, "$16.99/user/month monthly or $8.33/user/month billed annually"),
+    ("synthesia",       "Starter",     19.0,   14.0, "Starter is $19 per month after a $9 first month, or $14/month billed annually"),
 ]
 
 fails = []
@@ -64,7 +64,10 @@ for slug, plan, mon, ann, needle in PAIRS:
         fails.append(f"{slug} {plan}: monthly {mon} not above annual {ann}")
     rows.append((slug, plan, mon, ann, mon / ann, snaps.get(slug, {}).get("date"), present))
 
-rows.sort(key=lambda r: r[4])
+# Browse AI Personal's printed monthly and annual prices are no longer the same
+# credit allowance (confirmed 2026-12-13). Keep the row, leave it out of the statistic.
+EXCLUDED = {("browse-ai", "Personal")}
+rows.sort(key=lambda r: (0 if (r[0], r[1]) not in EXCLUDED else 1, r[4]))
 print("=" * 112)
 print("CURATED same-tier monthly vs annual-monthly pairs — both figures are per-month prices")
 print("=" * 112)
@@ -72,7 +75,7 @@ print(f"{'slug':<15}{'plan':<14}{'monthly$':>10}{'annual$':>10}{'ratio':>8}  {'d
 for slug, plan, mon, ann, r, dt, ok in rows:
     print(f"{slug:<15}{plan:<14}{mon:>10g}{ann:>10g}{r:>8.2f}  {dt:<11}{'yes' if ok else 'MISSING'}")
 
-vals = [r[4] for r in rows]
+vals = [r[4] for r in rows if (r[0], r[1]) not in EXCLUDED]
 print("-" * 112)
 print(f"n                  : {len(vals)}")
 print(f"range              : {min(vals):.2f}x  to  {max(vals):.2f}x")
@@ -108,10 +111,17 @@ if fails:
 out = {"built": date.today().isoformat(), "source": "data/pricing_snapshots.json",
        "method": "curated by hand from each pair's own sentence; sentence re-asserted on every run",
        "pairs": [{"slug": s, "plan": p, "monthly_usd": m, "annual_billed_monthly_usd": a,
-                  "ratio": round(r, 2), "snapshot_date": dt} for s, p, m, a, r, dt, _ in rows],
+                  "ratio": round(r, 2), "snapshot_date": dt,
+                  "include_in_stats": (s, p) not in EXCLUDED,
+                  "status": "verified" if (s, p) not in EXCLUDED else "unverified, last confirmed 2026-09-18"}
+                 for s, p, m, a, r, dt, _ in rows],
        "range_low": round(min(vals), 2), "range_high": round(max(vals), 2),
        "median": round(statistics.median(vals), 2), "n": len(vals),
        "supersedes": "the 1.21x-2.53x / median 1.33x claim published 2026-09-18 (it measured a "
-                     "regex-dependent population of 9 pairs and omitted four pairs below 1.21x)"}
+                     "regex-dependent population of 9 pairs and omitted four pairs below 1.21x)",
+       "supersedes_2026_12_13": "the 1.11x-2.53x / median 1.25x / n=19 claim built 2026-10-16. "
+                                "Synthesia Starter moved from $29/$18 to $19/$14. Browse AI Personal "
+                                "is excluded because its printed monthly and annual prices are no longer "
+                                "the same credit allowance."}
 (S / "data" / "monthly_annual_pairs.json").write_text(json.dumps(out, indent=2))
 print(f"\nwrote data/monthly_annual_pairs.json")

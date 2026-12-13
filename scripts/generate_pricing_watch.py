@@ -209,6 +209,7 @@ def generate(root: Path, tools: list[dict[str, Any]] | None = None, today: str |
 <p class="kicker">Pricing watch · Baseline verified {checked_at}</p>
 <h1>Know when AI prices move.</h1>
 <p class="subhead">Every figure below comes from the vendor's own pricing page, with the date we checked it. We do not guess a missing price. When a re-check finds a change, it lands in the public log.</p>
+<p>Same-tier monthly and annual prices checked 2026-12-13: <a href="/research/ai-subscription-price-gap-2026-12/">AI subscription price gap</a>. <a href="/downloads/ai-subscription-price-gap-2026-12.csv">Download the CSV</a>.</p>
 <p><a class="button button-blue" href="/premium/">Get price alerts with Premium</a><a class="button button-ghost-dark" href="/newsletter/" style="margin-left:8px">Keep, Test, Cut</a></p>
 </div></section>
 <section class="scene scene-light content-hub"><div class="article-shell wide">
