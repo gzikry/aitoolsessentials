@@ -260,6 +260,17 @@ def fix_page(p: Path) -> bool:
             h = h.replace('</body>', f'<script src="{prefix}js/analytics.js" defer></script>\n</body>')
         elif '</html>' in h:
             h = h.replace('</html>', f'<script src="{prefix}js/analytics.js" defer></script>\n</html>')
+    # The $79 checkout events live in one script. Add it only on pages that
+    # link that checkout, and leave every other page's script tags alone.
+    if "7sY6oG3Ed2SF7JZ3eD0x205" in h and "verified-lane.js" not in h:
+        lane_src = re.search(r'<script src="((?:\.\./)*)js/analytics\.js', h)
+        if lane_src:
+            src = lane_src.group(1) + "js/verified-lane.js"
+            h = h.replace(
+                lane_src.group(0),
+                f'<script src="{src}" defer></script>' + lane_src.group(0),
+                1,
+            )
     if 'id="share-row"' not in h and '<footer' in h:
         h = h.replace('<footer', '<div id="share-row" hidden></div>\n  <footer', 1)
 

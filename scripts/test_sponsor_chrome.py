@@ -570,7 +570,7 @@ def _assert_live_tiers(html: str) -> None:
         html,
         '<a class="button button-blue" href="'
         + LIVE_VERIFIED
-        + '" target="_blank" rel="external noopener nofollow">Request a verified listing</a>',
+        + '" target="_blank" rel="external noopener nofollow" data-placement="sponsor-verified">Request a verified listing</a>',
     )
     _lacks(html, "#verified-listing-link")
     _lacks(html, "TODO: replace")
