@@ -31,6 +31,8 @@ _COMPARE_BLOCK = re.compile(
 _MAIN = re.compile(r"<main\b[^>]*>", re.I)
 _HERO = re.compile(r'<section class="review-hero\b[^"]*"[^>]*>.*?</section>', re.S)
 _TITLE = re.compile(r"<title>(.*?)</title>", re.S | re.I)
+_H1 = re.compile(r"<h1\b[^>]*>(.*?)</h1>", re.S | re.I)
+_SITE_SUFFIX = re.compile(r"\s+(?:\||—|–|-)\s+AIToolsEssentials.*$", re.I)
 
 
 def _names(tool: dict) -> tuple[str, str]:
@@ -89,22 +91,68 @@ def tool_breadcrumb_schema(tool: dict, root: Path) -> dict | None:
     return {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": crumbs}
 
 
-def _label(page_html: str, href: str) -> str:
-    match = _TITLE.search(page_html)
-    title = re.sub(r"\s+", " ", match.group(1)).strip() if match else Path(href).stem.replace("-", " ")
-    title = re.sub(r"\s+(\||—|-)\s+AIToolsEssentials.*$", "", title)
-    title = title.replace(" (moved)", "")
-    head = title.split(":", 1)[0].strip()
-    if re.search(r"\bvs\b", head, re.I) and len(head) >= 8:
-        title = head
-    title = title.replace("—", ", ").replace("–", ", ")
-    title = title.replace(" Vs ", " vs ")
-    return title or Path(href).stem.replace("-", " ")
+def _plain_heading(fragment: str) -> str:
+    text = re.sub(r"<[^>]+>", "", fragment)
+    text = html.unescape(text)
+    text = _SITE_SUFFIX.sub("", text)
+    text = text.replace(" (moved)", "")
+    return re.sub(r"\s+", " ", text).strip()
+
+
+def _heading_text(page_html: str, href: str) -> str:
+    """Prefer the h1. A <title> that is a clipped prefix of the h1 is not the label."""
+    h1_match = _H1.search(page_html)
+    title_match = _TITLE.search(page_html)
+    h1 = _plain_heading(h1_match.group(1)) if h1_match else ""
+    title = _plain_heading(title_match.group(1)) if title_match else ""
+    if h1 and title and h1.startswith(title) and len(h1) > len(title):
+        raw = h1
+    elif title:
+        raw = title
+    else:
+        raw = h1
+    if not raw:
+        raw = Path(href).stem.replace("-", " ")
+    head, sep, _tail = raw.partition(":")
+    if sep and re.search(r"\bvs\b", head, re.I) and len(head.strip()) >= 8:
+        raw = head.strip()
+    # An em dash in a title is a subtitle mark, not a comma.
+    raw = re.sub(r"\s*[—–]\s*", ": ", raw)
+    raw = re.sub(r"\s+", " ", raw).strip(" :")
+    raw = raw.replace(" Vs ", " vs ")
+    return raw
+
+
+def _display_names(tools: list[dict]) -> list[tuple[str, str]]:
+    """Slug title-case ('Copy Ai', 'Notebooklm') mapped to the catalog spelling."""
+    pairs: list[tuple[str, str]] = []
+    for tool in tools:
+        slug = tool.get("slug") or ""
+        name = (tool.get("name") or "").strip()
+        if not slug or not name:
+            continue
+        guessed = slug.replace("-", " ").title()
+        if guessed != name:
+            pairs.append((guessed, name))
+    pairs.sort(key=lambda item: len(item[0]), reverse=True)
+    return pairs
+
+
+def _apply_display_names(label: str, names: list[tuple[str, str]]) -> str:
+    for guessed, name in names:
+        label = re.sub(rf"\b{re.escape(guessed)}\b", name, label)
+    return label
+
+
+def _label(page_html: str, href: str, names: list[tuple[str, str]]) -> str:
+    label = _apply_display_names(_heading_text(page_html, href), names)
+    return label or Path(href).stem.replace("-", " ")
 
 
 def _candidate_pages(root: Path, tools: list[dict]) -> list[dict]:
     allowed = allowlist_paths(root)
     by_slug = {tool["slug"]: tool for tool in tools}
+    names = _display_names(tools)
     pages = []
     for href in sorted(allowed):
         if href in {"/articles/", "/comparisons/"}:
@@ -127,7 +175,7 @@ def _candidate_pages(root: Path, tools: list[dict]) -> list[dict]:
             "stem": stem,
             "html": page_html,
             "mentioned": mentioned,
-            "label": _label(page_html, href),
+            "label": _label(page_html, href, names),
         })
     return pages
 

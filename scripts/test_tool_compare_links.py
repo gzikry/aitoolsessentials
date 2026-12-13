@@ -113,6 +113,24 @@ def main() -> None:
                 if href not in allowed:
                     errors.append(f"{slug} Compare line left the allowlist: {href}")
 
+    def compare_text(slug: str) -> str:
+        match = _COMPARE.search((ROOT / "tools" / slug / "index.html").read_text(encoding="utf-8"))
+        return match.group(1) if match else ""
+
+    jasper = compare_text("jasper")
+    if "Jasper vs Copy.ai: same-task pick" not in jasper or " , " in jasper:
+        errors.append(f"jasper compare label is {jasper!r}")
+    for slug in ("fireflies", "otter-ai", "fathom"):
+        line = compare_text(slug)
+        if "an AI meeting workflow" not in line:
+            errors.append(f"{slug} meeting-notes label is cut off")
+    leonardo = compare_text("leonardo-ai")
+    if "Copy.ai vs Leonardo AI" not in leonardo or "Copy Ai" in leonardo or "Leonardo Ai" in leonardo:
+        errors.append(f"leonardo compare label is {leonardo!r}")
+    notebook = compare_text("notebooklm")
+    if "NotebookLM vs You.com" not in notebook or "Notebooklm" in notebook:
+        errors.append(f"notebooklm compare label is {notebook!r}")
+
     if errors:
         raise SystemExit("\n".join(errors[:40]))
     print(f"tool compare links ok ({len(tools)} tools, {len(rows)} re-check links)")
