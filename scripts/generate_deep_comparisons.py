@@ -823,7 +823,7 @@ ARTICLES["elevenlabs-vs-descript-deep-comparison.html"] = {
     "comparison": "elevenlabs-vs-descript.html",
     "title": "ElevenLabs vs Descript: which one for voice, and which for video?",
     "kicker": "Deep comparison",
-    "desc": "Pay ElevenLabs when the file you need is the voice. Pay Descript when the file you need is the edited episode. The free voice plan is not a commercial license. The free editor plan is not the watermark-free export. Do not pay for both unless those are two different jobs.",
+    "desc": "Pay ElevenLabs when the file you need is the voice. Pay Descript when the file you need is the edited episode. The free voice plan is not a commercial license, but a non-commercial publish is allowed if you attribute ElevenLabs. The free editor plan is not the watermark-free export. Do not pay for both unless those are two different jobs.",
     "updated": "2026-12-13",
     "body": """
 <p><strong>Short answer:</strong> buy <a href="../tools/elevenlabs/">ElevenLabs</a> for the voice, the clone, or the API. Buy <a href="../tools/descript/">Descript</a> for the edit, with the voice as one track inside it. The plan prices, the credit and media-hour caps, and the cancel steps are in the 2026-12-13 section below, taken from each vendor's own pages.</p>

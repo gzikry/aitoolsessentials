@@ -15,6 +15,7 @@ OT_CANCEL = "https://help.otter.ai/hc/en-us/articles/23346776714903-Cancel-an-Ot
 OT_TERMS = "https://otter.ai/terms-of-service"
 EL_PRICE = "https://elevenlabs.io/pricing"
 EL_BILL = "https://elevenlabs.io/docs/overview/administration/billing"
+EL_PUBLISH = "https://elevenlabs.io/docs/help-center/legal/can-i-publish-the-content-i-generate-on-the-platform"
 DE_PRICE = "https://www.descript.com/pricing"
 DE_CANCEL = "https://help.descript.com/billing-payments-plans/cancel"
 MK_PRICE = "https://www.make.com/en/pricing"
@@ -135,7 +136,7 @@ ARTICLE_EXTRAS["elevenlabs-vs-descript-deep-comparison.html"] = f"""
 <table class="ledger-table">
 <thead><tr><th>Plan</th><th>Monthly price</th><th>Annual-billed price</th><th>Limits that decide the choice</th><th>Source</th></tr></thead>
 <tbody>
-<tr><td>ElevenLabs Free</td><td>$0</td><td>The pricing FAQ does not list an annual free tier.</td><td>10,000 credits a month. No commercial license. Images only, up to 3 a day. No credit rollover. 1 full seat.</td><td>{L(EL_PRICE, "ElevenLabs pricing")} {L(EL_BILL, "ElevenLabs billing")}</td></tr>
+<tr><td>ElevenLabs Free</td><td>$0</td><td>The pricing FAQ does not list an annual free tier.</td><td>10,000 credits a month. No commercial license. Non-commercial publishing is allowed if the title attributes ElevenLabs. Images only, up to 3 a day. No credit rollover. 1 full seat.</td><td>{L(EL_PRICE, "ElevenLabs pricing")} {L(EL_BILL, "ElevenLabs billing")} {L(EL_PUBLISH, "ElevenLabs publication rules")}</td></tr>
 <tr><td>ElevenLabs Starter</td><td>$6 per month after a $1 first month. The card labels that first month Until Dec 15. The FAQ says the first-month offer can be used once.</td><td>$60 a year, which the FAQ equates to $5 a month. The card also shows $5 a month with 2 months free.</td><td>30,000 credits a month. Commercial license, instant voice cloning, 20 Studio projects. Professional voice cloning is not in this list.</td><td>{L(EL_PRICE, "ElevenLabs pricing")}</td></tr>
 <tr><td>ElevenLabs Creator</td><td>$22 per month after an $11 first month. The FAQ says that first-month offer can be used once.</td><td>$220 a year, equated to $18.33 a month.</td><td>121,000 credits a month. Professional voice cloning is listed here, not on Starter.</td><td>{L(EL_PRICE, "ElevenLabs pricing")}</td></tr>
 <tr><td>ElevenLabs Pro</td><td>$99 a month. The fetched card does not show a first-month discount on Pro.</td><td>$990 a year, equated to $82.50 a month.</td><td>600,000 credits a month. 44.1 kHz PCM via API and 192 kbps audio are listed on Pro.</td><td>{L(EL_PRICE, "ElevenLabs pricing")}</td></tr>
@@ -151,7 +152,7 @@ ARTICLE_EXTRAS["elevenlabs-vs-descript-deep-comparison.html"] = f"""
 <p>Descript's page does not print a currency name next to the dollar signs. Enterprise is custom and is not given a public dollar amount. The Free column is not given an AI-credit number on the paid cards, so this page does not invent one. Recording-session hours on the comparison table read 2 hours, then 5, 15, and 25 hours per month, in the same order as the media-hour row.</p>
 <h2>What the cheaper plan leaves out</h2>
 <ul>
-<li>ElevenLabs Free has no commercial license. The billing doc says paid plans get commercial rights, and Free use is non-commercial with attribution. {L(EL_BILL, "ElevenLabs billing")}</li>
+<li>ElevenLabs Free has no commercial license and cannot be used for any commercial purpose. Paid plans include a commercial license, except for Beta Services. Free output can still be published for a non-commercial purpose if the title includes elevenlabs.io or 11.ai. Eleven Music on Free is attributed as Eleven Music instead. Content made outside a paid subscription always needs that attribution when it is shared non-commercially. {L(EL_PUBLISH, "ElevenLabs publication rules")}</li>
 <li>Instant voice cloning starts on Starter. Professional voice cloning starts on Creator. Free is 10,000 credits and does not roll credits over. {L(EL_PRICE, "ElevenLabs pricing")}</li>
 <li>Starter is one full seat. A third seat is a Scale line (3 seats). Business lists 10. {L(EL_PRICE, "ElevenLabs pricing")}</li>
 <li>Descript Hobbyist export is described as 1080p. Creator's card says 4K. Translation with proofread is on the Business card, not Hobbyist. {L(DE_PRICE, "Descript pricing")}</li>
@@ -162,7 +163,7 @@ ARTICLE_EXTRAS["elevenlabs-vs-descript-deep-comparison.html"] = f"""
 <p>Descript help: log in at web.descript.com or the desktop app, open App Settings, pick the right Drive if you own more than one, open the Plan tab, click Change plan, and choose Downgrade to Free to cancel. A reason is required, then Cancel subscription. You stay on the current plan until the billing cycle ends, then the Drive switches to Free. Projects remain. A top-up balance is kept but cannot be used on Free. The original 12-month expiration on that balance still runs. The article does not state a refund window. Each Drive is billed separately. {L(DE_CANCEL, "Descript cancel help")}</p>
 <h2>Who should skip it</h2>
 <ul>
-<li>Skip ElevenLabs Free if the audio will be published, sold, or used in a product. The billing doc limits Free output to non-commercial use with attribution.</li>
+<li>Skip ElevenLabs Free if the audio will be sold, used in a client project or product, or otherwise published commercially. Keep Free if the publish is non-commercial and the title attributes ElevenLabs as the publication rules require. {L(EL_PUBLISH, "ElevenLabs publication rules")}</li>
 <li>Skip ElevenLabs Starter if you need a professional voice clone or more than 30,000 credits. Professional voice cloning is listed on Creator, at 121,000 credits.</li>
 <li>Skip Descript Hobbyist if the export has to be 4K, the episode runs past 10 media hours, or you need translation proofread. Those are Creator and Business lines on the pricing cards.</li>
 </ul>
