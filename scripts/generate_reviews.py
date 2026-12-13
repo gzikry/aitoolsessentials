@@ -15,6 +15,7 @@ from affiliate_util import approved_programs, public_affiliate_href, product_lin
 from badge_ledger import CITE_STYLE, cite_drawer_html
 from enhance_structured_data import software_schema_for_tool, valid_rating_value
 from redact import mask_personal
+from sourced_limits_20261213 import TOOL_FAQS, TOOL_LEADS, TOOL_SECTIONS
 
 
 def _source_record(root: Path, slug: str):
@@ -276,7 +277,7 @@ def generate_review_page(root: Path, tool: dict, tools: list, today: str) -> Non
     rationale_html = f'<p class="rating-rationale">{_rat}</p>' if _rat else ''
     trial_checklist = tool.get('trial_checklist', '')
     best_plan = tool.get('best_plan', '')
-    faq = tool.get('faq', [])
+    faq = list(tool.get('faq', [])) + list(TOOL_FAQS.get(slug, []))
     faq_html = ''
     for q, a in faq:
         faq_html += f'<details><summary>{q}</summary><p>{a}</p></details>\n'
@@ -371,6 +372,8 @@ def generate_review_page(root: Path, tool: dict, tools: list, today: str) -> Non
             visit_fineprint = '<p class="pricing-fineprint">Affiliate link — we may earn a commission at no cost to you. See our <a href="../../legal/affiliate-disclosure.html">disclosure</a>.</p>'
 
     visit_note_html = f'<span>{visit_note}</span>' if visit_note else ''
+    hero_lead = TOOL_LEADS.get(slug, summary)
+    limit_section = TOOL_SECTIONS.get(slug, '')
 
     html = f'''<!doctype html>
 <html lang="en">
@@ -402,7 +405,7 @@ def generate_review_page(root: Path, tool: dict, tools: list, today: str) -> Non
 <section class="review-hero scene scene-light">
 <p class="kicker light">{category}</p>
 <h1>{name} review</h1>
-<p>{summary}</p>
+<p>{hero_lead}</p>
 <p class="last-updated">Editorial review · Updated {today} · <a href="../../legal/testing-protocol.html">Hands-on result not yet published</a></p>
 </section>
 
@@ -450,7 +453,7 @@ def generate_review_page(root: Path, tool: dict, tools: list, today: str) -> Non
 <p>{compare_para}</p>
 <h2>How we evaluated</h2>
 {rationale_html}<p>We don't publish an editorial score until we have tested a tool hands-on, and we have not tested {name} yet. This review uses the vendor's published pricing and documentation, benchmark data where the exact model is identifiable, and the trial checklist above. See <a href="../../methodology/">how we review</a>, the <a href="../../evidence/">evidence log</a>, and our <a href="../../benchmarks/">benchmark policy</a>.</p>
-{best_plan_html}<h2>Frequently asked questions</h2>
+{best_plan_html}{limit_section}<h2>Frequently asked questions</h2>
 <div class="faq-list">
 {faq_html}</div>
 {cite_drawer_html(tool, source_record)}
