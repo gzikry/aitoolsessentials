@@ -18,6 +18,27 @@ _MAIN_RE = re.compile(r"<main\b[^>]*>.*?</main>", re.S)
 _DATE_RE = re.compile(r"^(\d{1,2}) ([A-Z][a-z]{2}) (\d{4})$")
 _MONTHS = {m: i for i, m in enumerate("Jan Feb Mar Apr May Jun Jul Aug Sep Oct Nov Dec".split(), 1)}
 
+# Pages whose prices we re-check. Each line says what that page answers.
+# The research note is included only when the page is on disk.
+RECHECK = (
+    ("/articles/fireflies-vs-otter-deep-comparison.html", "Fireflies vs Otter",
+     "Which meeting recorder to pay for, and how transcription, integrations, and CRM search differ."),
+    ("/articles/elevenlabs-vs-descript-deep-comparison.html", "ElevenLabs vs Descript",
+     "Which tool is for generating voice, which is for editing the video, and what each plan includes."),
+    ("/articles/make-vs-n8n-deep-comparison.html", "Make vs n8n",
+     "Which automation platform to pay for, including hosting, plan price, and how long each one takes to learn."),
+    ("/articles/heygen-vs-synthesia-deep-comparison.html", "HeyGen vs Synthesia",
+     "Which avatar video tool to pay for, across credits, languages, team training, and commercial rights."),
+    ("/tools/descript/", "Descript",
+     "Current Descript plans, including the free allowance and the paid media-hour and AI credit limits."),
+    ("/tools/gamma/", "Gamma",
+     "Current Gamma plans, including the free credit allowance and what a paid seat adds for decks and documents."),
+    ("/pricing-watch/", "Pricing Watch",
+     "Dated price snapshots for the tools on this site, and the log of prices that changed."),
+    ("/research/ai-subscription-price-gap-2026-12/", "AI subscription price gap",
+     "How much more monthly AI plans cost than the same plan billed annually."),
+)
+
 # Pages people open most often. Each line says who the page is for, in plain words.
 POPULAR = (
     ("/comparisons/chatgpt-vs-claude.html", "ChatGPT vs Claude", "Two general assistants. Which one to pay for if you only want one."),
@@ -47,9 +68,25 @@ def _latest_changes(limit: int = 4) -> list[tuple[str, str, str, str]]:
     return out
 
 
+def _page_exists(root: Path, href: str) -> bool:
+    rel = href.lstrip("/")
+    if href.endswith(".html"):
+        return (root / rel).is_file()
+    folder = rel.rstrip("/")
+    return (root / folder / "index.html").is_file() or (root / rel).is_file()
+
+
+def recheck_rows(root: Path) -> list[tuple[str, str, str]]:
+    return [row for row in RECHECK if _page_exists(root, row[0])]
+
+
 def body(root: Path) -> str:
     from inject_price_alerts import signup_block
 
+    recheck = "".join(
+        f'<li><a href="{href}"><strong>{html.escape(title)}</strong><span>{html.escape(line)}</span></a></li>'
+        for href, title, line in recheck_rows(root)
+    )
     cards = "".join(
         f'<li><a href="{href}"><strong>{html.escape(title)}</strong><span>{html.escape(line)}</span></a></li>'
         for href, title, line in POPULAR
@@ -75,6 +112,10 @@ def body(root: Path) -> str:
         "</form>"
         '<p class="home-intro-links"><a href="/tools/">Browse all tools</a> \u00b7 '
         '<a href="/stack-audit.html">Check what you already pay for</a></p>'
+        "</section>"
+        '<section class="home-section" aria-labelledby="home-recheck">'
+        '<h2 id="home-recheck">Prices we re-check</h2>'
+        f'<ul class="home-cards">{recheck}</ul>'
         "</section>"
         '<section class="home-section" aria-labelledby="home-popular">'
         '<h2 id="home-popular">Popular comparisons</h2>'
