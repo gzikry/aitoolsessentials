@@ -14,6 +14,7 @@ import re
 from pathlib import Path
 
 from page_ctas import keepcut_signup
+from sourced_limits_20261213 import ARTICLE_EXTRAS
 
 ROOT = Path(__file__).resolve().parents[1]
 DOMAIN = "https://aitoolsessentials.com"
@@ -641,10 +642,10 @@ ARTICLES["heygen-vs-synthesia-deep-comparison.html"] = {
     "comparison": "heygen-vs-synthesia.html",
     "title": "HeyGen vs Synthesia: which AI avatar video tool should you pay for?",
     "kicker": "Deep comparison",
-    "desc": "HeyGen or Synthesia for AI avatar video? A consent-and-credits comparison across avatar quality, languages, team training use, and commercial rights.",
-    "updated": "2026-08-31",
+    "desc": "Pay HeyGen when a specific person has to stay on screen. Pay Synthesia when the job is stock avatars and a shared credit pool. Both free plans are short and watermarked. Do not clone anyone without their consent, and do not pay for both unless training videos and a personal avatar are different jobs.",
+    "updated": "2026-12-13",
     "body": """
-<p><strong>Short answer:</strong> both turn a script into a talking-head video, and the paid decision hinges on <em>who the avatar is</em>. <a href="../tools/synthesia/">Synthesia</a> leans toward polished stock avatars, brand kits, and corporate training at scale. <a href="../tools/heygen/">HeyGen</a> leans toward avatar <em>cloning</em> — you or your spokesperson, plus strong translation/dubbing of real footage. Pick Synthesia for standardized training content across a company; pick HeyGen when the person on screen needs to be a specific human. Credits meter both, so budget by video count, not by month.</p>
+<p><strong>Short answer:</strong> choose <a href="../tools/synthesia/">Synthesia</a> when the face can be a stock avatar and a team will share the credits. Choose <a href="../tools/heygen/">HeyGen</a> when the face has to be a specific person. Both free plans are short and watermarked. The seat prices, minute caps, and cancel rules are in the 2026-12-13 section below. Do not put someone's likeness on screen without that person's permission.</p>
 
 <h2>The weekly-workflow test</h2>
 <ol>
@@ -740,10 +741,10 @@ ARTICLES["make-vs-n8n-deep-comparison.html"] = {
     "comparison": "zapier-vs-make-vs-n8n.html",
     "title": "Make vs n8n: which automation platform fits you?",
     "kicker": "Deep comparison",
-    "desc": "Make or n8n for automation? A one-evening build test across the same three workflows - with the hosting, pricing, and learning-curve differences that actually decide it.",
-    "updated": "2026-08-31",
+    "desc": "Pay Make if you want a hosted visual builder and can accept a credit per action. Pay n8n if you want a charge per workflow run, or you will self-host. Make's free plan is a small credit pool with a cap on live scenarios. n8n Cloud starts as a trial, not a standing free plan. Build the same workflow in both before you subscribe.",
+    "updated": "2026-12-13",
     "body": """
-<p><strong>Short answer:</strong> <a href="../tools/make/">Make</a> if you want visual workflow building with fast time-to-first-automation and a huge app library - no servers to think about. <a href="../tools/n8n/">n8n</a> if you want code-level control, self-hosting, and per-workflow scale without per-operation pricing anxiety. Both have free tiers; build the same three workflows in each before choosing.</p>
+<p><strong>Short answer:</strong> choose <a href="../tools/make/">Make</a> for a hosted canvas and a credit each time a module acts. Choose <a href="../tools/n8n/">n8n</a> when the bill should follow a finished workflow run, or when the workflow has to live on your own server. The euro and dollar figures, and what the cheap plan refuses to do, are in the 2026-12-13 table below.</p>
 <h2>The one-evening build test</h2>
 <ol>
 <li><strong>Webhook to notify:</strong> receive a webhook and send a notification to email/Slack. Baseline - both should nail this in minutes.</li>
@@ -781,10 +782,10 @@ ARTICLES["fireflies-vs-otter-deep-comparison.html"] = {
     "comparison": "fireflies-vs-otter-ai.html",
     "title": "Fireflies vs Otter: which meeting recorder for your stack?",
     "kicker": "Deep comparison",
-    "desc": "Fireflies or Otter for meeting notes? A one-week test protocol - transcription quality, integrations, and the search/CRM differences that decide it.",
-    "updated": "2026-08-31",
+    "desc": "Pay for Fireflies if the notes have to reach a CRM or a shared archive. Pay for Otter if one person needs a readable transcript and can live with the free cap. Do not pay for both until a week of your own meetings shows one of them failing.",
+    "updated": "2026-12-13",
     "body": """
-<p><strong>Short answer:</strong> <a href="../tools/fireflies/">Fireflies</a> if meetings roll into CRM and team workflows - its integrations and conversation analytics are built for that. <a href="../tools/otter-ai/">Otter</a> if you want the best standalone transcript experience for individuals and small teams. Both have free tiers; run the one-week test before paying.</p>
+<p><strong>Short answer:</strong> choose <a href="../tools/fireflies/">Fireflies</a> when the meeting has to land in a team or CRM workflow. Choose <a href="../tools/otter-ai/">Otter</a> when you want the transcript for yourself and the free limits are enough. The dollar amounts and the caps that make that choice are in the 2026-12-13 table below, each with the vendor page they came from.</p>
 <h2>The one-week test</h2>
 <ol>
 <li>Install both. Let each record your real meetings for one week (check local recording-consent rules first).</li>
@@ -822,10 +823,10 @@ ARTICLES["elevenlabs-vs-descript-deep-comparison.html"] = {
     "comparison": "elevenlabs-vs-descript.html",
     "title": "ElevenLabs vs Descript: which one for voice, and which for video?",
     "kicker": "Deep comparison",
-    "desc": "ElevenLabs or Descript for voice work? A 10-minute blind test across narration and dubbing - plus when Descript is the better home for the whole edit.",
-    "updated": "2026-08-31",
+    "desc": "Pay ElevenLabs when the file you need is the voice. Pay Descript when the file you need is the edited episode. The free voice plan is not a commercial license. The free editor plan is not the watermark-free export. Do not pay for both unless those are two different jobs.",
+    "updated": "2026-12-13",
     "body": """
-<p><strong>Short answer:</strong> <a href="../tools/elevenlabs/">ElevenLabs</a> if voice is the job - the most natural, expressive text-to-speech on the market, dubbing, and cloning for narration-heavy work. <a href="../tools/descript/">Descript</a> if voice is one part of a bigger edit - it wraps TTS inside a full audio/video editor with transcription, so you fix the timeline and the words together. Run the 10-minute blind test before paying.</p>
+<p><strong>Short answer:</strong> buy <a href="../tools/elevenlabs/">ElevenLabs</a> for the voice, the clone, or the API. Buy <a href="../tools/descript/">Descript</a> for the edit, with the voice as one track inside it. The plan prices, the credit and media-hour caps, and the cancel steps are in the 2026-12-13 section below, taken from each vendor's own pages.</p>
 <h2>The 10-minute blind test</h2>
 <ol>
 <li>Take one 150-word script you actually need (a narration, an ad, an explainer).</li>
@@ -1240,7 +1241,8 @@ def _build_page(fname: str, article: dict) -> str:
     desc = article["desc"]
     updated = article["updated"]
     comparison_href = f"../comparisons/{article['comparison']}"
-    faq_pairs = re.findall(r"<h3>(.*?)</h3>\s*<p>(.*?)</p>", article["body"], flags=re.S)
+    body = article["body"] + ARTICLE_EXTRAS.get(fname, "")
+    faq_pairs = re.findall(r"<h3>(.*?)</h3>\s*<p>(.*?)</p>", body, flags=re.S)
     faq_schema = json.dumps(
         {
             "@context": "https://schema.org",
@@ -1295,7 +1297,7 @@ def _build_page(fname: str, article: dict) -> str:
 <h1>{esc(title)}</h1><p>{esc(desc)}</p>
 <p class="last-updated">Editorial comparison · Last checked {updated} · <a href="{comparison_href}">Jump to the side-by-side data table</a></p>
 <div class="actions"><a class="button button-blue" href="{comparison_href}">Compare {esc(a_name)} vs {esc(b_name)} data</a><a class="button button-dark" href="../compare-shortlist.html">Build a shortlist</a></div></section>
-<section class="scene scene-light"><article class="article-shell">{article['body']}
+<section class="scene scene-light"><article class="article-shell">{body}
 <p style="margin-top:24px;padding:16px;background:#f6f8fa;border-left:3px solid #0071E3"><strong>Related:</strong> <a href="../comparisons/{article['comparison']}">{esc(a_name)} vs {esc(b_name)} comparison</a> · <a href="../tools/{a_slug}/">{esc(a_name)} review</a> · <a href="../tools/{b_slug}/">{esc(b_name)} review</a> · <a href="../newsletter/">Keep, Test, Cut</a></p>
 </article></section>
 <section class="newsletter-panel"><div><span>AI Tool Evaluation Scorecard</span><h2>Decide with evidence, not demos</h2>
