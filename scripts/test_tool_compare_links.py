@@ -22,6 +22,7 @@ REQUIRED = (
     "/tools/descript/",
     "/tools/gamma/",
     "/pricing-watch/",
+    "/research/ai-subscription-price-gap-2026-12/",
 )
 RESEARCH = "/research/ai-subscription-price-gap-2026-12/"
 _COMPARE = re.compile(
@@ -34,8 +35,8 @@ _HREF = re.compile(r'href="([^"]+)"')
 def main() -> None:
     errors: list[str] = []
     home = (ROOT / "index.html").read_text(encoding="utf-8")
-    if RESEARCH in home:
-        errors.append("homepage links the missing research price-gap page")
+    if home.count(f'href="{RESEARCH}"') < 2:
+        errors.append("homepage dropped the price-gap link or the re-check card")
     intro_at = home.find('class="home-section home-intro"')
     recheck_at = home.find('id="home-recheck"')
     popular_at = home.find('id="home-popular"')
