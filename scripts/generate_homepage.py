@@ -112,6 +112,8 @@ def body(root: Path) -> str:
         "</form>"
         '<p class="home-intro-links"><a href="/tools/">Browse all tools</a> \u00b7 '
         '<a href="/stack-audit.html">Check what you already pay for</a></p>'
+        '<p class="home-intro-links"><a href="/founders/">Submitting an AI tool? '
+        "Free queue, or a $79 optional fast lane.</a></p>"
         "</section>"
         '<section class="home-section" aria-labelledby="home-recheck">'
         '<h2 id="home-recheck">Prices we re-check</h2>'

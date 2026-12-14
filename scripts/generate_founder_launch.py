@@ -68,8 +68,11 @@ def active_launches(data: dict, today: _dt.date) -> list[dict]:
 def _button(product: dict, contact: str) -> str:
     url = (product.get("payment_url") or "").strip()
     if url:
+        placement = ""
+        if product.get("key") == "verified":
+            placement = ' data-placement="founders-verified"'
         return (
-            f'<a class="button button-blue" href="{_esc(url)}" target="_blank" rel="{_EXTERNAL_REL}">'
+            f'<a class="button button-blue" href="{_esc(url)}" target="_blank" rel="{_EXTERNAL_REL}"{placement}>'
             f"Pay {_esc(product['price'])} for the {_esc(product['name'].lower())}</a>"
         )
     subject = quote(f"{product['name']} ({product['price']})")

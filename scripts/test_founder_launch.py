@@ -47,6 +47,8 @@ def test_live_links_render_as_checkouts() -> None:
     ):
         if url not in html:
             _fail(f"committed product link {url} should render as a checkout")
+    if 'data-placement="founders-verified"' not in html:
+        _fail("verified checkout is missing data-placement")
     if "mailto:contact@aitoolsessentials.com?subject=Launch-day%20feature" in html:
         _fail("launch feature has a live link and should not be an email request")
 
