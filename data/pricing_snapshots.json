@@ -104,8 +104,8 @@
       "digest": "Official pricing page lists Chat at US$29/month or US$24/month billed US$288 annually, with 5 seats and unlimited words and projects in Chat. Growth is US$1,000/month billed annually with 75 seats and"
     },
     "ideogram": {
-      "date": "2026-10-01",
-      "digest": "Free includes 10 slow credits weekly. Plus is $15/month billed annually with 1,000 priority credits; Pro is $42/month billed annually with 3,500 priority credits; Team is $20/user/month billed annuall"
+      "date": "2026-12-15",
+      "digest": "Pricing checked 2026-12-15. A new signup without a creator badge starts with zero weekly credits. Weekly credits reset every Saturday at 00:00 UTC. Plus is $20/month or $15/month billed yearly ($180/year) for 2,400 credits; Pro is $60/month or $42/month billed yearly ($504/year) for 7,500; Team is $30 per user/month or $20 per user/month billed yearly ($240 per user/year) for 3,600 credits per user, and the team plan needs at least 2 users."
     },
     "imagesv2": {
       "date": "2026-10-22",
@@ -1131,6 +1131,13 @@
       "previous_check": "2026-09-18",
       "new_check": "2026-12-13",
       "note": "Browse AI: recorded pricing updated since the 2026-09-18 check, re-verified 2026-12-13."
+    },
+    {
+      "slug": "ideogram",
+      "detected": "2026-12-15",
+      "previous_check": "2026-10-01",
+      "new_check": "2026-12-15",
+      "note": "Ideogram: recorded pricing updated since the 2026-10-01 check, re-verified 2026-12-15. A new signup without a creator badge starts with zero weekly credits. Weekly credits reset every Saturday at 00:00 UTC."
     }
   ],
   "updated": "2026-12-13"

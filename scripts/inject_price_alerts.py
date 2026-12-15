@@ -87,6 +87,8 @@ def _sentence(name: str, hub: bool) -> str:
     names = [n.strip() for n in name.split(" vs ") if n.strip()] or [name]
     who = names[0] if len(names) == 1 else ", ".join(names[:-1]) + " or " + names[-1]
     safe = html.escape(who, quote=True)
+    if who == "Ideogram":
+        return f"Get an email when {safe} changes its prices or credits."
     return f"Get an email when {safe} changes its prices, credits or free plan."
 
 

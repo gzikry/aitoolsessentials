@@ -213,18 +213,19 @@ ARTICLES["is-synthesia-worth-it.html"] = {
 
 ARTICLES["is-ideogram-worth-it.html"] = {
     "title": "Is Ideogram worth it?",
-    "desc": "Whether Ideogram's paid tiers are worth it — text-in-images quality, credit economics, and who should stay free.",
+    "desc": "Whether Ideogram's paid tiers are worth it: text in images, credit economics, and who should pay.",
     "body": """
-<p><strong>Short answer:</strong> worth it if your images contain words — social graphics, thumbnails, posters — because legible rendered text is Ideogram's signature strength and it pays for itself the first time a client asks for a poster. Not worth it for pure illustration (Midjourney usually wins) or casual generation (the free tier covers it).</p>
+<p><strong>Short answer:</strong> worth it if your images contain words, social graphics, thumbnails, posters, because legible rendered text is Ideogram's signature strength. Not worth it for pure illustration, where Midjourney usually wins, or for a one-off you hoped to make without paying. A new signup without a creator badge starts with zero weekly credits. Weekly credits reset every Saturday at 00:00 UTC.</p>
 <h2>What the paid plan actually buys</h2>
-<ul><li>Priority credits per month with faster generation</li><li>Higher-resolution downloads and additional features vs free</li><li>Team seats on team tiers</li></ul>
+<ul><li>Plus is $20 a month, or $15 a month billed yearly, for 2,400 credits</li><li>Pro is $60 a month, or $42 billed yearly, for 7,500 credits</li><li>Team is $30 per user a month, or $20 billed yearly, for 3,600 credits per user, and needs at least two users</li></ul>
 <p>Verified tiers: <a href="../tools/ideogram/">Ideogram review</a> · the taste test in <a href="midjourney-vs-ideogram-deep-comparison.html">Midjourney vs Ideogram</a>.</p>
 <h2>A one-week test</h2>
-<p>Run your real text-in-image briefs (a menu board, an ad headline, a thumbnail) on free first. If the lettering quality is there but credits run out mid-week, the entry paid tier is the obvious buy; if outputs are unusable on your briefs, no tier fixes that.</p>
+<p>Buy a small pay-as-you-go pack, or one month of Plus, and run real text-in-image briefs (a menu board, an ad headline, a thumbnail). If the lettering is usable and you would do this every week, Plus is the sensible buy. If the outputs are unusable on your briefs, more credits will not fix that. A new signup without a creator badge starts with zero weekly credits.</p>
 <h2>When it is NOT worth it</h2>
-<ul><li>Pure art and concept work — a style-first tool wins</li><li>Casual or one-image-a-month usage</li><li>Client work before verifying current commercial terms</li></ul>
+<ul><li>Pure art and concept work, where a style-first tool wins</li><li>A single image every few months, where pay as you go costs less than a subscription</li><li>Client work before you have read the current terms</li></ul>
 <p class="monetization-note">Plan structure checked against official sources. Confirm current prices on the vendor page before purchasing.</p>""",
 }
+
 
 ARTICLES["is-leonardo-ai-worth-it.html"] = {
     "title": "Is Leonardo AI worth it?",
