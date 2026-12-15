@@ -1116,6 +1116,25 @@ a:focus-visible, .button:focus-visible { outline: 2px solid var(--blue-light); o
   .review-content h2 { font-size:28px; }
 }
 
+/* Every review includes a buying-decision table. The global table floor is
+   720px, and below 980px the review grid is one column whose minimum is the
+   table's min-content. On a phone that stretches the column past the viewport
+   and the page clips it. Let that table shrink and wrap instead. */
+@media (max-width: 980px) {
+  .review-layout { min-width: 0; }
+  .review-layout table {
+    min-width: 0;
+    width: 100%;
+  }
+  .review-content th,
+  .review-content td,
+  .review-content .official-source-card p,
+  .review-content .faq-list p,
+  .review-content .source-notes {
+    overflow-wrap: anywhere;
+  }
+}
+
 
 /* Hardware compatibility and purchase guide */
 .hardware-hero { max-width: 980px; margin:0 auto; padding:88px 28px 68px; text-align:center; }
