@@ -1,0 +1,48 @@
+KEEP, TEST, CUT · Issue 14 · Tue 15 Dec 2026
+
+Otter Pro costs double when you pay monthly
+On 13 Dec, the same Otter seat cost more than twice as much month to month as it did billed yearly, the widest gap we found.
+
+THIS WEEK'S CALL: OTTER.AI PRO
+KEEP: Pro billed yearly at $8.33 a month, checked 13 Dec, if Otter's in most of your meetings.
+TEST FIRST: Basic, free with 300 minutes a month, before paying anything.
+CUT: Pro at $16.99 month to month past month three.
+
+Otter's Pro seat had two prices on our 13 Dec check. Month to month, it was $16.99. Billed yearly, it was $8.33 a month. Same plan, same 1,200 recording minutes, same 90-minute cap per meeting. You pay a little over double for the right to leave.
+
+We reread 19 plan pairs that day for our price-gap table, and Otter's was the widest of the 18 pairs we could match. The median was 1.25, so the typical monthly price runs about a quarter above the yearly rate. Otter's is 2.04. Fireflies Pro came next at $18 against $10. Descript Hobbyist was $24 against $16.
+
+MONTHLY IS WHAT YOU PAY TO KEEP THE DOOR OPEN
+
+That's not a scam. It's a fee for flexibility, and sometimes it's worth it. If you're three weeks into a new job and don't know whether your calls even get recorded, $16.99 for one month is cheap information.
+
+The trouble starts in month four. By then you know Otter's in every standup, and you're still paying for the option to quit. Month to month, you're paying more than two yearly seats would cost. Nobody's charging you for the meetings. They're charging you for not deciding.
+
+So go in this order. Start on Basic, which is free with 300 minutes a month and 30 minutes per conversation. If you hit the cap, pay for one month of Pro. If you're still using it when that month ends, switch to yearly that week, not at renewal.
+
+Students with a .edu address saw $13.59 monthly or $6.67 a month billed yearly on our 1 Dec check. Same logic, smaller numbers. If your team's on Business, the gap's narrower but still there: $30 a month or $19.99 billed yearly on the 13 Dec check.
+
+A CHEAPER YEARLY CARD CAN BE A SMALLER PLAN
+
+Don't take every gap at face value, though. Browse AI's Personal card read $48 a month or $19 a month billed yearly on 13 Dec. That looks like paying well under half. It isn't. The $48 buys 2,000 credits a month. The $19 buys 12,000 credits a year, which is half as many. Browse AI's own monthly card says yearly billing saves $120 a year at the same volume, and it doesn't print that yearly rate. We left it out of the median for that reason.
+
+Before you move anything to yearly, put the two allowances side by side: minutes, credits, seats. If they match, the yearly price is a real discount. If they don't, you're comparing two plans that share a name.
+
+PRICING WATCH
+- Otter.ai Pro (https://aitoolsessentials.com/tools/otter-ai/) · $16.99/mo monthly; $8.33/mo billed yearly · 13 Dec · Widest gap
+- Browse AI Personal (https://aitoolsessentials.com/tools/browse-ai/) · $48/mo for 2,000 credits a month; $19/mo yearly is 12,000 credits a year · 13 Dec · Allowance changed
+- Runway (https://aitoolsessentials.com/tools/runway/) · Standard $15/mo or $12/mo yearly; Pro $35 or $28; Black Friday first-year rates gone · 13 Dec · Promo ended
+- Slack AI (https://aitoolsessentials.com/tools/slack-ai/) · Pro $8.75/mo monthly, $7.25 yearly; 50% off three months on eligible Pro and Business+ · 13 Dec · Promo
+Every row is from the vendor's own pricing page on the date shown. The full log is on Pricing Watch (https://aitoolsessentials.com/pricing-watch/).
+
+WORTH A LOOK
+Fathom (https://aitoolsessentials.com/tools/fathom/) is the one to try before you pay Otter anything. On our 13 Dec check, its free plan covered unlimited recordings, transcription and storage, with instant AI summaries, clips and search. Premium was $20 a month or $16 a month billed yearly, and that's where the advanced summaries, AI action items and the meeting assistant live. Its gap is a plain 1.25, right on the median. Two catches: free doesn't make every AI feature unlimited, and the Team and Business plans need at least two users. We haven't run it ourselves yet. Record a week of real calls on the free plan, then ask whether the summaries saved you from rewatching anything.
+
+ONE THING TO DO THIS WEEK
+Open your card statement and find every AI tool you've paid for monthly three months running. Those are the ones you've already decided to keep. For each, open the vendor's pricing page, flip the billing toggle and check two things: the yearly per-month price, and whether the allowance is the same. Switch only where both line up. Then run the free Stack Audit (https://aitoolsessentials.com/stack-audit.html) to catch seats that overlap before you lock any of them in for a year.
+
+Got a question about a tool on your card? Write to aitoolsessentials@gmail.com.
+— AIToolsEssentials
+
+You’re getting this because you subscribed to Keep, Test, Cut at aitoolsessentials.com. Past issues: https://aitoolsessentials.com/newsletter/  Get it free: https://aitoolsessentials.com/subscribe/
+AIToolsEssentials, 1090 West Foothill, Claremont, CA 91711 · Unsubscribe: {{{RESEND_UNSUBSCRIBE_URL}}}
