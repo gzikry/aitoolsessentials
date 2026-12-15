@@ -1414,7 +1414,7 @@
     "description": "AI image generation with strong text rendering and style variety.",
     "url": "https://ideogram.ai",
     "affiliate_url": "https://ideogram.ai",
-    "pricing": "Freemium; paid tiers for higher resolution and commercial use.",
+    "pricing": "Paid plans and pay-as-you-go credits. A new signup without a creator badge starts with zero weekly credits.",
     "features": [
       "Text rendering inside generated images (its main differentiator)",
       "Multiple models (4.0, 3.0, 2a) with Turbo/Balanced/Quality rendering",
@@ -1427,28 +1427,29 @@
       "adobe-firefly",
       "leonardo-ai"
     ],
-    "verdict": "Best for readable text-in-image and fast concept iterations.",
-    "checked_date": "2026-08-28",
+    "verdict": "Best when the image has to contain readable text, and you are ready to pay for the credits.",
+    "checked_date": "2026-12-15",
     "sources": [
-      "https://ideogram.ai"
+      "https://ideogram.ai",
+      "https://docs.ideogram.ai/plans-and-billing/available-plans"
     ],
     "faq": [
       [
         "Is Ideogram free?",
-        "Yes \u2014 Ideogram offers a free tier with limited daily generations. Paid plans unlock higher resolution, more generations, and commercial use rights."
+        "A new signup without a creator badge starts with zero weekly credits. Weekly credits reset every Saturday at 00:00 UTC. Eligible accounts created before 26 Nov 2026 keep 30 credits a week. Leading, Top and Elite Creator badges get 250, 500 and 1,250 credits a week. Otherwise you buy pay-as-you-go credits or a Plus, Pro or Team plan: Plus is $20 a month or $15 a month billed yearly for 2,400 credits, Pro is $60 or $42 billed yearly for 7,500, and Team is $30 per user or $20 billed yearly for 3,600 credits per user. Pricing checked 2026-12-15: https://docs.ideogram.ai/plans-and-billing/available-plans."
       ],
       [
         "Can I use Ideogram images commercially?",
-        "Check the official pricing page for current commercial use terms, as they vary by plan tier."
+        "The plans page does not grant a blanket commercial license. Plus, Pro and Team keep new images private until you publish them. Images made with pay-as-you-go credits or weekly credits are public. Read the current terms before client work."
       ],
       [
         "Does Ideogram support text in images?",
-        "Yes \u2014 Ideogram is known for rendering legible text within generated images, which is a key differentiator from many competitors."
+        "Yes, Ideogram is known for rendering legible text within generated images, which is a key differentiator from many competitors."
       ]
     ],
     "summary": "AI image generation with strong text rendering and style variety.",
-    "price": "Free plan; Plus $15/mo ($180/yr); Pro $42/mo ($504/yr); Team $20/user/mo",
-    "pricing_checked_date": "2026-09-12",
+    "price": "Pay as you go; Plus $20/mo or $15/mo yearly (2,400 credits); Pro $60/mo or $42/mo yearly (7,500); Team $30/user/mo or $20/user yearly (3,600 per user). New accounts start with zero weekly credits unless they hold a creator badge.",
+    "pricing_checked_date": "2026-12-15",
     "hands_on_status": "protocol_ready_not_published",
     "hands_on_priority": "standard",
     "key_features": [
@@ -1466,19 +1467,19 @@
       "Ad resizing and background removal"
     ],
     "pros": [
-      "Best-in-class text rendering for a diffusion image model",
-      "Free plan with weekly slow credits, so you can evaluate before paying",
-      "Inexpensive entry point ($15/month Plus with 1,000 priority credits)"
+      "Readable text inside images, which is the job most other image models still miss",
+      "Pay as you go if you only need a few images, or Plus at $20 a month ($15 a month on the yearly plan) for 2,400 credits",
+      "Plus, Pro and Team can keep using Ideogram's own models in a slower queue after the monthly credits run out"
     ],
     "cons": [
-      "Priority credits do not roll over between billing cycles",
-      "Free tier is slow-queue only with limited weekly credits",
-      "Unused subscription credits expire; only paid top-ups carry over",
-      "No free trial or discount on subscription plans"
+      "A new signup without a creator badge starts with zero weekly credits",
+      "Weekly credits, where an account still has them, reset every Saturday at 00:00 UTC",
+      "Monthly plan credits reset on the renewal date and do not roll over. Credits you buy on top do",
+      "The slower queue after monthly credits run out covers Ideogram's own models only. Edits, video, partner models, reference images and custom training still spend credits"
     ],
-    "trial_checklist": "Generate one image whose value depends on readable text (a poster or ad) rather than a pretty generic scene, since text rendering is the reason to pick Ideogram over alternatives. Note how many priority credits that took and whether the result was usable without manual retouching. Then generate the same prompt on the free slow queue to see whether the wait is tolerable at your volume, and check whether the commercial-use terms on the official pricing page cover your intended use.",
+    "trial_checklist": "Generate one image whose value depends on readable text (a poster or an ad), since that is the reason to pick Ideogram. The run button shows the credit cost before you start. A new signup without a creator badge starts with zero weekly credits, so budget a small pay-as-you-go purchase or one month of Plus before you judge the output. Then check whether private generation matters for that image: pay-as-you-go results are public, and private generation starts on Plus.",
     "rating": 4.4,
-    "rating_rationale": "Job fit 5 - image generation where legible text matters is a repeated, high-value workflow that most diffusion models handle badly. Output quality 5 - the strongest text rendering in the category and the reason to choose it. Adoption 4 - templates and a community gallery lower the learning curve. Cost 4 - $15/month entry with a usable free tier, marked down because priority credits expire each cycle and only paid top-ups carry over."
+    "rating_rationale": "Job fit 5 - image generation where legible text matters is a repeated, high-value workflow that most diffusion models handle badly. Output quality 5 - the strongest text rendering in the category and the reason to choose it. Adoption 4 - templates and a community gallery lower the learning curve. Cost 4 - Plus is $20 a month or $15 a month billed yearly for 2,400 credits, with pay as you go if you do not want a subscription. Marked down because a new signup without a creator badge starts with zero weekly credits, and unused monthly credits do not roll over."
   },
   {
     "slug": "imagesv2",

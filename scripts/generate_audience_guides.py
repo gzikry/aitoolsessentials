@@ -581,7 +581,7 @@ IMAGE_DEPTH = """<h2>Image tools are priced per GPU hour, per token, or per cred
 <tr><td><strong>Leonardo AI</strong></td><td>150 Fast Tokens daily</td><td>Essential $12/mo with 8,500 Fast Tokens; Premium $30/mo with 25,000; Ultimate $60/mo with 60,000</td><td>Tokens with rollover bank</td></tr>
 <tr><td><strong>Adobe Firefly</strong></td><td>Free plan</td><td>Standard $9.99/mo with 2,000 credits; Pro $19.99/mo with 4,000</td><td>Generative credits</td></tr>
 <tr><td><strong>Canva AI</strong></td><td>$0 — up to 200 Standard or 20 Premium AI uses/month</td><td>Pro $180/year for one person</td><td>Monthly AI uses</td></tr>
-<tr><td><strong>Ideogram</strong></td><td>Free plan with weekly slow credits</td><td>Plus $15/mo with 1,000 priority credits</td><td>Priority vs slow credits</td></tr>
+<tr><td><strong>Ideogram</strong></td><td>New signups without a creator badge: zero weekly credits. Reset Saturday 00:00 UTC</td><td>Plus $20/mo or $15/mo yearly, 2,400 credits</td><td>Monthly credits, plus pay as you go</td></tr>
 <tr><td><strong>AIBase</strong></td><td>Free starter credits</td><td>From roughly $29.9/mo; per-task image costs about 12-46 credits ($0.05-$0.18)</td><td>Credits across third-party models</td></tr>
 </tbody>
 </table>
@@ -593,7 +593,7 @@ IMAGE_DEPTH = """<h2>Image tools are priced per GPU hour, per token, or per cred
 
 <h2>Where each tool actually wins</h2>
 <ul>
-<li><strong>Legible text inside an image.</strong> Ideogram, and it is not close. Its Plus tier at $15/month with 1,000 priority credits is the cheapest entry for a real capability advantage. If your images contain words — posters, ads, packaging mockups — start here.</li>
+<li><strong>Legible text inside an image.</strong> Ideogram, and it is not close. Plus is $20 a month, or $15 a month on the yearly plan, for 2,400 credits. A new signup without a creator badge starts with zero weekly credits. Weekly credits reset every Saturday at 00:00 UTC. If your images contain words — posters, ads, packaging mockups — start here.</li>
 <li><strong>Volume concept work.</strong> Midjourney Standard at $30/month, because unlimited Relax generations remove the per-image maths entirely.</li>
 <li><strong>Client-deliverable commercial visuals.</strong> Adobe Firefly, because Adobe publishes explicit generative-AI user guidelines, which matters when output goes to a client. Standard at $9.99/month with 2,000 credits is inexpensive for that reassurance.</li>
 <li><strong>Non-designers producing branded marketing assets.</strong> Canva AI. The free allowance is up to 200 Standard or 20 Premium AI uses monthly, which covers a surprising amount of social and presentation work before you need Pro at $180/year.</li>
@@ -603,14 +603,14 @@ IMAGE_DEPTH = """<h2>Image tools are priced per GPU hour, per token, or per cred
 <h2>Watch the expiry rules — they decide real cost</h2>
 <p>This is where budgets quietly break:</p>
 <ul>
-<li><strong>Ideogram's priority credits expire each billing cycle.</strong> Only paid top-ups carry over. Unused subscription credits are lost monthly.</li>
+<li><strong>Ideogram's monthly plan credits do not roll over.</strong> They reset on the renewal date. Credits you buy on top do carry over. Weekly credits, for accounts that still have them, reset every Saturday at 00:00 UTC. A new signup without a creator badge starts with zero weekly credits.</li>
 <li><strong>Leonardo's rollover bank is capped</strong> at 25,500 tokens on Essential — saving up beyond that is not possible.</li>
 <li><strong>Canva's AI allowance resets monthly</strong> and the free tier includes no Ultra access at all.</li>
 <li><strong>AIBase is a wrapper</strong>, not a model: per-task costs are published (images roughly 12-46 credits, $0.05-$0.18), which makes budgeting possible but means output quality depends on whichever third-party model runs.</li>
 </ul>
 
 <h2>Image-tool questions we get asked</h2>
-<details><summary>Which image tool is best for text inside images?</summary><p>Ideogram, by a wide margin — text rendering is its defining capability rather than a side feature. The free tier limits you to weekly slow credits, so budget for Plus at $15/month if text-in-image is your actual job. Note that priority credits expire each cycle.</p></details>
+<details><summary>Which image tool is best for text inside images?</summary><p>Ideogram, by a wide margin — text rendering is its defining capability rather than a side feature. A new signup without a creator badge starts with zero weekly credits. Weekly credits reset every Saturday at 00:00 UTC. Plus is $20 a month, or $15 a month on the yearly plan, for 2,400 credits, and those monthly credits do not roll over.</p></details>
 <details><summary>Is Midjourney worth $30 a month?</summary><p>If you generate at volume, yes — Standard is the first tier with unlimited Relax generations, so the per-image cost stops mattering for non-urgent work. At $10 Basic you get only 3.3 Fast GPU hours and no unlimited tier, which makes it an evaluation plan.</p></details>
 <details><summary>Are credits or GPU hours better value?</summary><p>It depends on your urgency, not the rate. GPU-hour billing (Midjourney) penalises iteration. Token or credit billing (Leonardo, Firefly, Canva) gives predictable per-asset costs but expires on a schedule. For slow high-volume work, unlimited tiers beat both.</p></details>
 <details><summary>Can I use AI images commercially?</summary><p>Varies by vendor and plan, so read the rights page for your exact tier. Adobe Firefly publishes explicit generative-AI guidelines and is the safest default for client work. Ideogram states it does not claim ownership of generated images. Do not assume a free tier grants delivery rights — check before the first client deliverable.</p></details>

@@ -144,7 +144,7 @@ GUIDES = [
         "why": "Ideogram is the stronger test when readable text, posters, ads, and social graphics matter more than Midjourney's signature aesthetic. Do not migrate on a feature list: run the same brand brief through both.",
         "carries": ["Prompt libraries transfer with modest syntax cleanup", "Reference images and finished exports can be reused", "Upscaling and variation habits are similar"],
         "doesnt": ["Midjourney parameters and style-reference codes do not translate", "Generation history and personalization stay in Midjourney", "Private-generation settings and rights terms must be rechecked on the chosen Ideogram plan"],
-        "cost_note": "Ideogram's verified free tier includes 10 slow credits per week. Its annual-billing page listed Plus at $15/month and Pro at $42/month when checked 2026-08-28; compare this with your current Midjourney plan and actual monthly image volume.",
+        "cost_note": "A new signup without a creator badge starts with zero weekly credits. Weekly credits reset every Saturday at 00:00 UTC. Pricing checked 2026-12-15: Plus is $20/month or $15/month billed yearly for 2,400 credits, and Pro is $60/month or $42/month billed yearly for 7,500. Pay as you go is also available. Compare that with your current Midjourney plan and your actual monthly image volume.",
         "test_plan": ["Choose 10 real prompts containing logos, labels, headlines, or packaging text.", "Blind-score text accuracy, brand fit, and cleanup minutes.", "Keep Midjourney unless Ideogram wins the work you actually publish, not merely the typography demo."],
     },
     {

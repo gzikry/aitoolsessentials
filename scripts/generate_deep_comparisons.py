@@ -220,7 +220,7 @@ ARTICLES["midjourney-vs-ideogram-deep-comparison.html"] = {
     "desc": "Midjourney or Ideogram? A text-in-images, style, and commercial-rights comparison for people who need usable output for real work — not just pretty demos.",
     "updated": "2026-08-31",
     "body": """
-<p><strong>Short answer:</strong> the decisive question is <em>text in images</em>. If your work includes posters, ads, thumbnails, or any graphic with words in it, <a href="../tools/ideogram/">Ideogram</a> is the paid tool to test first — rendering legible text is its signature strength. If your work is atmosphere, illustration, and style-heavy art where typography doesn't matter, <a href="../tools/midjourney/">Midjourney</a> is usually the stronger aesthetic engine. Test both free/low-tier options on your real brief before committing.</p>
+<p><strong>Short answer:</strong> the decisive question is <em>text in images</em>. If your work includes posters, ads, thumbnails, or any graphic with words in it, <a href="../tools/ideogram/">Ideogram</a> is the paid tool to test first — rendering legible text is its signature strength. If your work is atmosphere, illustration, and style-heavy art where typography doesn't matter, <a href="../tools/midjourney/">Midjourney</a> is usually the stronger aesthetic engine. A new signup on Ideogram without a creator badge starts with zero weekly credits, so budget a small pay-as-you-go purchase or Plus and test both on a real brief before committing.</p>
 
 <h2>The weekly-workflow test</h2>
 <ol>
