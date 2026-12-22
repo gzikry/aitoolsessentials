@@ -217,7 +217,7 @@ ARTICLES["is-ideogram-worth-it.html"] = {
     "body": """
 <p><strong>Short answer:</strong> worth it if your images contain words, social graphics, thumbnails, posters, because legible rendered text is Ideogram's signature strength. Not worth it for pure illustration, where Midjourney usually wins, or for a one-off you hoped to make without paying. A new signup without a creator badge starts with zero weekly credits. Weekly credits reset every Saturday at 00:00 UTC.</p>
 <h2>What the paid plan actually buys</h2>
-<ul><li>Plus is $20 a month, or $15 a month billed yearly, for 2,400 credits</li><li>Pro is $60 a month, or $42 billed yearly, for 7,500 credits</li><li>Team is $30 per user a month, or $20 billed yearly, for 3,600 credits per user, and needs at least two users</li></ul>
+<ul><li>Plus is $20 a month, or $16 a month billed yearly, for 2,400 credits</li><li>Pro is $60 a month, or $48 billed yearly, for 7,500 credits</li><li>Max is $125 a month, or $99 billed yearly, for 16,000 credits</li><li>Team is $30 per user a month, or $24 billed yearly, for 3,600 credits per user, and needs at least two users</li></ul>
 <p>Verified tiers: <a href="../tools/ideogram/">Ideogram review</a> · the taste test in <a href="midjourney-vs-ideogram-deep-comparison.html">Midjourney vs Ideogram</a>.</p>
 <h2>A one-week test</h2>
 <p>Buy a small pay-as-you-go pack, or one month of Plus, and run real text-in-image briefs (a menu board, an ad headline, a thumbnail). If the lettering is usable and you would do this every week, Plus is the sensible buy. If the outputs are unusable on your briefs, more credits will not fix that. A new signup without a creator badge starts with zero weekly credits.</p>

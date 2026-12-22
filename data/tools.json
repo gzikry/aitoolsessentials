@@ -1428,7 +1428,7 @@
       "leonardo-ai"
     ],
     "verdict": "Best when the image has to contain readable text, and you are ready to pay for the credits.",
-    "checked_date": "2026-12-15",
+    "checked_date": "2026-12-22",
     "sources": [
       "https://ideogram.ai",
       "https://docs.ideogram.ai/plans-and-billing/available-plans"
@@ -1436,11 +1436,11 @@
     "faq": [
       [
         "Is Ideogram free?",
-        "A new signup without a creator badge starts with zero weekly credits. Weekly credits reset every Saturday at 00:00 UTC. Eligible accounts created before 26 Nov 2026 keep 30 credits a week. Leading, Top and Elite Creator badges get 250, 500 and 1,250 credits a week. Otherwise you buy pay-as-you-go credits or a Plus, Pro or Team plan: Plus is $20 a month or $15 a month billed yearly for 2,400 credits, Pro is $60 or $42 billed yearly for 7,500, and Team is $30 per user or $20 billed yearly for 3,600 credits per user. Pricing checked 2026-12-15: https://docs.ideogram.ai/plans-and-billing/available-plans."
+        "A new signup without a creator badge starts with zero weekly credits. Weekly credits reset every Saturday at 00:00 UTC. Eligible accounts created before 26 Nov 2026 keep 30 credits a week. Leading, Top and Elite Creator badges get 250, 500 and 1,250 credits a week. Otherwise you buy pay-as-you-go credits or a Plus, Pro, Max or Team plan: Plus is $20 a month or $16 a month billed yearly for 2,400 credits, Pro is $60 or $48 billed yearly for 7,500, Max is $125 or $99 billed yearly for 16,000, and Team is $30 per user or $24 billed yearly for 3,600 credits per user. Pay as you go packs start at $10, one credit is one US cent, and unused purchased credits last a full year. Pricing checked 2026-12-22: https://docs.ideogram.ai/plans-and-billing/available-plans."
       ],
       [
         "Can I use Ideogram images commercially?",
-        "The plans page does not grant a blanket commercial license. Plus, Pro and Team keep new images private until you publish them. Images made with pay-as-you-go credits or weekly credits are public. Read the current terms before client work."
+        "The plans page does not grant a blanket commercial license. Plus, Pro, Max and Team keep new images private until you publish them. Images made with pay-as-you-go credits or weekly credits are public. Read the current terms before client work."
       ],
       [
         "Does Ideogram support text in images?",
@@ -1448,8 +1448,8 @@
       ]
     ],
     "summary": "AI image generation with strong text rendering and style variety.",
-    "price": "Pay as you go; Plus $20/mo or $15/mo yearly (2,400 credits); Pro $60/mo or $42/mo yearly (7,500); Team $30/user/mo or $20/user yearly (3,600 per user). New accounts start with zero weekly credits unless they hold a creator badge.",
-    "pricing_checked_date": "2026-12-15",
+    "price": "Pay as you go from $10; Plus $20/mo or $16/mo yearly (2,400 credits); Pro $60/mo or $48/mo yearly (7,500); Max $125/mo or $99/mo yearly (16,000); Team $30/user/mo or $24/user yearly (3,600 per user). New accounts start with zero weekly credits unless they hold a creator badge.",
+    "pricing_checked_date": "2026-12-22",
     "hands_on_status": "protocol_ready_not_published",
     "hands_on_priority": "standard",
     "key_features": [
@@ -1468,8 +1468,8 @@
     ],
     "pros": [
       "Readable text inside images, which is the job most other image models still miss",
-      "Pay as you go if you only need a few images, or Plus at $20 a month ($15 a month on the yearly plan) for 2,400 credits",
-      "Plus, Pro and Team can keep using Ideogram's own models in a slower queue after the monthly credits run out"
+      "Pay as you go from $10 if you only need a few images, or Plus at $20 a month ($16 a month on the yearly plan) for 2,400 credits",
+      "Plus, Pro, Max and Team can keep using Ideogram's own models in a slower queue after the monthly credits run out"
     ],
     "cons": [
       "A new signup without a creator badge starts with zero weekly credits",
@@ -1479,7 +1479,7 @@
     ],
     "trial_checklist": "Generate one image whose value depends on readable text (a poster or an ad), since that is the reason to pick Ideogram. The run button shows the credit cost before you start. A new signup without a creator badge starts with zero weekly credits, so budget a small pay-as-you-go purchase or one month of Plus before you judge the output. Then check whether private generation matters for that image: pay-as-you-go results are public, and private generation starts on Plus.",
     "rating": 4.4,
-    "rating_rationale": "Job fit 5 - image generation where legible text matters is a repeated, high-value workflow that most diffusion models handle badly. Output quality 5 - the strongest text rendering in the category and the reason to choose it. Adoption 4 - templates and a community gallery lower the learning curve. Cost 4 - Plus is $20 a month or $15 a month billed yearly for 2,400 credits, with pay as you go if you do not want a subscription. Marked down because a new signup without a creator badge starts with zero weekly credits, and unused monthly credits do not roll over."
+    "rating_rationale": "Job fit 5 - image generation where legible text matters is a repeated, high-value workflow that most diffusion models handle badly. Output quality 5 - the strongest text rendering in the category and the reason to choose it. Adoption 4 - templates and a community gallery lower the learning curve. Cost 4 - Plus is $20 a month or $16 a month billed yearly for 2,400 credits, with pay as you go if you do not want a subscription. Marked down because a new signup without a creator badge starts with zero weekly credits, and unused monthly credits do not roll over."
   },
   {
     "slug": "imagesv2",
@@ -7314,10 +7314,10 @@
     "name": "Change Text in Image",
     "category": "Creative",
     "best_for": "Creators, e-commerce sellers and small marketing teams who need to change words already baked into a finished image - a typo on an exported ad, a price on a product shot, a date on an invitation, a label in a screenshot - without the source file, priced per edit at 10 credits with a one-time pack instead of a subscription. Also worth a look if you want a text-blur tool that provably runs on your own device. Not a fit if you need a named company and jurisdiction before paying, if you need account password recovery, if you need a committed deletion deadline for uploaded images, or if you are editing IDs, receipts, bank statements or other evidence (banned in its own acceptable-use policy).",
-    "price": "One-time credit packs, USD, no subscription: Starter $14.90 for 400 credits (40 text edits, $0.37 per edit), Pro $26.90 for 1,000 credits (100 edits, $0.27), Studio $39.90 for 1,800 credits (180 edits, $0.22). Each generation costs 10 credits and new accounts get 10 free credits, which is one free edit. Credits do not expire while the account remains available, failed generations return the credits spent, and checkout runs through Waffo Pancake as merchant of record. The same figures and the same per-edit arithmetic render on the /zh mirror. Verified 2026-11-18 on /#pricing, /zh and /api/config/public.",
+    "price": "One-time credit packs, USD, no subscription: Mini $4.90 for 100 credits (10 text edits, $0.49 per edit), Starter $14.90 for 400 credits (40 edits, $0.37), Pro $26.90 for 1,000 credits (100 edits, $0.27). The $39.90 Studio pack is no longer shown. Each HD generation or unlock uses 10 credits. One free watermarked preview needs no login. Credits never expire. Verified 2026-12-22 on https://changetextinimage.org/#pricing. Policy-page findings from 2026-11-18 were not re-read.",
     "rating": 3.7,
     "official": "https://changetextinimage.org/",
-    "summary": "Change Text in Image does one narrow job and does it in a browser: you upload a JPG, PNG or static WebP up to 10MB / 20MP, drag a box over the words you want to replace, type the original text and the replacement, and the model redraws the wording in the font, colour and style it detected while rebuilding the background behind the old letters. Leaving the replacement empty removes the text instead. There are no font, size or colour controls, by design - the promise is an edit that looks like it was always there - and the neighbouring pages cover the same workflow for screenshots and translations, plus a blur tool that runs entirely on your device. Pricing is one-time credit packs only: $14.90 for 40 edits, $26.90 for 100 and $39.90 for 180, with 10 free credits at sign-up. The paperwork is unusually straight for this class - the operators are named as an individual with a working contact, Cloudflare, fal.ai's Nano Banana and Waffo are named by company and function, prompt screening before generation is disclosed, and the policy refuses to claim zero retention or supplier-wide no-training. What holds it back is that it says tracking is not active while Google Analytics, Microsoft Clarity and a third-party visitor counter all load on the policy page itself, and that no company, address or jurisdiction appears anywhere.",
+    "summary": "Change Text in Image does one narrow job and does it in a browser: you upload a JPG, PNG or static WebP up to 10MB / 20MP, drag a box over the words you want to replace, type the original text and the replacement, and the model redraws the wording in the font, colour and style it detected while rebuilding the background behind the old letters. Leaving the replacement empty removes the text instead. There are no font, size or colour controls, by design - the promise is an edit that looks like it was always there - and the neighbouring pages cover the same workflow for screenshots and translations, plus a blur tool that runs entirely on your device. Pricing is one-time credit packs only: $4.90 for 10 edits, $14.90 for 40 and $26.90 for 100, with one free watermarked preview and no login. The paperwork is unusually straight for this class - the operators are named as an individual with a working contact, Cloudflare, fal.ai's Nano Banana and Waffo are named by company and function, prompt screening before generation is disclosed, and the policy refuses to claim zero retention or supplier-wide no-training. What holds it back is that it says tracking is not active while Google Analytics, Microsoft Clarity and a third-party visitor counter all load on the policy page itself, and that no company, address or jurisdiction appears anywhere.",
     "use_cases": [
       "Fixing a typo or a wrong name on an exported poster, flyer or invitation when the design file is gone",
       "Updating a price, discount or date on a product photo or campaign image without reopening the layout",
@@ -7327,7 +7327,7 @@
       "Hiding an address, phone number or price on a screenshot with the free on-device blur tool before sharing it"
     ],
     "pros": [
-      "The unit of sale is clear and the arithmetic reconciles: 10 credits per generation, 400 credits = 40 edits at $0.37 each, 1,000 = 100 at $0.27, 1,800 = 180 at $0.22, and every card prints its own per-edit price",
+      "The unit of sale is clear and the arithmetic reconciles: 10 credits per HD edit, 100 credits = 10 edits at $0.49 each, 400 credits = 40 edits at $0.37 each, 1,000 = 100 at $0.27, and every card prints its own per-edit price",
       "One-time packs only - 'no subscription, automatic renewal or automatic top-up' in the Terms and 'one-time purchase, no recurring charges' under the pricing cards - so there is no renewal to cancel, and purchased credits do not expire while the account stays open",
       "The legal set is real, dated after the domain existed (Privacy, Terms and Acceptable Use all 'Last updated' 2026-09-20/22 against a 2026-08-13 registration) and written for this product rather than pasted: uploads, edit history, credit transactions, refunds and account closure are each addressed",
       "Processors are named by company and by job - Cloudflare for hosting and its D1 database, fal.ai's Nano Banana for the edit itself, Waffo Pancake as merchant of record - and the pre-generation step is disclosed in its own paragraph: prompts (not images) go to Waffo for a content-safety verdict, a blocked check costs no credits",
@@ -7343,7 +7343,7 @@
       "No account recovery: /api/config/public returns password_reset_enabled:false and email_verification_enabled:false, so a buyer who mistypes an email or forgets a password has no reset path while their credits sit in that account. Turnstile is also disabled (empty site key), so sign-up has no bot check",
       "Refunds exist only as a clause inside the Terms (/refund-policy, /refunds and /refund all 404): a full refund within 7 days only if none of that purchase's credits have been used, with partial use generally non-refundable",
       "There is no /contact page (it returns 404) - the footer's 'Contact Support' is a bare mailto, so there is no form, no response-time statement and no address",
-      "The product is a direct competitor to Edit Pic Text, listed here on 2026-11-15, at a different price model: one-time packs from $14.90 here against subscriptions from $11.90 a month there, and no subscription or free-credit ladder here. They are separate operators (different registration dates, different Cloudflare nameserver pairs, 0.02-0.05 body similarity on the legal pages), so this is a second listing rather than a duplicate - but compare the two models before buying either",
+      "The product is a direct competitor to Edit Pic Text, listed here on 2026-11-15, at a different price model: one-time packs from $4.90 here against subscriptions from $11.90 a month there, and no subscription or free-credit ladder here. They are separate operators (different registration dates, different Cloudflare nameserver pairs, 0.02-0.05 body similarity on the legal pages), so this is a second listing rather than a duplicate - but compare the two models before buying either",
       "The name is purely descriptive and several independent sites use it (changetextimage.com registered 2026-07-21, changetextinimageai.com 2026-10-09, each on its own Cloudflare nameserver pair). No relationship is claimed or found, so check the domain before paying",
       "Boilerplate leftovers from the SaaS starter it was built on: /llms.txt opens 'Ship your SaaS faster' and /api/config/public returns app_description 'Ship your SaaS faster'. Neither renders on a product page or misprices anything, unlike the catalogue leftovers seen on sibling sites in this category"
     ],
@@ -7356,7 +7356,7 @@
       "Free blur tool that runs in the browser with brush size and strength controls, undo, and a PNG download - no upload, no account",
       "Upload limits stated up front: JPG, PNG or static WebP, up to 10MB / 20MP; edits download as PNG",
       "Credit meter of 10 credits per generation with per-edit prices on each pack and automatic credit return on failed generations",
-      "Sign-in with Google (One Tap supported) or email; no account needed to upload and select text, only to generate",
+      "One free watermarked preview needs no login; HD output uses 10 credits and a one-time pack",
       "Pre-generation content-safety screening through Waffo, disclosed in the privacy policy with the statement that images are not sent to that endpoint"
     ],
     "faq": [
@@ -7366,11 +7366,11 @@
       ],
       [
         "How much does Change Text in Image cost?",
-        "One-time credit packs, no subscription: Starter $14.90 for 400 credits (40 edits, $0.37 each), Pro $26.90 for 1,000 credits (100 edits, $0.27 each) and Studio $39.90 for 1,800 credits (180 edits, $0.22 each). Each generation is 10 credits, failed generations return their credits, and purchased credits do not expire while the account remains available. Checkout is hosted by Waffo Pancake. Refunds are a 7-day clause inside the Terms of Service: full refund only if none of that purchase's credits have been used."
+        "One-time credit packs, no subscription: Mini $4.90 for 100 credits (10 edits, $0.49 each), Starter $14.90 for 400 credits (40 edits, $0.37 each) and Pro $26.90 for 1,000 credits (100 edits, $0.27 each). The $39.90 Studio pack is no longer shown. Each HD generation or unlock uses 10 credits, and purchased credits never expire. Pricing checked 2026-12-22 on https://changetextinimage.org/#pricing. Refunds, recorded 2026-11-18 from the Terms of Service, are a 7-day clause: full refund only if none of that purchase's credits have been used."
       ],
       [
         "Is there a free tier, and do I need an account?",
-        "New accounts get 10 free credits, which is exactly one generation - enough to test one real file, not enough to judge a font library. You can upload an image and select text without signing in, but generating requires an account (Google or email). The separate blur tool is free, needs no account and runs on your device: our check found no image upload when using it."
+        "On the 2026-12-22 pricing check, one free watermarked preview needs no login. HD output uses 10 credits and needs a one-time pack. The separate blur tool is free, needs no account and runs on your device: our 2026-11-18 check found no image upload when using it."
       ],
       [
         "What does it not do?",
@@ -7378,7 +7378,7 @@
       ]
     ],
     "trial_checklist": [
-      "Spend the single free generation on a file you actually need fixed, in a font that is not a default sans, then zoom to 100% and compare letter shapes, spacing and the repaired background before buying a pack",
+      "Use the free watermarked preview on a file you actually need fixed, in a font that is not a default sans, then compare letter shapes, spacing and the repaired background before buying a pack",
       "Check the per-edit price against your real volume: 40 edits at $0.37 each only makes sense if you will use most of them, since partially used packs are generally non-refundable",
       "Read the refund clause in the Terms of Service rather than the marketing page - 7 days, unused credits only, requests by email - and decide before you spend the first credit",
       "Set a password you will remember or store it in a manager first: password reset and email verification are both disabled on this site, so a lost password has no recovery route while credits sit in the account",
@@ -7387,7 +7387,7 @@
     ],
     "hands_on_status": "not_tested",
     "hands_on_priority": "standard",
-    "rating_rationale": "Job fit 4.2/5 - a narrow job done cleanly: box-select replacement, font and colour matching, background rebuild, a remove mode, four adjacent job pages in two languages, and one free generation to test with. The commercial side is unusually honest for this class: one-time packs only, the per-edit price printed on every card, credits that do not expire, credits returned on failed generations, refunds written as a rule inside the Terms, and processors named by company (Cloudflare, fal.ai's Nano Banana, Waffo Pancake) including the pre-generation prompt screening. Transparency 3.3/5, which is what pulls the score to 3.7 - below the newcomer band rather than at its floor - because the privacy policy states that an analytics tool is not implied to be active and promises notice before enabling non-essential tracking, while Google Analytics, Microsoft Clarity and a third-party counter load on the policy page itself with no consent banner; and because no company, postal address or jurisdiction is published, retention of uploaded images is explicitly left without a deadline, and password reset is disabled on a paid account. Nothing here misdescribes the product the way the boilerplate-catalogue sites in this category do, which is why it sits well above them and below a vendor that would answer those questions."
+    "rating_rationale": "Job fit 4.2/5 - a narrow job done cleanly: box-select replacement, font and colour matching, background rebuild, a remove mode, four adjacent job pages in two languages, and one free watermarked preview to test with. The commercial side is unusually honest for this class: one-time packs only, the per-edit price printed on every card, credits that never expire, credits returned on failed generations, refunds written as a rule inside the Terms, and processors named by company (Cloudflare, fal.ai's Nano Banana, Waffo Pancake) including the pre-generation prompt screening. Transparency 3.3/5, which is what pulls the score to 3.7 - below the newcomer band rather than at its floor - because the privacy policy states that an analytics tool is not implied to be active and promises notice before enabling non-essential tracking, while Google Analytics, Microsoft Clarity and a third-party counter load on the policy page itself with no consent banner; and because no company, postal address or jurisdiction is published, retention of uploaded images is explicitly left without a deadline, and password reset is disabled on a paid account. Nothing here misdescribes the product the way the boilerplate-catalogue sites in this category do, which is why it sits well above them and below a vendor that would answer those questions."
   },
   {
     "slug": "rapai",
