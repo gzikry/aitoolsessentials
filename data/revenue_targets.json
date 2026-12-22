@@ -2768,5 +2768,27 @@
     "status": "not_started",
     "next_action": "Email vendor about affiliate/partner terms; no program is published and no tracking URL may be invented.",
     "notes": "One-time packs with non-expiring credits mean low repeat revenue; treat as an audience-acquisition page rather than a commission earner."
+  },
+  {
+    "tool_slug": "sprites-ai",
+    "tool_name": "Sprites AI",
+    "priority": "low",
+    "category": "AI Agents",
+    "recommended_networks_to_check": [
+      "Direct vendor program (none verified)"
+    ],
+    "search_queries": [
+      "Sprites AI affiliate program official"
+    ],
+    "target_pages": [
+      "/tools/sprites-ai/"
+    ],
+    "best_audiences": [
+      "Small marketing teams comparing ad automation",
+      "Founders managing paid acquisition"
+    ],
+    "status": "not_started",
+    "next_action": "Check for an official affiliate program only after the independent listing is live; do not offer placements or change the editorial score.",
+    "notes": "No affiliate URL or sponsored relationship is established. This listing is editorial and links to the official domain."
   }
 ]

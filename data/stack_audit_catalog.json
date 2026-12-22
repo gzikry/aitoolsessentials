@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13",
+  "generated_at": "2026-12-21",
   "policy": "Normalized Stack Audit contract generated from data/tools.json and data/tool_sources.json. Numeric spend is never invented. Missing price or capability yields Review. Affiliate and sponsor flags are disclosure-only and never change score, inclusion, or recommendations. The viral.js $20/$35 heuristic is not used.",
   "rules": {
     "version": 1,
@@ -3645,6 +3645,32 @@
         "coding",
         "video",
         "audio",
+        "marketing"
+      ],
+      "capability_confidence": "keyword",
+      "capabilities_known": true,
+      "affiliate_status": null,
+      "affiliate": false,
+      "sponsored": false
+    },
+    {
+      "slug": "sprites-ai",
+      "name": "Sprites AI",
+      "category": "AI Agents",
+      "official_url": "https://sprites.ai/",
+      "review_url": "/tools/sprites-ai/",
+      "price_label": "Build $29–$99/month; Launch $300–$500/month; Scale custom. Director starts at $29 for five videos, free with Build. Seven-day trial costs $1, then the chosen plan begins on day eight. No free plan. Checked 2026-12-21.",
+      "pricing_summary": "Official /pricing checked 2026-12-21 PST: Build $29–$99/month; Launch $300–$500/month; Scale custom; Director starts at $29 for five videos and is free with Build. Every seven-day trial costs $1, and the plan starts on day eight. The vendor states there is no free plan. Actual configured checkout and campaign spend were not tested.",
+      "pricing_url": "https://sprites.ai/pricing",
+      "pricing_checked_date": "2026-12-21",
+      "price_confidence": "official_summary",
+      "numeric_list_price_usd": null,
+      "promotion_mentioned": false,
+      "suggested_use_cases": [
+        "writing",
+        "research",
+        "coding",
+        "video",
         "marketing"
       ],
       "capability_confidence": "keyword",

@@ -1328,6 +1328,15 @@
       "public_href": "/go/ai-rap-video-generator/",
       "partner": false
     },
+    "sprites-ai": {
+      "name": "Sprites AI",
+      "slug": "sprites-ai",
+      "official": "https://sprites.ai/",
+      "destination": "https://sprites.ai/?utm_source=aitoolsessentials&utm_medium=calculator&utm_campaign=keep_test_cut",
+      "affiliate_url": "",
+      "public_href": "/go/sprites-ai/",
+      "partner": false
+    },
     "windsurf": {
       "name": "Windsurf",
       "slug": "windsurf",

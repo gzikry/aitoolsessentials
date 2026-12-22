@@ -611,6 +611,11 @@
       "date": "2026-12-06",
       "digest": "One-time credit packs, no subscription: 100 credits $9.99; 300 $26.99; 1,000 $79.99; 3,000 $199. Templates use 50-200 credits per video (HD more), so a first standard video is $9.99-$19.99. Credits never expire; failed renders return credits. Stripe checkout. Checked 2026-12-06.",
       "verified_against": "https://generateairapvideo.com/pricing"
+    },
+    "sprites-ai": {
+      "date": "2026-12-21",
+      "digest": "Build $29\u2013$99/month; Launch $300\u2013$500/month; Scale custom; Director starts at $29 for five videos and is free with Build. Every seven-day trial costs $1, then the selected plan starts on day eight; no free plan advertised. Prices vary with business configuration; actual checkout not tested. Checked 2026-12-21 PST.",
+      "verified_against": "https://sprites.ai/pricing"
     }
   },
   "changes": [
@@ -1140,5 +1145,5 @@
       "note": "Ideogram: recorded pricing updated since the 2026-10-01 check, re-verified 2026-12-15. A new signup without a creator badge starts with zero weekly credits. Weekly credits reset every Saturday at 00:00 UTC."
     }
   ],
-  "updated": "2026-12-13"
+  "updated": "2026-12-21"
 }

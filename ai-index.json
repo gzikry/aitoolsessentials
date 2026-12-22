@@ -1,8 +1,8 @@
 {
   "site": "AIToolsEssentials",
   "domain": "https://aitoolsessentials.com",
-  "generated": "2026-12-13",
-  "tools_count": 147,
+  "generated": "2026-12-21",
+  "tools_count": 148,
   "core_pages": [
     {
       "title": "Stack Builder",
@@ -1064,6 +1064,13 @@
       "category": "Video",
       "price": "One-time credit packs, no subscription and no sign-up: 100 credits $9.99, 300 credits $26.99, 1,000 credits $79.99, 3,000 credits $199. Templates use 50 to 200 credits per video and HD uses more, so a first standard video costs $9.99 to $19.99; credits never expire. Checked 2026-12-06.",
       "url": "https://aitoolsessentials.com/tools/ai-rap-video-generator/"
+    },
+    {
+      "name": "Sprites AI",
+      "slug": "sprites-ai",
+      "category": "AI Agents",
+      "price": "Build $29\u2013$99/month; Launch $300\u2013$500/month; Scale custom. Director starts at $29 for five videos, free with Build. Seven-day trial costs $1, then the chosen plan begins on day eight. No free plan. Checked 2026-12-21.",
+      "url": "https://aitoolsessentials.com/tools/sprites-ai/"
     }
   ],
   "editorial_note": "AIToolsEssentials separates editorial scoring from affiliate and sponsor relationships."
