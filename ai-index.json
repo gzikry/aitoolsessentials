@@ -1,7 +1,7 @@
 {
   "site": "AIToolsEssentials",
   "domain": "https://aitoolsessentials.com",
-  "generated": "2026-12-21",
+  "generated": "2026-12-22",
   "tools_count": 148,
   "core_pages": [
     {
@@ -215,7 +215,7 @@
       "name": "Ideogram",
       "slug": "ideogram",
       "category": "Creative",
-      "price": "Pay as you go; Plus $20/mo or $15/mo yearly (2,400 credits); Pro $60/mo or $42/mo yearly (7,500); Team $30/user/mo or $20/user yearly (3,600 per user). New accounts start with zero weekly credits unless they hold a creator badge.",
+      "price": "Pay as you go from $10; Plus $20/mo or $16/mo yearly (2,400 credits); Pro $60/mo or $48/mo yearly (7,500); Max $125/mo or $99/mo yearly (16,000); Team $30/user/mo or $24/user yearly (3,600 per user). New accounts start with zero weekly credits unless they hold a creator badge.",
       "url": "https://aitoolsessentials.com/tools/ideogram/"
     },
     {
@@ -866,7 +866,7 @@
       "name": "Change Text in Image",
       "slug": "change-text-in-image",
       "category": "Creative",
-      "price": "One-time credit packs, USD, no subscription: Starter $14.90 for 400 credits (40 text edits, $0.37 per edit), Pro $26.90 for 1,000 credits (100 edits, $0.27), Studio $39.90 for 1,800 credits (180 edits, $0.22). Each generation costs 10 credits and new accounts get 10 free credits, which is one free edit. Credits do not expire while the account remains available, failed generations return the credits spent, and checkout runs through Waffo Pancake as merchant of record. The same figures and the same per-edit arithmetic render on the /zh mirror. Verified 2026-11-18 on /#pricing, /zh and /api/config/public.",
+      "price": "One-time credit packs, USD, no subscription: Mini $4.90 for 100 credits (10 text edits, $0.49 per edit), Starter $14.90 for 400 credits (40 edits, $0.37), Pro $26.90 for 1,000 credits (100 edits, $0.27). The $39.90 Studio pack is no longer shown. Each HD generation or unlock uses 10 credits. One free watermarked preview needs no login. Credits never expire. Verified 2026-12-22 on https://changetextinimage.org/#pricing. Policy-page findings from 2026-11-18 were not re-read.",
       "url": "https://aitoolsessentials.com/tools/change-text-in-image/"
     },
     {

@@ -275,9 +275,9 @@ TRAPS = [
     {
         "slug": "ideogram",
         "name": "Ideogram",
-        "checked": "2026-12-15",
+        "checked": "2026-12-22",
         "kind": "reset",
-        "rule": "Unused monthly plan credits do not roll over. Bought top-up credits do. Plus is $20/month, or $15/month billed yearly, for 2,400 credits.",
+        "rule": "Unused monthly plan credits do not roll over. Bought top-up credits do. Plus is $20/month, or $16/month billed yearly, for 2,400 credits.",
     },
     {
         "slug": "synthesia",
@@ -370,7 +370,7 @@ SEAT_NOTE = {
     ("descript", "unstated"): "Hobbyist list $24/mo",
     ("midjourney", "reset"): "Basic list $10/mo",
     ("suno", "reset"): "Pro list $8/mo",
-    ("ideogram", "reset"): "Plus $20/mo, or $15/mo billed yearly",
+    ("ideogram", "reset"): "Plus $20/mo, or $16/mo billed yearly",
     ("synthesia", "other"): "Starter list $19/mo after a $9 first month",
     ("customgpt", "meter"): "Standard list $99/mo",
 }

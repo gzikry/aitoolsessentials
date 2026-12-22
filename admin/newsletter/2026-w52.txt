@@ -1,0 +1,47 @@
+KEEP, TEST, CUT · Issue 15 · Tue 22 Dec 2026
+
+Ideogram's yearly plans just got pricier
+Between our 15 Dec and 22 Dec checks, yearly Plus, Pro and Team all went up. Their monthly prices didn't move.
+
+THIS WEEK'S CALL: IDEOGRAM PLUS
+KEEP: Plus at $20 month to month, checked 22 Dec, if you make images most days or need them private.
+TEST FIRST: A $10 credit pack, no subscription.
+CUT: Yearly Plus at $192 up front, unless you're sure you'll use it for ten months.
+
+Ideogram's selling point is words you can actually read inside an image, so it's the one you pay for when the poster has to say something. On 15 Dec, its Plus plan was $15 a month billed yearly. On 22 Dec, it was $16. That's $192 a year instead of $180, which you might shrug at.
+
+Pro is harder to shrug at. It went from $42 a month to $48 on yearly billing, so the bill you pay up front is $576, up from $504. Team went from $20 a seat to $24, and you have to buy at least two seats. Month to month, nothing moved: $20 for Plus, $60 for Pro, $30 a seat for Team.
+
+PAYING FOR THE YEAR SAVES YOU LESS NOW
+
+A week ago, paying yearly took 25% off Plus, 30% off Pro and a third off Team. Now all three get 20%. So yearly only wins if you'd have paid for at least ten separate months. On Pro, it used to win at nine.
+
+I wouldn't prepay $192 for that unless Ideogram's already part of your week. Pay the $20, see if you're still opening it in March, then decide. Waiting three months costs you $12 more than the yearly rate would have, which is cheap next to nine months of a tool you've stopped using. If you're on a yearly plan now, look up your renewal date. The plans page doesn't say whether current subscribers keep the old rate, so ask support before it renews.
+
+MOST PEOPLE SHOULD START WITH TEN DOLLARS
+
+A new account starts with zero credits, so you can't try it free. (Some accounts opened before 26 Nov still get 30 credits a week. Check yours before you buy anything.) The cheapest real test is a $10 credit pack. A credit costs a cent, and a medium-quality Ideogram 4.5 image takes six on its 15 Nov rate card, so $10 gets you about 166 images. Unused credits last a year.
+
+Plus gives you 2,400 credits for $20. Buy the same credits in packs and you'd pay $24. So if you use fewer than 2,000 credits a month, roughly 333 of those images, packs cost less.
+
+Two things can still make Plus worth it. Images made with pack credits are public, and Plus keeps yours private. Plus also lets you keep generating with Ideogram's own models in a slower queue once your credits run out. If you're making client work, I'd pay the $20 for the privacy alone.
+
+PRICING WATCH
+- Ideogram Plus (https://aitoolsessentials.com/tools/ideogram/) · $20/mo; yearly now $16/mo, was $15 · 22 Dec · Yearly price up
+- Ideogram Pro · $60/mo; yearly now $48/mo, was $42 · 22 Dec · Yearly price up
+- Ideogram Team · $30 a seat; yearly now $24, was $20 · 22 Dec · Yearly price up
+- Ideogram Max · $125/mo or $99/mo yearly, 16,000 credits a month · 22 Dec · New tier
+- Change Text in Image Mini (https://aitoolsessentials.com/tools/change-text-in-image/) · $4.90 once for 10 edits · 22 Dec · New tier
+Every row is from the vendor's own pages on the date shown. The full log is on Pricing Watch (https://aitoolsessentials.com/pricing-watch/).
+
+WORTH A LOOK
+Change Text in Image (https://aitoolsessentials.com/tools/change-text-in-image/) is for when the picture's fine and one word is wrong. You upload it, drag a box over the old text and type the new text. It redraws the words to match and fills in the background. On our 22 Dec check, you could try one watermarked preview free without logging in. After that it's one-time packs: $4.90 for 10 edits, $14.90 for 40 or $26.90 for 100. There's no subscription, and the credits don't expire. We haven't run it ourselves yet. When we read its policies on 18 Nov, we couldn't find a company name or address, so keep anything confidential out of it.
+
+ONE THING TO DO THIS WEEK
+Search your inbox for "annual" and "renewal" and list every AI tool you prepaid this year. Next to each, write the renewal date, what you paid and today's yearly price from the vendor's page. If the price went up, put a reminder two weeks before the date, so you're choosing to renew and not finding out from your card statement. Then run the free Stack Audit (https://aitoolsessentials.com/stack-audit.html) to see which of those tools overlap. Drop one of those first.
+
+Got a question about a tool on your card? Write to aitoolsessentials@gmail.com.
+— AIToolsEssentials
+
+You’re getting this because you subscribed to Keep, Test, Cut at aitoolsessentials.com. Past issues: https://aitoolsessentials.com/newsletter/  Get it free: https://aitoolsessentials.com/subscribe/
+AIToolsEssentials, 1090 West Foothill, Claremont, CA 91711 · Unsubscribe: {{{RESEND_UNSUBSCRIBE_URL}}}

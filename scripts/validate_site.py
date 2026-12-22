@@ -932,6 +932,7 @@ def main():
     if newsletter_hub.exists():
         hub_html = newsletter_hub.read_text()
         for slug, title in (
+            ('2026-w52.html', "Ideogram's yearly plans just got pricier"),
             ('2026-w51.html', 'Otter Pro costs double when you pay monthly'),
             ('2026-w50.html', "Firefly's $9.99 window closed Sunday"),
             ('2026-w49.html', 'Two price cards, one company'),
