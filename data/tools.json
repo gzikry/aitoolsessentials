@@ -9630,5 +9630,63 @@
     "hands_on_status": "not_tested",
     "hands_on_priority": "low",
     "rating_rationale": "Job fit 4.0: it does one narrow, clearly priced job and the template-level terms are unusually specific about durations and audio. Transparency brings it to 3.9: the music and likeness position is disclaimed rather than resolved, the AI video provider that receives faces is unnamed with no training statement, and no contracting party or governing law is published."
+  },
+  {
+    "slug": "sprites-ai",
+    "name": "Sprites AI",
+    "category": "AI Agents",
+    "best_for": "Small marketing teams evaluating an AI agent for ad research, creative production and approved campaign changes across paid channels",
+    "price": "Build $29\u2013$99/month; Launch $300\u2013$500/month; Scale custom. Director starts at $29 for five videos, free with Build. Seven-day trial costs $1, then the chosen plan begins on day eight. No free plan. Checked 2026-12-21.",
+    "rating": 3.9,
+    "official": "https://sprites.ai/",
+    "summary": "Sprites AI markets an agent for competitor-ad research, producing static and video creative, and proposing or running changes in connected advertising accounts. Its public pages describe Google, Meta, TikTok, LinkedIn, Reddit and Microsoft Ads support, approval controls, and a Claude/ChatGPT-compatible MCP connection. The product is operated by Campfire Expeditions Inc. in Toronto. These are vendor-described capabilities: we did not create an account, connect an ad platform, run a campaign or verify performance.",
+    "use_cases": [
+      "Reviewing competitor creative and developing a paid-ad brief",
+      "Creating candidate video and static ad variants for human review",
+      "Evaluating proposed budget and campaign changes before approval",
+      "Coordinating ad account work and reporting for a small marketing team"
+    ],
+    "pros": [
+      "One published workflow covers research, creative and campaign changes rather than copy alone",
+      "Published pricing distinguishes Build, Launch, Director and custom Scale; the $1 trial cost is explicit",
+      "Terms name the operator, Ontario law and a DPA; the privacy policy states customer-data deletion periods",
+      "The Terms describe approval settings and spend limits before state-changing platform actions"
+    ],
+    "cons": [
+      "No account, ad platform integration, campaign or creative output was tested by AIToolsEssentials, so delivery and performance claims are unverified",
+      "Build and Launch prices are ranges based on business configuration; check the exact plan, seats, credits, renewal amount and ad spend before paying",
+      "The $1 trial becomes a paid plan on day eight; subscription charges are non-refundable except as required by law",
+      "Autopilot can execute changes under configured approvals and spend limits; buyers must check permissions and platform obligations before connecting live accounts",
+      "Customer logos, review counts and managed-spend claims on the vendor site were not independently verified"
+    ],
+    "key_features": [
+      "Competitor ad-library research and creative analytics (vendor-described)",
+      "Static and video ad creative with human review before delivery (vendor-described)",
+      "Advertising platform campaign actions with configurable approvals (vendor-described)",
+      "MCP connection for compatible assistants (vendor-described)",
+      "AI visibility and SEO workflow described in the Build plan"
+    ],
+    "faq": [
+      [
+        "Is Sprites free?",
+        "No free plan is advertised. The seven-day trial costs $1; Build is $29\u2013$99/month thereafter depending on the business configuration. Confirm the exact checkout terms before starting."
+      ],
+      [
+        "What does Sprites do?",
+        "The vendor describes competitor research, ad creative and campaign changes across paid channels. We reviewed published pages but did not test a connected account, output or campaign."
+      ],
+      [
+        "Can it change my ad budget without approval?",
+        "The Terms describe user approvals or preconfigured approval settings and spend limits. Check those settings in the product before connecting a live ad account; we have not tested enforcement."
+      ],
+      [
+        "Who operates Sprites?",
+        "The Terms and Privacy Policy identify Campfire Expeditions Inc. o/a Sprites AI in Toronto, Ontario, Canada."
+      ]
+    ],
+    "trial_checklist": "Before connecting live spend, confirm the selected Build or Launch tier, credits, seats and day-eight renewal amount. Use a test account or low-risk campaign to inspect OAuth scopes and approval limits, then compare one competitor analysis and ad draft to a human brief. Record all proposed and executed changes and the actual ad-platform spend. Cancel during the seven-day $1 trial if the workflow is not suitable.",
+    "hands_on_status": "not_tested",
+    "hands_on_priority": "standard",
+    "rating_rationale": "Job fit 4.1: the described research-to-creative-to-campaign workflow addresses a real small-team bottleneck and offers explicit approval controls. Output quality cannot be rated from our own renders because no account, ad creative or campaign was tested. Adoption 3.9: the published integrations and MCP route are useful, but connecting live ad accounts and tuning approval limits adds risk and setup. Cost 3.6: a paid $1 trial, $29\u2013$99 Build range, larger Launch range and separate ad-platform spend require careful checkout review. Editorial 3.9 overall, below established marketing tools until core claims are independently evidenced; vendor-spend and customer claims do not affect the score."
   }
 ]

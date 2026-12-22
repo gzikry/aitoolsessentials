@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-06",
+  "checked_at": "2026-12-21",
   "source_policy": "Official vendor sources only. Missing values remain null or unresolved; no inference.",
   "tools": [
     {
@@ -1958,6 +1958,20 @@
       "privacy_url": "https://generateairapvideo.com/privacy",
       "rights_url": "https://generateairapvideo.com/terms",
       "verification_notes": "Submitted via form by vendor; editorial entry written independently. Homepage, pricing, Terms and Privacy were fetched from generateairapvideo.com on 2026-12-06. Credit packs and per-template credit ranges were read from the served pricing page; the audio and commercial-use position was read from the Terms, not from the submission summary. Checkout is Stripe. No generation, upload or purchase was made, so the entry says not tested. The AI video provider is unnamed in the privacy policy and no legal entity, address or governing-law clause was found."
+    },
+    {
+      "slug": "sprites-ai",
+      "pricing_checked_date": "2026-12-21",
+      "pricing_summary": "Official /pricing checked 2026-12-21 PST: Build $29\u2013$99/month; Launch $300\u2013$500/month; Scale custom; Director starts at $29 for five videos and is free with Build. Every seven-day trial costs $1, and the plan starts on day eight. The vendor states there is no free plan. Actual configured checkout and campaign spend were not tested.",
+      "pricing_url": "https://sprites.ai/pricing",
+      "docs_url": "https://sprites.ai/about",
+      "privacy_url": "https://sprites.ai/privacy-policy",
+      "rights_url": "https://sprites.ai/terms-of-service-csa",
+      "verification_notes": "George forwarded the original directory request attributed to the founder. After one request to the site-published contact@sprites.ai address, the founder confirmed authorization from that address and identified spritesai.com as their domain; the verification and hold clearance were recorded in PR #96. Independently refetched official home, about, pricing, privacy, terms and DPA on 2026-12-21 PST. Campfire Expeditions Inc. and Ontario law are stated in the terms. The Terms replace Common Paper standard ML \u00a71.6 with a no-customer-content-training clause; do not read the superseded standard clause in isolation. No account, checkout, connected ad account, creative output, campaign performance, third-party customer endorsement or $80M managed-spend claim was tested.",
+      "unresolved_claims": [
+        "Customer logos, review counts, funding and managed ad spend are vendor claims, not independently verified performance evidence.",
+        "No hands-on account, ad integration, creative output, checkout or campaign result is recorded; advertised channel coverage and approval enforcement are not independently tested."
+      ]
     }
   ]
 }
