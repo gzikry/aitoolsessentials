@@ -9,8 +9,8 @@ function score(t,a){let s=0,why=[];const text=t.summary+' '+t.best_for+' '+t.pro
  if(a.priority==='simplicity'&&/simple|easy|fast|friendly|straightforward/i.test(text)){s+=14;why.push('sounds aligned with a low-friction start')}
  if(a.priority==='control'&&/developer|api|integration|custom|agent|workflow|automation/i.test(text)){s+=14;why.push('supports a more controllable workflow')}
  if(a.priority==='portability'&&/export|open|api|integration|workflow/i.test(text)){s+=14;why.push('shows signals of a portable workflow')}
- if(a.budget==='free'&&/free/i.test(t.price)){s+=14;why.push('offers a free entry point')}
- if(a.budget==='low'&&/free|\$0|low|affordable/i.test(t.price+' '+t.summary)){s+=10;why.push('looks compatible with a cost-conscious trial')}
+ if(a.budget==='free'&&t.free_plan){s+=14;why.push('offers a free entry point')}
+ if(a.budget==='low'&&(t.free_plan||/\$0|low|affordable/i.test(t.price+' '+t.summary))){s+=10;why.push('looks compatible with a cost-conscious trial')}
  if(a.budget==='flexible')s+=5;
  if(a.complexity==='low'&&!/developer|api|self-host|advanced|agent/i.test(text)){s+=10;why.push('does not lead with heavy technical setup')}
  if(a.complexity==='high'&&/developer|api|self-host|advanced|agent|integration/i.test(text)){s+=10;why.push('offers signals of deeper control')}

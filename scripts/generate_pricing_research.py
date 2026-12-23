@@ -8,6 +8,8 @@ from datetime import date
 from pathlib import Path
 from typing import Any
 
+from pricing import has_free_plan
+
 DOMAIN = "https://aitoolsessentials.com"
 
 
@@ -24,7 +26,7 @@ def generate(root: Path, tools: list[dict[str, Any]] | None = None, today: str |
     current = [tool for tool in tools if tool.get("slug") in snapshots]
     current.sort(key=lambda tool: tool.get("name", "").lower())
     total = len(current)
-    free_count = sum("free" in str(tool.get("price", "")).lower() for tool in current)
+    free_count = sum(has_free_plan(tool) for tool in current)
     paid_count = total - free_count
     free_pct = round((free_count / total) * 100) if total else 0
     dates = [rec.get("date", "") for rec in snapshots.values() if rec.get("date")]
@@ -34,7 +36,7 @@ def generate(root: Path, tools: list[dict[str, Any]] | None = None, today: str |
     for tool in current:
         slug = tool["slug"]
         rec = snapshots[slug]
-        free = "free" in str(tool.get("price", "")).lower()
+        free = has_free_plan(tool)
         model = "Free tier available" if free else "Paid / sales-led"
         rows.append(
             '<tr>'

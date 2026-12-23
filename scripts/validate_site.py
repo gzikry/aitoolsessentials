@@ -12,6 +12,7 @@ import xml.etree.ElementTree as ET
 from datetime import date
 
 from enhance_structured_data import is_hands_on_published, valid_rating_value
+from pricing import has_free_plan
 from site_scope import is_public_rel, is_working_rel
 from affiliate_util import sponsored_href_needles
 from newsletter_hold import subscribe_endpoint
@@ -349,7 +350,7 @@ def main():
     # drifted: the title said "33 Free-Tier Picks" while the same page's body rendered 59 from
     # `len([t for t in tools if 'free' in t['price'].lower()])`. A number that contradicts
     # another number on the same page is worse than a stale one, so pin it to the derivation.
-    _free_n = len([t for t in tools if 'free' in str(t.get('price', '')).lower()])
+    _free_n = len([t for t in tools if has_free_plan(t)])
     for _cf in ROOT.rglob('*.html'):
         _crel = _cf.relative_to(ROOT)
         if any(s in _crel.parts for s in _claim_skip) or is_working_rel(_crel):

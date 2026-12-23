@@ -8,6 +8,7 @@ from datetime import datetime
 from pathlib import Path
 from typing import Any
 
+from pricing import has_free_plan
 from site_scope import is_email_draft, is_working_rel
 
 DOMAIN = "https://aitoolsessentials.com"
@@ -109,8 +110,8 @@ def generate_glossary(root: Path, tools: list[dict[str, Any]]) -> None:
 
 def generate_pricing_index(root: Path, tools: list[dict[str, Any]]) -> None:
     groups = {
-        "Free or free-tier AI tools": [t for t in tools if "free" in t.get("price", "").lower()],
-        "Paid-only AI tools": [t for t in tools if "paid" in t.get("price", "").lower() and "free" not in t.get("price", "").lower()],
+        "Free or free-tier AI tools": [t for t in tools if has_free_plan(t)],
+        "Paid-only AI tools": [t for t in tools if "paid" in t.get("price", "").lower() and not has_free_plan(t)],
         "Open/self-hostable or low-control-risk tools": [t for t in tools if any(x in " ".join(t.get("summary", "") if isinstance(t.get("summary", ""), str) else t.get("summary", [])).lower() + " " + " ".join(t.get("best_for", "") if isinstance(t.get("best_for", ""), str) else t.get("best_for", [])).lower() + " " + t.get("price", "").lower() for x in ["self-host", "open", "technical"])],
     }
     sections = []

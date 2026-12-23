@@ -15,6 +15,7 @@ import re
 from pathlib import Path
 from typing import Any
 
+from pricing import has_free_plan, software_offer
 from site_scope import is_working_rel
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -156,7 +157,7 @@ def itemlist_for_page(rel: Path, tools: list, by_slug: dict):
         items = tools
         name = 'AI Tools Directory'
     elif rel_s == 'free-ai-tools.html':
-        items = [t for t in tools if 'free' in t.get('price', '').lower()]
+        items = [t for t in tools if has_free_plan(t)]
         name = 'Best Free AI Tools'
     elif rel_s == 'tool-finder.html':
         items = sorted(tools, key=lambda t: float(t.get('rating', 0) or 0), reverse=True)[:20]
@@ -193,12 +194,7 @@ def software_schema_for_tool(tool: dict) -> dict[str, Any]:
         "applicationCategory": tool.get('category'),
         "description": tool.get('summary'),
         "url": f"{DOMAIN}/tools/{tool['slug']}/",
-        "offers": {
-            "@type": "Offer",
-            "price": "0",
-            "priceCurrency": "USD",
-            "description": tool.get('price', 'See official pricing'),
-        },
+        "offers": software_offer(tool),
         "publisher": {"@type": "Organization", "name": "AIToolsEssentials", "url": f"{DOMAIN}/"},
     }
     official = tool.get('official')

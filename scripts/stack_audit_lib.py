@@ -44,7 +44,7 @@ CATEGORY_HINTS = {
 KEYWORD_RULES = [
     (re.compile(r"writ|draft|copy|blog|essay|grant|grammar|edit", re.I), "writing"),
     (re.compile(r"research|citation|search|perplex|source-backed|literature", re.I), "research"),
-    (re.compile(r"cod|develop|ide\b|github|replit|cursor|programming|frontend", re.I), "coding"),
+    (re.compile(r"\b(?:code|codes|coder|coders|coding|developer|developers|development|ide|github|replit|cursor|programming|frontend)\b", re.I), "coding"),
     (re.compile(r"design|image|midjourney|firefly|leonardo|canva|graphic|visual", re.I), "design"),
     (re.compile(r"video|runway|heygen|synthesia|avatar|clip", re.I), "video"),
     (re.compile(r"audio|voice|speech|eleven|tts|podcast|dubb", re.I), "audio"),

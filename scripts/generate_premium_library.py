@@ -13,6 +13,7 @@ from datetime import datetime
 from pathlib import Path
 from typing import Any
 
+from pricing import pricing_pressure
 from premium_copy import (
     DEFAULT_HUB_URL,
     WELCOME_PATH,
@@ -270,11 +271,7 @@ def generate_decision_matrix(root: Path, tools: list[dict[str, Any]], today: str
     csv_rows = []
     for t in tools_list(tools):
         price = t.get("price") or ""
-        pressure = (
-            "free-first" if "free" in str(price).lower()
-            else "paid-only" if "paid" in str(price).lower()
-            else "verify official page"
-        )
+        pressure = pricing_pressure(price)
         rows_html.append(
             f'<tr><td><a href="/tools/{esc(t.get("slug"))}/">{esc(t.get("name"))}</a></td>'
             f'<td>{esc(t.get("category"))}</td><td>{esc(price)}</td>'

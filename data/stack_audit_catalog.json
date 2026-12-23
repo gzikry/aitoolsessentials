@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22",
+  "generated_at": "2026-12-23",
   "policy": "Normalized Stack Audit contract generated from data/tools.json and data/tool_sources.json. Numeric spend is never invented. Missing price or capability yields Review. Affiliate and sponsor flags are disclosure-only and never change score, inclusion, or recommendations. The viral.js $20/$35 heuristic is not used.",
   "rules": {
     "version": 1,
@@ -204,10 +204,10 @@
       "promotion_mentioned": true,
       "suggested_use_cases": [
         "writing",
-        "coding",
         "audio",
         "marketing",
-        "automation"
+        "automation",
+        "email"
       ],
       "capability_confidence": "keyword",
       "capabilities_known": true,
@@ -253,10 +253,10 @@
       "promotion_mentioned": false,
       "suggested_use_cases": [
         "writing",
-        "coding",
         "video",
         "audio",
-        "meetings"
+        "meetings",
+        "data"
       ],
       "capability_confidence": "keyword",
       "capabilities_known": true,
@@ -324,7 +324,6 @@
       "promotion_mentioned": false,
       "suggested_use_cases": [
         "writing",
-        "coding",
         "video",
         "audio"
       ],
@@ -624,7 +623,6 @@
       "promotion_mentioned": false,
       "suggested_use_cases": [
         "writing",
-        "coding",
         "design",
         "data"
       ],
@@ -719,10 +717,10 @@
       "promotion_mentioned": false,
       "suggested_use_cases": [
         "writing",
-        "coding",
         "design",
         "marketing",
-        "automation"
+        "automation",
+        "presentations"
       ],
       "capability_confidence": "keyword",
       "capabilities_known": true,
@@ -838,7 +836,6 @@
       "promotion_mentioned": false,
       "suggested_use_cases": [
         "writing",
-        "coding",
         "presentations",
         "data"
       ],
@@ -863,7 +860,6 @@
       "promotion_mentioned": false,
       "suggested_use_cases": [
         "writing",
-        "coding",
         "presentations",
         "data"
       ],
@@ -1260,9 +1256,9 @@
       "suggested_use_cases": [
         "writing",
         "research",
-        "coding",
         "design",
-        "marketing"
+        "marketing",
+        "email"
       ],
       "capability_confidence": "keyword",
       "capabilities_known": true,
@@ -1310,7 +1306,6 @@
       "numeric_list_price_usd": null,
       "promotion_mentioned": false,
       "suggested_use_cases": [
-        "coding",
         "design",
         "video",
         "automation"
@@ -1429,7 +1424,6 @@
       "suggested_use_cases": [
         "writing",
         "research",
-        "coding",
         "automation",
         "data"
       ],
@@ -1455,7 +1449,6 @@
       "suggested_use_cases": [
         "writing",
         "research",
-        "coding",
         "data"
       ],
       "capability_confidence": "keyword",
@@ -1611,8 +1604,7 @@
       "promotion_mentioned": true,
       "suggested_use_cases": [
         "writing",
-        "research",
-        "coding"
+        "research"
       ],
       "capability_confidence": "keyword",
       "capabilities_known": true,
@@ -1728,11 +1720,11 @@
       "numeric_list_price_usd": null,
       "promotion_mentioned": false,
       "suggested_use_cases": [
-        "coding",
         "video",
         "audio",
         "automation",
-        "email"
+        "email",
+        "data"
       ],
       "capability_confidence": "keyword",
       "capabilities_known": true,
@@ -1800,9 +1792,9 @@
       "suggested_use_cases": [
         "writing",
         "research",
-        "coding",
         "marketing",
-        "automation"
+        "automation",
+        "email"
       ],
       "capability_confidence": "keyword",
       "capabilities_known": true,
@@ -2310,7 +2302,6 @@
       "promotion_mentioned": false,
       "suggested_use_cases": [
         "writing",
-        "coding",
         "automation",
         "data"
       ],
@@ -2335,10 +2326,10 @@
       "promotion_mentioned": true,
       "suggested_use_cases": [
         "writing",
-        "coding",
         "design",
         "video",
-        "marketing"
+        "marketing",
+        "automation"
       ],
       "capability_confidence": "keyword",
       "capabilities_known": true,
@@ -2361,7 +2352,6 @@
       "promotion_mentioned": true,
       "suggested_use_cases": [
         "writing",
-        "coding",
         "video",
         "automation",
         "local"
@@ -2410,10 +2400,10 @@
       "promotion_mentioned": true,
       "suggested_use_cases": [
         "writing",
-        "coding",
         "video",
         "audio",
-        "meetings"
+        "meetings",
+        "data"
       ],
       "capability_confidence": "keyword",
       "capabilities_known": true,
@@ -2435,7 +2425,6 @@
       "numeric_list_price_usd": null,
       "promotion_mentioned": false,
       "suggested_use_cases": [
-        "coding",
         "automation",
         "data"
       ],
@@ -2487,7 +2476,6 @@
       "suggested_use_cases": [
         "writing",
         "research",
-        "coding",
         "email"
       ],
       "capability_confidence": "keyword",
@@ -2511,10 +2499,10 @@
       "promotion_mentioned": false,
       "suggested_use_cases": [
         "writing",
-        "coding",
         "design",
         "audio",
-        "meetings"
+        "meetings",
+        "email"
       ],
       "capability_confidence": "keyword",
       "capabilities_known": true,
@@ -2614,10 +2602,10 @@
       "promotion_mentioned": false,
       "suggested_use_cases": [
         "writing",
-        "coding",
         "video",
         "audio",
-        "meetings"
+        "meetings",
+        "marketing"
       ],
       "capability_confidence": "keyword",
       "capabilities_known": true,
@@ -2771,9 +2759,9 @@
       "suggested_use_cases": [
         "writing",
         "research",
-        "coding",
         "design",
-        "video"
+        "video",
+        "marketing"
       ],
       "capability_confidence": "keyword",
       "capabilities_known": true,
@@ -2819,10 +2807,10 @@
       "promotion_mentioned": false,
       "suggested_use_cases": [
         "writing",
-        "coding",
         "design",
         "video",
-        "audio"
+        "audio",
+        "marketing"
       ],
       "capability_confidence": "keyword",
       "capabilities_known": true,
@@ -2845,7 +2833,6 @@
       "promotion_mentioned": false,
       "suggested_use_cases": [
         "writing",
-        "coding",
         "video",
         "automation",
         "data"
@@ -2923,10 +2910,10 @@
       "promotion_mentioned": false,
       "suggested_use_cases": [
         "writing",
-        "coding",
         "design",
         "marketing",
-        "automation"
+        "automation",
+        "data"
       ],
       "capability_confidence": "keyword",
       "capabilities_known": true,
@@ -2949,10 +2936,10 @@
       "promotion_mentioned": false,
       "suggested_use_cases": [
         "writing",
-        "coding",
         "design",
         "video",
-        "automation"
+        "automation",
+        "data"
       ],
       "capability_confidence": "keyword",
       "capabilities_known": true,
@@ -2975,10 +2962,10 @@
       "promotion_mentioned": false,
       "suggested_use_cases": [
         "writing",
-        "coding",
         "design",
         "video",
-        "audio"
+        "audio",
+        "local"
       ],
       "capability_confidence": "keyword",
       "capabilities_known": true,
@@ -3053,7 +3040,6 @@
       "promotion_mentioned": false,
       "suggested_use_cases": [
         "writing",
-        "coding",
         "automation",
         "email",
         "presentations"
@@ -3079,10 +3065,10 @@
       "promotion_mentioned": true,
       "suggested_use_cases": [
         "writing",
-        "coding",
         "design",
         "automation",
-        "email"
+        "email",
+        "data"
       ],
       "capability_confidence": "keyword",
       "capabilities_known": true,
@@ -3131,10 +3117,10 @@
       "promotion_mentioned": true,
       "suggested_use_cases": [
         "writing",
-        "coding",
         "design",
         "video",
-        "automation"
+        "automation",
+        "presentations"
       ],
       "capability_confidence": "keyword",
       "capabilities_known": true,
@@ -3157,10 +3143,10 @@
       "promotion_mentioned": false,
       "suggested_use_cases": [
         "writing",
-        "coding",
         "design",
         "video",
-        "audio"
+        "audio",
+        "marketing"
       ],
       "capability_confidence": "keyword",
       "capabilities_known": true,
@@ -3209,10 +3195,10 @@
       "promotion_mentioned": false,
       "suggested_use_cases": [
         "writing",
-        "coding",
         "design",
         "marketing",
-        "data"
+        "data",
+        "local"
       ],
       "capability_confidence": "keyword",
       "capabilities_known": true,
@@ -3235,10 +3221,10 @@
       "promotion_mentioned": true,
       "suggested_use_cases": [
         "writing",
-        "coding",
         "design",
         "video",
-        "audio"
+        "audio",
+        "marketing"
       ],
       "capability_confidence": "keyword",
       "capabilities_known": true,
@@ -3312,10 +3298,10 @@
       "promotion_mentioned": false,
       "suggested_use_cases": [
         "writing",
-        "coding",
         "design",
         "video",
-        "audio"
+        "audio",
+        "marketing"
       ],
       "capability_confidence": "keyword",
       "capabilities_known": true,
@@ -3338,10 +3324,10 @@
       "promotion_mentioned": true,
       "suggested_use_cases": [
         "writing",
-        "coding",
         "design",
         "video",
-        "marketing"
+        "marketing",
+        "automation"
       ],
       "capability_confidence": "keyword",
       "capabilities_known": true,
@@ -3364,7 +3350,6 @@
       "promotion_mentioned": false,
       "suggested_use_cases": [
         "writing",
-        "coding",
         "video",
         "data"
       ],
@@ -3389,10 +3374,10 @@
       "promotion_mentioned": true,
       "suggested_use_cases": [
         "writing",
-        "coding",
         "design",
         "video",
-        "audio"
+        "audio",
+        "email"
       ],
       "capability_confidence": "keyword",
       "capabilities_known": true,
@@ -3441,10 +3426,10 @@
       "promotion_mentioned": true,
       "suggested_use_cases": [
         "writing",
-        "coding",
         "design",
         "video",
-        "audio"
+        "audio",
+        "email"
       ],
       "capability_confidence": "keyword",
       "capabilities_known": true,
@@ -3541,7 +3526,6 @@
       "numeric_list_price_usd": null,
       "promotion_mentioned": false,
       "suggested_use_cases": [
-        "coding",
         "automation",
         "data"
       ],
@@ -3591,10 +3575,10 @@
       "promotion_mentioned": false,
       "suggested_use_cases": [
         "writing",
-        "coding",
         "video",
         "audio",
-        "meetings"
+        "meetings",
+        "data"
       ],
       "capability_confidence": "keyword",
       "capabilities_known": true,
@@ -3642,10 +3626,10 @@
       "promotion_mentioned": false,
       "suggested_use_cases": [
         "writing",
-        "coding",
         "video",
         "audio",
-        "marketing"
+        "marketing",
+        "automation"
       ],
       "capability_confidence": "keyword",
       "capabilities_known": true,
@@ -3669,9 +3653,9 @@
       "suggested_use_cases": [
         "writing",
         "research",
-        "coding",
         "video",
-        "marketing"
+        "marketing",
+        "automation"
       ],
       "capability_confidence": "keyword",
       "capabilities_known": true,
