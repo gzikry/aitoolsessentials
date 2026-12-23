@@ -37,8 +37,28 @@ GUIDES = {
  'best-ai-tools-for-real-estate-agents.html':'Productivity',
 }
 
+def guide_source_checked_label(html: str, source_by_slug: dict) -> str:
+    """Date this guide from the tools it actually links, not the directory-wide stamp."""
+    slugs = []
+    for match in re.finditer(r'(?:\.\./|/)?tools/([a-z0-9-]+)/', html):
+        slug = match.group(1)
+        if slug in source_by_slug and slug not in slugs:
+            slugs.append(slug)
+    dates = sorted({
+        str(source_by_slug[slug].get('pricing_checked_date') or '')
+        for slug in slugs
+        if source_by_slug[slug].get('pricing_checked_date')
+    })
+    if not dates:
+        return 'Official product sources are listed on each linked review'
+    if dates[0] == dates[-1]:
+        return f'Official product sources checked {dates[0]}'
+    return f'Official product sources checked {dates[0]} to {dates[-1]}'
+
+
 def generate(root: Path) -> int:
     source_data=json.loads((root/'data/tool_sources.json').read_text())
+    source_by_slug={item.get('slug'): item for item in source_data.get('tools', [])}
     benchmark_data=json.loads((root/'data/benchmarks.json').read_text())
     benchmark_sources={x['id']:x for x in benchmark_data['sources']}
     changed=0
@@ -50,7 +70,8 @@ def generate(root: Path) -> int:
         ids=benchmark_data.get('coverage',{}).get(category,[])
         links=' · '.join(f'<a href="{benchmark_sources[i]["url"]}" target="_blank" rel="external noopener">{benchmark_sources[i]["name"]} [{i}] ↗</a>' for i in ids if i in benchmark_sources)
         if not links:links='<a href="../benchmarks/">No directly comparable category benchmark—see evidence policy</a>'
-        panel=f'''<!-- AIT GUIDE EVIDENCE START --><div class="review-benchmark"><span class="evidence-label">Guide evidence status</span><h3>Official product sources checked {source_data['checked_at']}</h3><p>Prices and vendor-policy links are maintained in the individual reviews. External benchmarks apply only to exact model/configuration records: {links}</p><p>Independent same-task hands-on ranking: <strong>not yet published</strong>. Until retained test logs exist, ordering remains an editorial product assessment. <a href="../legal/testing-protocol.html">Testing protocol →</a></p></div><!-- AIT GUIDE EVIDENCE END -->'''
+        checked_label=guide_source_checked_label(h, source_by_slug)
+        panel=f'''<!-- AIT GUIDE EVIDENCE START --><div class="review-benchmark"><span class="evidence-label">Guide evidence status</span><h3>{checked_label}</h3><p>Prices and vendor-policy links are maintained in the individual reviews. External benchmarks apply only to exact model/configuration records: {links}</p><p>Independent same-task hands-on ranking: <strong>not yet published</strong>. Until retained test logs exist, ordering remains an editorial product assessment. <a href="../legal/testing-protocol.html">Testing protocol →</a></p></div><!-- AIT GUIDE EVIDENCE END -->'''
         idx=h.find('<h2>')
         if idx>=0:h=h[:idx]+panel+h[idx:]
 

@@ -2,6 +2,10 @@
 """Generate SEO growth hubs: free AI tools and alternatives."""
 from pathlib import Path
 import json
+import sys
+
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from pricing import has_free_plan
 
 HEADER = '''<header class="global-nav"><a class="brand" href="/index.html"><span class="brand-glyph">ATE</span><span>AIToolsEssentials</span></a><nav class="nav-links"><a href="/tools/index.html">Tools</a><a href="/tool-finder.html">Tool finder</a><a href="/free-ai-tools.html">Free AI tools</a><a href="/alternatives/index.html">Alternatives</a><a href="/comparisons/best-ai-tools.html">Best AI tools</a><a href="/categories/index.html">Categories</a><a href="/articles/index.html">Guides</a></nav><a class="nav-cta" href="/pricing/">Premium</a></header>'''
 FOOTER = '''<footer class="footer"><span>© 2026 AIToolsEssentials</span><a href="/advertise/index.html" rel="nofollow">Advertise</a><a href="/submit-tool.html" rel="nofollow">Submit a tool</a><a href="/community/test-report.html" rel="nofollow">Report your results</a><a href="/legal/affiliate-disclosure.html" rel="nofollow">Affiliate disclosure</a><a href="mailto:contact@aitoolsessentials.com">Contact</a><a href="/legal/about.html">About</a><a href="/legal/privacy.html">Privacy</a><a href="/legal/terms.html">Terms</a></footer>'''
@@ -10,7 +14,7 @@ def card(t):
     return f'''<article class="content-hub-card"><span>{t['category']} · {t['price']}</span><h3><a href="/tools/{t['slug']}/">{t['name']}</a></h3><p>{t['summary']}</p><p><strong>Best for:</strong> {t.get('best_for','')}</p><a class="button button-blue small" href="/tools/{t['slug']}/">Read review</a></article>'''
 
 def generate_free(root: Path, tools):
-    free = [t for t in tools if 'free' in t.get('price','').lower()]
+    free = [t for t in tools if has_free_plan(t)]
     by_cat = {}
     for t in free:
         by_cat.setdefault(t['category'], []).append(t)

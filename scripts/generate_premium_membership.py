@@ -11,6 +11,7 @@ from datetime import datetime
 from pathlib import Path
 from typing import Any, Iterator
 
+from pricing import pricing_pressure
 from premium_copy import (
     ACCESS_COPY,
     ACCESS_EMAIL,
@@ -380,7 +381,9 @@ def generate_whop_pack(root: Path, tools: list[dict[str, Any]], today: str) -> N
     matrix_rows = []
     for t in sorted_tools:
         price = str(t.get("price", ""))
-        pressure = "free-first" if "free" in price.lower() else "paid-only" if "paid" in price.lower() else "verify"
+        pressure = pricing_pressure(price)
+        if pressure == "verify official page":
+            pressure = "verify"
         matrix_rows.append([t.get("name"), t.get("slug"), t.get("category"), price, t.get("rating"), pressure, t.get("best_for"), t.get("summary")])
     write_csv(download_dir / "premium-tool-decision-matrix-2026-09.csv", ["name", "slug", "category", "pricing", "editorial_score", "pricing_pressure", "best_for", "summary"], matrix_rows)
 

@@ -14,6 +14,7 @@ EMAIL = 'contact@aitoolsessentials.com'
 from affiliate_util import approved_programs, public_affiliate_href, product_links_module, NOUS_OFFER
 from badge_ledger import CITE_STYLE, cite_drawer_html
 from enhance_structured_data import software_schema_for_tool, valid_rating_value
+from pricing import has_free_plan
 from redact import mask_personal
 from sourced_limits_20261213 import TOOL_FAQS, TOOL_LEADS, TOOL_SECTIONS
 
@@ -62,13 +63,34 @@ def _text(value) -> str:
     return str(value).replace('<', '&lt;').replace('>', '&gt;')
 
 
+def evaluation_copy(tool, name, rating) -> str:
+    links = (
+        'See <a href="../../methodology/">how we review</a>, the '
+        '<a href="../../evidence/">evidence log</a>, and our '
+        '<a href="../../benchmarks/">benchmark policy</a>.'
+    )
+    if rating is not None:
+        return (
+            f'This page publishes an editorial score of {rating}/5 for {name}. '
+            f'That score is an editorial product assessment of job fit, output quality, '
+            f'adoption, and cost. It is not a hands-on test result. We have not tested {name} yet. '
+            f'This review uses the vendor\'s published pricing and documentation, benchmark data '
+            f'where the exact model is identifiable, and the trial checklist above. {links}'
+        )
+    return (
+        f'We have not published an editorial score for {name} yet, and we have not tested {name} yet. '
+        f'This review uses the vendor\'s published pricing and documentation, benchmark data '
+        f'where the exact model is identifiable, and the trial checklist above. {links}'
+    )
+
+
 def _price_rows(tool):
     detail = tool.get('pricing_detail')
     if detail:
         return [(r[0], f"{r[1]} — {r[2]}" if len(r) > 2 else r[1]) for r in detail]
     price = tool.get('price', '')
     rows = [('Entry price', price)]
-    if 'free' in price.lower():
+    if has_free_plan(price):
         rows.insert(0, ('Free tier', 'Yes'))
     else:
         rows.append(('Free tier', 'Not advertised — check current offers'))
@@ -452,7 +474,7 @@ def generate_review_page(root: Path, tool: dict, tools: list, today: str) -> Non
 <h2>How {name} compares</h2>
 <p>{compare_para}</p>
 <h2>How we evaluated</h2>
-{rationale_html}<p>We don't publish an editorial score until we have tested a tool hands-on, and we have not tested {name} yet. This review uses the vendor's published pricing and documentation, benchmark data where the exact model is identifiable, and the trial checklist above. See <a href="../../methodology/">how we review</a>, the <a href="../../evidence/">evidence log</a>, and our <a href="../../benchmarks/">benchmark policy</a>.</p>
+{rationale_html}<p>{evaluation_copy(tool, name, rating)}</p>
 {best_plan_html}{limit_section}<h2>Frequently asked questions</h2>
 <div class="faq-list">
 {faq_html}</div>
