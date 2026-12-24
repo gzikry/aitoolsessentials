@@ -35,7 +35,34 @@ GUIDES = {
  'best-ai-search-engines.html':'Research',
  'best-ai-image-tools.html':'Creative',
  'best-ai-tools-for-real-estate-agents.html':'Productivity',
+ # Audience guides rewritten later by generate_audience_guides.py. Keep them
+ # here so a post-rewrite enhance pass can restore the evidence panel.
+ 'best-ai-tools-for-freelancers.html':'Productivity',
+ 'best-ai-tools-for-students.html':'Research',
+ 'best-ai-tools-for-agencies.html':'Creative',
+ 'best-ai-tools-for-developers.html':'Development',
+ 'best-ai-tools-for-consultants.html':'General AI Assistant',
+ 'best-ai-tools-for-healthcare-admin.html':'Research',
+ 'best-ai-tools-for-lawyers.html':'Research',
+ 'best-ai-tools-for-teachers.html':'Productivity',
+ 'best-ai-tools-for-nonprofits.html':'Productivity',
+ 'best-ai-tools-for-podcast-shows.html':'Audio',
+ 'best-ai-tools-for-property-managers.html':'Productivity',
 }
+
+AUDIENCE_GUIDE_FILES = (
+    'best-ai-tools-for-freelancers.html',
+    'best-ai-tools-for-students.html',
+    'best-ai-tools-for-agencies.html',
+    'best-ai-tools-for-developers.html',
+    'best-ai-tools-for-consultants.html',
+    'best-ai-tools-for-healthcare-admin.html',
+    'best-ai-tools-for-lawyers.html',
+    'best-ai-tools-for-teachers.html',
+    'best-ai-tools-for-nonprofits.html',
+    'best-ai-tools-for-podcast-shows.html',
+    'best-ai-tools-for-property-managers.html',
+)
 
 def guide_source_checked_label(html: str, source_by_slug: dict) -> str:
     """Date this guide from the tools it actually links, not the directory-wide stamp."""
@@ -56,6 +83,11 @@ def guide_source_checked_label(html: str, source_by_slug: dict) -> str:
     return f'Official product sources checked {dates[0]} to {dates[-1]}'
 
 
+def _depth_heading(depth: str) -> str:
+    match = re.search(r'<h2>(.*?)</h2>', depth)
+    return match.group(1) if match else ''
+
+
 def generate(root: Path) -> int:
     source_data=json.loads((root/'data/tool_sources.json').read_text())
     source_by_slug={item.get('slug'): item for item in source_data.get('tools', [])}
@@ -66,7 +98,12 @@ def generate(root: Path) -> int:
         p=root/'articles'/filename
         if not p.exists():continue
         h=p.read_text();original=h
+        # Strip both injected blocks before locating the first article heading.
+        # Depth sections contain <h2> tags, so inserting the evidence panel while
+        # a depth block is still on the page plants the panel inside that block.
+        # The next depth replace then deletes the panel with the old depth block.
         h=re.sub(r'<!-- AIT GUIDE EVIDENCE START -->.*?<!-- AIT GUIDE EVIDENCE END -->','',h,flags=re.S)
+        h=re.sub(r'<!-- AIT GUIDE DEPTH START -->.*?<!-- AIT GUIDE DEPTH END -->','',h,flags=re.S)
         ids=benchmark_data.get('coverage',{}).get(category,[])
         links=' · '.join(f'<a href="{benchmark_sources[i]["url"]}" target="_blank" rel="external noopener">{benchmark_sources[i]["name"]} [{i}] ↗</a>' for i in ids if i in benchmark_sources)
         if not links:links='<a href="../benchmarks/">No directly comparable category benchmark—see evidence policy</a>'
@@ -76,13 +113,17 @@ def generate(root: Path) -> int:
         if idx>=0:h=h[:idx]+panel+h[idx:]
 
         # Depth section: replaces any previous marker block so the pass stays idempotent.
-        h=re.sub(r'<!-- AIT GUIDE DEPTH START -->.*?<!-- AIT GUIDE DEPTH END -->','',h,flags=re.S)
+        # Audience-guide pages already carry unmarked depth copy from
+        # generate_audience_guides.py; do not inject a second copy.
         depth=PAGE_DEPTH.get(filename)
         if depth:
-            block=('<!-- AIT GUIDE DEPTH START -->'+depth+'<!-- AIT GUIDE DEPTH END -->')
-            pos=h.find('<h2>')
-            if pos>=0:
-                h=h[:pos]+block+h[pos:]
+            heading = _depth_heading(depth)
+            already = bool(heading) and heading in h
+            if not already:
+                block=('<!-- AIT GUIDE DEPTH START -->'+depth+'<!-- AIT GUIDE DEPTH END -->')
+                pos=h.find('<h2>')
+                if pos>=0:
+                    h=h[:pos]+block+h[pos:]
         if h!=original:p.write_text(h);changed+=1
     print(f'Enhanced buyer-guide evidence on {changed} pages')
     return changed

@@ -1,4 +1,4 @@
-# AIToolsEssentials Premium — Whop Upload Pack — NOVEMBER (2026-12-23)
+# AIToolsEssentials Premium — Whop Upload Pack — NOVEMBER (2026-12-24)
 
 This is the November member drop. Upload each section as a Whop post and attach the matching CSV from `admin/whop-premium/files/`.
 
