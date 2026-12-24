@@ -134,6 +134,10 @@ generate_comparison_hub(root)
 
 from generate_audience_guides import generate as generate_audience_guide_pages
 generate_audience_guide_pages(root)
+# generate_audience_guides.py rewrites those pages from scratch and drops the
+# evidence panel injected above. Re-apply the panel after that rewrite so each
+# audience guide keeps its own linked-source dates.
+enhance_buyer_guides(root)
 
 from enhance_faq_schema import generate as enhance_faq_schema
 enhance_faq_schema(root)
