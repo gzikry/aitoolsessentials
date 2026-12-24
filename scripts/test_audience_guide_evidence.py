@@ -13,6 +13,7 @@ sys.path.insert(0, str(ROOT / "scripts"))
 
 from enhance_guides import (  # noqa: E402
     AUDIENCE_GUIDE_FILES,
+    GUIDES as ENHANCED_GUIDES,
     generate as enhance_buyer_guides,
     guide_source_checked_label,
 )
@@ -60,7 +61,7 @@ class AudienceGuideEvidenceTests(unittest.TestCase):
     def test_rewrite_then_enhance_is_idempotent(self) -> None:
         originals = {
             filename: (ROOT / "articles" / filename).read_text(encoding="utf-8")
-            for filename in AUDIENCE_GUIDE_FILES
+            for filename in ENHANCED_GUIDES
         }
         try:
             generate_audience_guides(ROOT)
