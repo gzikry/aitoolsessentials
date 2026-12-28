@@ -1,5 +1,10 @@
 #!/usr/bin/env python3
-"""Print only new actionable AIToolsEssentials mail; otherwise print nothing."""
+"""Print actionable new AIToolsEssentials mail, and re-alert unanswered alerts.
+
+A message is alerted once. If no reply appears in mail-automation-sends.log,
+it is re-alerted after 24 hours so an alerted-but-unanswered message cannot
+stay silent forever.
+"""
 from __future__ import annotations
 
 import argparse
