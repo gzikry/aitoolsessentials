@@ -6,6 +6,7 @@ import argparse
 import json
 import subprocess
 import sys
+from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
 ACCOUNT = "aitools"
@@ -30,6 +31,8 @@ SELF_ALIASES = {
     "contact@aitoolsessentials.com",
     "weekly@news.aitoolsessentials.com",
 }
+ROOT = Path(__file__).resolve().parents[1]
+SEND_LOG = ROOT / "mail-automation-sends.log"
 STATE = Path.home() / ".local" / "state" / "aitoolsessentials" / "hourly-mail.json"
 
 # Platform lifecycle/marketing drips that are never actionable on their own. Matched on the
@@ -224,33 +227,195 @@ def disposition(message: dict) -> tuple[bool, str]:
     return True, "New incoming message — review and classify."
 
 
-# Bump when the fingerprint shape changes: state written by an older shape can
-# never match the new keys, so it is re-seeded instead of firing every message in
-# the window as "new" on the first run after a code change.
-STATE_VERSION = 2
+# Alert state tracks messages we have alerted on, not just everything we have
+# seen. A message that was alerted but never answered must re-alert after a
+# cooldown; otherwise the next hourly run silently marks it seen forever.
+STATE_VERSION = 3
+ALERT_COOLDOWN_HOURS = 24
 # How many fingerprints to retain. The mailbox window is 100/folder, but retaining
 # more than the live window means mail that scrolls out of view and back in later
 # (a reply thread Gmail re-lists) still never re-alerts.
 STATE_LIMIT = 5000
 
 
-def load_seen() -> tuple[set[str], bool]:
-    """Return (fingerprints, is_current_shape)."""
+def parse_send_log(path: Path = SEND_LOG) -> list[dict]:
+    """Read mail-automation-sends.log into timestamped outbound records.
+
+    The log is tab-separated with a leading UTC timestamp and key=value fields.
+    A missing log is not an error: it simply means there is no evidence of a
+    reply to match against.
+    """
     try:
-        payload = json.loads(STATE.read_text())
-        if payload.get("version") != STATE_VERSION:
-            return set(), False
-        return set(payload.get("seen", [])), True
+        text = path.read_text(encoding="utf-8")
+    except FileNotFoundError:
+        return []
+    records: list[dict] = []
+    for line in text.splitlines():
+        parts = line.split("\t")
+        if not parts or not parts[0]:
+            continue
+        try:
+            sent_at = datetime.fromisoformat(parts[0].replace("Z", "+00:00"))
+        except ValueError:
+            continue
+        fields: dict[str, str] = {}
+        for part in parts[1:]:
+            if "=" in part:
+                key, value = part.split("=", 1)
+                fields[key] = value
+        records.append(
+            {
+                "dt": sent_at,
+                "to": fields.get("to", ""),
+                "cc": fields.get("cc", ""),
+                "subject": fields.get("subject", ""),
+                "thread": fields.get("thread", ""),
+            }
+        )
+    return records
+
+
+def _recipients(record: dict) -> set[str]:
+    raw = " ".join(part for part in (record.get("to", ""), record.get("cc", "")) if part)
+    return {
+        item.strip().lower()
+        for item in raw.replace(";", ",").split(",")
+        if item.strip()
+    }
+
+
+def _normalise_subject(subject: str) -> str:
+    value = (subject or "").strip().lower()
+    while value.startswith(("re:", "fw:")):
+        value = value.split(":", 1)[-1].strip()
+    return " ".join(value.split())
+
+
+def alert_resolved(alert: dict, outbound: list[dict]) -> bool:
+    """Return True when a logged reply answers the alerted message.
+
+    Matching is deliberately conservative: same recipient/thread, or the same
+    subject after stripping Re:/FW:. FormSubmit submission replies to a published
+    support address often do not satisfy this, so those alerts re-alert until the
+    next run can resolve them another way. That is better than silently dropping
+    an unanswered request.
+    """
+    sender = (alert.get("sender") or "").lower()
+    alert_at = datetime.fromisoformat(alert["first_alerted"].replace("Z", "+00:00"))
+    for record in outbound:
+        if record["dt"] < alert_at:
+            continue
+        if sender in _recipients(record):
+            return True
+        if alert.get("thread") and record.get("thread") and alert["thread"] == record["thread"]:
+            return True
+        if _normalise_subject(alert.get("subject", "")) == _normalise_subject(record.get("subject", "")):
+            return True
+    return False
+
+
+def load_state() -> tuple[dict, bool]:
+    """Return (state, is_current_shape). Version 2 is migrated, not reseeded."""
+    try:
+        payload = json.loads(STATE.read_text(encoding="utf-8"))
     except Exception:
-        return set(), False
-
-
-def save_seen(fingerprints: set[str]) -> None:
-    STATE.parent.mkdir(parents=True, exist_ok=True)
-    kept = sorted(fingerprints)[-STATE_LIMIT:]
-    STATE.write_text(
-        json.dumps({"version": STATE_VERSION, "seen": kept}, indent=2) + "\n"
+        return {"version": STATE_VERSION, "seen": set(), "alerted": {}}, False
+    version = payload.get("version")
+    if version == 2:
+        # Old runs had only a seen list and no reply tracking. Keep the baseline
+        # and start with no alerted items rather than re-alerting the whole window.
+        return {"version": STATE_VERSION, "seen": set(payload.get("seen", [])), "alerted": {}}, True
+    if version != STATE_VERSION:
+        return {"version": STATE_VERSION, "seen": set(), "alerted": {}}, False
+    return (
+        {
+            "version": STATE_VERSION,
+            "seen": set(payload.get("seen", [])),
+            "alerted": dict(payload.get("alerted", {})),
+        },
+        True,
     )
+
+
+def save_state(state: dict) -> None:
+    STATE.parent.mkdir(parents=True, exist_ok=True)
+    kept_seen = sorted(state["seen"])[-STATE_LIMIT:]
+    alerted = {key: state["alerted"][key] for key in sorted(state["alerted"])}
+    STATE.write_text(
+        json.dumps(
+            {"version": STATE_VERSION, "seen": kept_seen, "alerted": alerted},
+            indent=2,
+        )
+        + "\n",
+        encoding="utf-8",
+    )
+
+
+def compute_alerts(
+    messages: list[dict],
+    state: dict,
+    outbound: list[dict],
+    now: datetime | None = None,
+    cooldown_hours: int = ALERT_COOLDOWN_HOURS,
+) -> list[str]:
+    """Return new and re-alerts, and update state in place.
+
+    A message is alerted once, then remains alerted until a logged reply matches
+    it or the cooldown expires. This closes the gap where an actionable message
+    was alerted and then never answered, but the next hourly run treated its
+    fingerprint as seen and stayed silent.
+    """
+    now = now or datetime.now(timezone.utc)
+    seen = set(state["seen"])
+    alerted = dict(state["alerted"])
+    current = {fingerprint(message) for message in messages}
+    alerts: list[str] = []
+
+    for message in reversed(messages):
+        key = fingerprint(message)
+        if key in seen:
+            continue
+        actionable, reason = disposition(message)
+        if not actionable:
+            continue
+        sender = (message.get("from") or {}).get("addr", "unknown sender")
+        alerted[key] = {
+            "first_alerted": now.isoformat(),
+            "last_alerted": now.isoformat(),
+            "sender": sender,
+            "subject": message.get("subject") or "",
+            "date": message.get("date") or "",
+            "reason": reason,
+        }
+        seen.add(key)
+        alerts.append(
+            f"ACTIONABLE EMAIL\n"
+            f"From: {sender}\n"
+            f"Subject: {message.get('subject') or '(no subject)'}\n"
+            f"Date: {message.get('date') or 'unknown'}\n"
+            f"Next: {reason}"
+        )
+
+    for key, alert in list(alerted.items()):
+        if key not in current:
+            continue
+        if alert_resolved(alert, outbound):
+            del alerted[key]
+            continue
+        last = datetime.fromisoformat(alert["last_alerted"].replace("Z", "+00:00"))
+        if now - last >= timedelta(hours=cooldown_hours):
+            alerts.append(
+                f"ACTIONABLE EMAIL — UNANSWERED\n"
+                f"From: {alert.get('sender', 'unknown sender')}\n"
+                f"Subject: {alert.get('subject') or '(no subject)'}\n"
+                f"Date: {alert.get('date') or 'unknown'}\n"
+                f"Next: {alert.get('reason', 'Review and respond.')}"
+            )
+            alert["last_alerted"] = now.isoformat()
+
+    state["seen"] = seen
+    state["alerted"] = alerted
+    return alerts
 
 
 def main() -> int:
@@ -263,36 +428,18 @@ def main() -> int:
         for folder in FOLDERS:
             messages.extend(list_messages(folder))
         current = {fingerprint(message) for message in messages}
-        seen, shape_current = load_seen()
+        state, shape_current = load_state()
         # A missing state file, --initialize, or a fingerprint-shape change all mean
         # "seed now, alert on nothing": we cannot tell old mail from new without a
         # baseline, and firing the whole window would bury a real alert in noise.
         if args.initialize or not shape_current:
-            save_seen(current | seen)
+            state["seen"] = state["seen"] | current
+            state["alerted"] = {}
+            save_state(state)
             return 0
 
-        alerts = []
-        alerted: set[str] = set()
-        for message in reversed(messages):
-            key = fingerprint(message)
-            # Skip mail already handled, and skip the second copy of a message that
-            # Gmail exposes in more than one folder, so one mail alerts once.
-            if key in seen or key in alerted:
-                continue
-            actionable, reason = disposition(message)
-            if actionable:
-                alerted.add(key)
-                sender = (message.get("from") or {}).get("addr", "unknown sender")
-                alerts.append(
-                    f"ACTIONABLE EMAIL\n"
-                    f"From: {sender}\n"
-                    f"Subject: {message.get('subject') or '(no subject)'}\n"
-                    f"Date: {message.get('date') or 'unknown'}\n"
-                    f"Next: {reason}"
-                )
-        # Merge rather than replace: fingerprints outside the live window must
-        # survive, or that mail re-alerts when Gmail lists it again.
-        save_seen(seen | current)
+        alerts = compute_alerts(messages, state, parse_send_log())
+        save_state(state)
         if alerts:
             print("\n\n".join(alerts))
         return 0
