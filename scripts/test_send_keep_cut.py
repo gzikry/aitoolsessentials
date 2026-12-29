@@ -224,6 +224,25 @@ def main() -> None:
             errors.append(f"w52 subject was {subject!r}")
     if (REPO / "admin" / "newsletter" / "2026-w52.approved").exists():
         errors.append("w52 approval file must not be committed")
+    draft53 = (REPO / "admin" / "newsletter" / "2026-w53-draft.html").read_text(encoding="utf-8")
+    try:
+        html = email_html(draft53)
+    except ValueError as exc:
+        errors.append(f"w53 draft refused: {exc}")
+    else:
+        if "{{{RESEND_UNSUBSCRIBE_URL}}}" not in html:
+            errors.append("w53 broadcast missing the Resend unsubscribe URL")
+        if POSTAL_ADDRESS not in html or "\u2014 AIToolsEssentials" not in html:
+            errors.append("w53 broadcast missing the footer or the brand sign-off")
+        if "george" in html.casefold():
+            errors.append("w53 broadcast uses a personal name")
+        if "mailto:aitoolsessentials@gmail.com?subject=Unsubscribe%20Keep%2C%20Test%2C%20Cut" in html:
+            errors.append("w53 broadcast still uses the mailto unsubscribe")
+        subject = (REPO / "admin" / "newsletter" / "2026-w53-subject.txt").read_text(encoding="utf-8").strip()
+        if subject != "Suno's new top plan costs $120 a month":
+            errors.append(f"w53 subject was {subject!r}")
+    if (REPO / "admin" / "newsletter" / "2026-w53.approved").exists():
+        errors.append("w53 approval file must not be committed")
     drafts = sorted((REPO / "admin" / "newsletter").glob("*-draft.html"))
     if not drafts:
         errors.append("no newsletter drafts to balance")

@@ -52,10 +52,15 @@ def main() -> None:
     if "Previous · Issue 13 · Firefly's $9.99 window closed Sunday" not in committed_w51:
         errors.append("committed w51 pager missing the previous issue")
     committed_w52 = _pager((REPO / "newsletter" / "2026-w52.html").read_text(encoding="utf-8"))
-    if "newsletter-pager-next" in committed_w52:
-        errors.append("committed w52 pager invented a newer issue")
+    if 'href="/newsletter/2026-w53.html"' not in committed_w52 or "Next · Issue 16 ·" not in committed_w52:
+        errors.append("committed w52 pager missing the next issue")
     if "Previous · Issue 14 · Otter Pro costs double when you pay monthly" not in committed_w52:
         errors.append("committed w52 pager missing the previous issue")
+    committed_w53 = _pager((REPO / "newsletter" / "2026-w53.html").read_text(encoding="utf-8"))
+    if "newsletter-pager-next" in committed_w53:
+        errors.append("committed w53 pager invented a newer issue")
+    if "Previous · Issue 15 · Ideogram's yearly plans just got pricier" not in committed_w53:
+        errors.append("committed w53 pager missing the previous issue")
     root = Path(tempfile.mkdtemp())
     shutil.copytree(REPO / "admin" / "newsletter", root / "admin" / "newsletter")
     shutil.copytree(REPO / "newsletter", root / "newsletter")
@@ -177,10 +182,25 @@ def main() -> None:
     if "<table" in w51_page:
         errors.append("w51 public page kept an email table")
     w52_page = (root / "newsletter" / "2026-w52.html").read_text(encoding="utf-8")
-    if "newsletter-pager-next" in w52_page:
-        errors.append("w52 invented a newer issue")
+    if 'href="/newsletter/2026-w53.html"' not in w52_page or "Next · Issue 16 ·" not in w52_page:
+        errors.append("w52 missing the next issue")
     if "Previous · Issue 14 · Otter Pro costs double when you pay monthly" not in w52_page:
         errors.append("w52 missing the previous issue")
+    w53_page = (root / "newsletter" / "2026-w53.html").read_text(encoding="utf-8")
+    if "newsletter-pager-next" in w53_page:
+        errors.append("w53 invented a newer issue")
+    if "Previous · Issue 15 · Ideogram's yearly plans just got pricier" not in w53_page:
+        errors.append("w53 missing the previous issue")
+    if "Issue 16 · 29 Dec 2026" not in w53_page or "Suno's new top plan costs $120 a month" not in w53_page:
+        errors.append("w53 missing the issue line or headline")
+    if "Tue 29 Dec 2026" in w53_page:
+        errors.append("w53 public page kept the weekday")
+    if "{{{RESEND_UNSUBSCRIBE_URL}}}" in w53_page:
+        errors.append("w53 published the send placeholder")
+    if "<strong>KEEP.</strong>" not in w53_page or "<strong>TEST FIRST.</strong>" not in w53_page or "<strong>CUT.</strong>" not in w53_page:
+        errors.append("w53 missing keep/test/cut paragraphs")
+    if "<table" in w53_page:
+        errors.append("w53 public page kept an email table")
     if "Issue 15 · 22 Dec 2026" not in w52_page or "Ideogram's yearly plans just got pricier" not in w52_page:
         errors.append("w52 missing the issue line or headline")
     if "Tue 22 Dec 2026" in w52_page:
@@ -209,7 +229,7 @@ def main() -> None:
     if 'href="/subscribe/">Get the free email' not in w38_page:
         errors.append("w38 missing the subscribe CTA")
     sitemap = (REPO / "sitemap.xml").read_text(encoding="utf-8")
-    for slug in ("2026-w52.html", "2026-w51.html", "2026-w50.html", "2026-w49.html", "2026-w48.html", "2026-w47.html", "2026-w45.html", "2026-w44.html", "2026-w43.html", "2026-w42.html", "2026-w38.html", "2026-w35.html"):
+    for slug in ("2026-w53.html", "2026-w52.html", "2026-w51.html", "2026-w50.html", "2026-w49.html", "2026-w48.html", "2026-w47.html", "2026-w45.html", "2026-w44.html", "2026-w43.html", "2026-w42.html", "2026-w38.html", "2026-w35.html"):
         if f"https://aitoolsessentials.com/newsletter/{slug}" not in sitemap:
             errors.append(f"sitemap missing {slug}")
     issue1 = (root / "newsletter" / "2026-w35.html").read_text(encoding="utf-8")
@@ -244,11 +264,14 @@ def main() -> None:
         errors.append("w51 missing the archive back-link")
     if 'href="/newsletter/">← All past issues' not in w52_page:
         errors.append("w52 missing the archive back-link")
+    if 'href="/newsletter/">← All past issues' not in w53_page:
+        errors.append("w53 missing the archive back-link")
     if "george" in w45_page.casefold():
         errors.append("w45 uses a personal name")
     if "1090 West Foothill, Claremont, CA 91711" not in w45_page:
         errors.append("w45 missing the postal address")
     hub = (root / "newsletter" / "index.html").read_text(encoding="utf-8")
+    w53 = hub.find("/newsletter/2026-w53.html")
     w52 = hub.find("/newsletter/2026-w52.html")
     w51 = hub.find("/newsletter/2026-w51.html")
     w50 = hub.find("/newsletter/2026-w50.html")
@@ -261,8 +284,8 @@ def main() -> None:
     w42 = hub.find("/newsletter/2026-w42.html")
     w38 = hub.find("/newsletter/2026-w38.html")
     w35 = hub.find("/newsletter/2026-w35.html")
-    if not (0 <= w52 < w51 < w50 < w49 < w48 < w47 < w45 < w44 < w43 < w42 < w38 < w35):
-        errors.append(f"archive order is {w52}, {w51}, {w50}, {w49}, {w48}, {w47}, {w45}, {w44}, {w43}, {w42}, {w38}, {w35}")
+    if not (0 <= w53 < w52 < w51 < w50 < w49 < w48 < w47 < w45 < w44 < w43 < w42 < w38 < w35):
+        errors.append(f"archive order is {w53}, {w52}, {w51}, {w50}, {w49}, {w48}, {w47}, {w45}, {w44}, {w43}, {w42}, {w38}, {w35}")
     if "Auteo and Magi2AI match each other line for line, and their vendor says one company runs both. Pick one, for a month, or neither." not in hub:
         errors.append("archive index dropped the issue 12 dek")
     if 'The six-month Pro intro ran out on 6 Dec. If you got in, you bought six cheap months, and the bill has two dates in it.' not in hub:
@@ -271,6 +294,8 @@ def main() -> None:
         errors.append("archive index dropped the issue 14 dek")
     if "Between our 15 Dec and 22 Dec checks, yearly Plus, Pro and Team all went up. Their monthly prices didn't move." not in hub:
         errors.append("archive index dropped the issue 15 dek")
+    if "On 29 Dec, Suno's pricing page showed a fourth plan, Platinum, above Premier. Pro and Premier didn't move." not in hub:
+        errors.append("archive index dropped the issue 16 dek")
     if "Adobe, ElevenLabs, Slack and TinyCommand all cut the first payment this month. The renewal stays at list, so price the year, not the month." not in hub:
         errors.append("archive index dropped the issue 11 dek")
     if "Google, OpenAI and xAI all sell a chat plan under $10 now, and the $100 tiers bundle API credits. A second $20 assistant is the easy cut." not in hub:
@@ -324,6 +349,11 @@ def main() -> None:
         errors.append(f"w52 draft parsed as issue {parsed52.issue} {parsed52.when!r}")
     if parsed52.title != "Ideogram's yearly plans just got pricier":
         errors.append(f"w52 title parsed as {parsed52.title!r}")
+    parsed53 = parse_draft((REPO / "admin" / "newsletter" / "2026-w53-draft.html").read_text(encoding="utf-8"), "2026-w53")
+    if parsed53.when != "Tue 29 Dec 2026" or parsed53.issue != 16:
+        errors.append(f"w53 draft parsed as issue {parsed53.issue} {parsed53.when!r}")
+    if parsed53.title != "Suno's new top plan costs $120 a month":
+        errors.append(f"w53 title parsed as {parsed53.title!r}")
     if "Sonaopus is $99 once" not in hub or "The AI bill you forgot to cancel" not in hub:
         errors.append("archive index dropped an issue")
     if "Issues 2 and 3 were not published." not in hub:
