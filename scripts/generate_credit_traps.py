@@ -268,7 +268,7 @@ TRAPS = [
     {
         "slug": "suno",
         "name": "Suno",
-        "checked": "2026-10-01",
+        "checked": "2026-12-29",
         "kind": "reset",
         "rule": "The review says unused credits expire each cycle. The cost score says subscription credits do not roll over and monthly downloads are capped.",
     },

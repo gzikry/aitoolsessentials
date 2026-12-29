@@ -1,7 +1,7 @@
 {
   "site": "AIToolsEssentials",
   "domain": "https://aitoolsessentials.com",
-  "generated": "2026-12-28",
+  "generated": "2026-12-29",
   "tools_count": 149,
   "core_pages": [
     {
@@ -117,7 +117,7 @@
       "name": "Suno",
       "slug": "suno",
       "category": "Audio & Video",
-      "price": "Free plan; Pro $8/mo ($96/yr); Premier $24/mo ($288/yr) (annual billing)",
+      "price": "Free plan; Pro $8/mo ($96/yr); Premier $24/mo ($288/yr); Platinum $100/mo ($1,200/yr) (annual billing)",
       "url": "https://aitoolsessentials.com/tools/suno/"
     },
     {

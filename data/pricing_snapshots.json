@@ -47,15 +47,15 @@
       "digest": "Free: $0, listen at up to 1.5x speed, 10 robotic-sounding voices, text-to-speech features only. Premium: $29/month, includes 1000+ natural voices, 60+ languages, 5x speed, scan and listen, AI summarie"
     },
     "suno": {
-      "date": "2026-10-01",
-      "digest": "Monthly plan pricing published on the official pricing page (checked 2026-10-01): Free $0/month with access to free models, 50 credits per day, standard features only, up to 8 minutes of audio upload,"
+      "date": "2026-12-29",
+      "digest": "Monthly plan pricing published on the official pricing page (checked 2026-12-29): Free $0/month with access to free models, 50 credits per day, standard features only, up to 8 minutes of audio upload, a shared creation queue, no monthly song downloads, no commercial rights, no add-on credit purchases and no stem separation."
     },
     "tunii": {
       "date": "2026-09-18",
       "digest": "Paid access is one-time minute packs, no subscription or auto-renewal: Starter Pack $4.99 for 30 audio processing minutes; Creator Pack $9.99 for 90 minutes; Studio Pack $24.99 for 300 minutes. Purcha"
     },
     "udio": {
-      "date": "2026-10-01",
+      "date": "2026-12-29",
       "digest": "Free includes 100 monthly credits and a 10-credit daily limit, with no rollovers. Standard is $10/month or $8/month billed annually ($96 billed annually) with 2,400 monthly credits. Pro is $30/month o"
     },
     "words-into-music": {
@@ -181,8 +181,8 @@
       "digest": "MagicSchool's official pricing page lists Free at $0 Forever Free for individual teachers exploring AI; Plus at $8.33 USD/user/month billed annually or $12.99 USD/month billed monthly; and Enterprise "
     },
     "chatgpt": {
-      "date": "2026-11-14",
-      "digest": "OpenAI officially lists ChatGPT Free, Go, Plus, Pro, Business, and Enterprise. The official pricing page rendered US-dollar amounts on 2026-10-01: Free $0, Go $8/month, Plus $20/month, and Pro $100/month, billed per user per month; Business and Enterprise pricing is sales-assisted."
+      "date": "2026-12-29",
+      "digest": "Official pricing page checked 2026-12-29 at https://chatgpt.com/pricing: Free $0, Go $8/month and Plus $20/month, billed per user per month. Pro is shown as From $100/month with a choice of 3 usage ti"
     },
     "claude": {
       "date": "2026-12-01",
@@ -1162,7 +1162,21 @@
       "previous_check": "2026-11-18",
       "new_check": "2026-12-22",
       "note": "Change Text in Image: recorded pricing updated since the 2026-11-18 check, re-verified 2026-12-22. Packs are now Mini $4.90/100 credits, Starter $14.90/400 and Pro $26.90/1,000. The $39.90 Studio pack is no longer shown. One free watermarked preview needs no login. HD output uses 10 credits. Credits never expire."
+    },
+    {
+      "slug": "suno",
+      "detected": "2026-12-29",
+      "previous_check": "2026-10-01",
+      "new_check": "2026-12-29",
+      "note": "Suno: recorded pricing updated since the 2026-10-01 check, re-verified 2026-12-29. The page now shows a fourth plan, Platinum, at $120/month or $100/month billed yearly ($1,200/year) for 15,000 song credits, 20,000 visual credits and 120 song downloads. Free, Pro and Premier prices did not move."
+    },
+    {
+      "slug": "chatgpt",
+      "detected": "2026-12-29",
+      "previous_check": "2026-11-14",
+      "new_check": "2026-12-29",
+      "note": "ChatGPT: recorded pricing updated since the 2026-11-14 check, re-verified 2026-12-29. Pro is now shown as From $100/month with a choice of 3 usage tiers. The comparison table lists monthly API credits of $100 with Pro 100, $200 with Pro 200, or $500 with Pro 500. The page does not show dollar prices for Pro 200 or Pro 500. Free, Go and Plus did not move."
     }
   ],
-  "updated": "2026-12-28"
+  "updated": "2026-12-29"
 }
