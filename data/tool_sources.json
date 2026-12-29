@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-22",
+  "checked_at": "2026-12-29",
   "source_policy": "Official vendor sources only. Missing values remain null or unresolved; no inference.",
   "tools": [
     {
@@ -1971,6 +1971,20 @@
       "unresolved_claims": [
         "Customer logos, review counts, funding and managed ad spend are vendor claims, not independently verified performance evidence.",
         "No hands-on account, ad integration, creative output, checkout or campaign result is recorded; advertised channel coverage and approval enforcement are not independently tested."
+      ]
+    },
+    {
+      "slug": "plumbdraft",
+      "pricing_checked_date": "2026-12-29",
+      "pricing_summary": "Official /pricing checked 2026-12-29 PST: Free Studio $0; Single Blueprint Pack $14 one-time; Builder 5-Project Pack $39 one-time ($7.80/plan); Studio Pro $29/month. One-time packs do not auto-renew; Studio Pro is cancel anytime. A 30-day no-questions-asked refund covers the one-time packs and the first Studio Pro month. Checkout and account creation were not tested.",
+      "pricing_url": "https://www.plumbdraft.com/pricing",
+      "docs_url": "https://www.plumbdraft.com/developers",
+      "privacy_url": "https://www.plumbdraft.com/privacy",
+      "rights_url": "https://www.plumbdraft.com/terms",
+      "verification_notes": "Submitted through the site form with the operator address published on the product pages. The vendor replied 2026-12-26 and the ledger records the hold cleared; independently refetched /, /pricing, /terms, /privacy and /refunds on 2026-12-29 PST. Terms and Privacy name Simone Ellery, 2261 Market Street #31560, San Francisco, CA 94114, and California law. /terms section 1 and the FAQ state the output is not a stamped architectural, engineering or survey deliverable. /privacy section 3 describes transient sketch processing, unnamed third-party vision infrastructure, no server storage after conversion and no model training; section 4 discloses GA4/Google Ads conversion tracking without a rendered consent banner; section 5 says saved plans persist until deletion and shared preview links do not expire automatically. /pricing confirms the $14/$39/$29 price ladder and 30-day guarantee. No account, upload, export, API/MCP call or checkout was tested; file compatibility and sketch accuracy remain unverified.",
+      "unresolved_claims": [
+        "No hands-on account, upload, export, API/MCP call or checkout test; DXF/STL compatibility, sketch accuracy and export quality are unverified.",
+        "The AI vision provider is unnamed; the Privacy Policy discloses analytics/advertising without a rendered consent banner; shared preview links do not expire automatically."
       ]
     }
   ]

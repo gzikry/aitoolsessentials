@@ -616,6 +616,11 @@
       "date": "2026-12-21",
       "digest": "Build $29\u2013$99/month; Launch $300\u2013$500/month; Scale custom; Director starts at $29 for five videos and is free with Build. Every seven-day trial costs $1, then the selected plan starts on day eight; no free plan advertised. Prices vary with business configuration; actual checkout not tested. Checked 2026-12-21 PST.",
       "verified_against": "https://sprites.ai/pricing"
+    },
+    "plumbdraft": {
+      "date": "2026-12-29",
+      "digest": "Free Studio $0; Single Blueprint Pack $14 one-time; Builder 5-Project Pack $39 one-time ($7.80/plan); Studio Pro $29/month. One-time packs do not auto-renew; Studio Pro cancel anytime; 30-day no-questions-asked refund covers one-time packs and the first Pro month. Checked 2026-12-29 PST.",
+      "verified_against": "https://www.plumbdraft.com/pricing"
     }
   },
   "changes": [
@@ -1159,5 +1164,5 @@
       "note": "Change Text in Image: recorded pricing updated since the 2026-11-18 check, re-verified 2026-12-22. Packs are now Mini $4.90/100 credits, Starter $14.90/400 and Pro $26.90/1,000. The $39.90 Studio pack is no longer shown. One free watermarked preview needs no login. HD output uses 10 credits. Credits never expire."
     }
   ],
-  "updated": "2026-12-24"
+  "updated": "2026-12-28"
 }

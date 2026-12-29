@@ -1,8 +1,8 @@
 {
   "site": "AIToolsEssentials",
   "domain": "https://aitoolsessentials.com",
-  "generated": "2026-12-24",
-  "tools_count": 148,
+  "generated": "2026-12-28",
+  "tools_count": 149,
   "core_pages": [
     {
       "title": "Stack Builder",
@@ -1071,6 +1071,13 @@
       "category": "AI Agents",
       "price": "Build $29\u2013$99/month; Launch $300\u2013$500/month; Scale custom. Director starts at $29 for five videos, free with Build. Seven-day trial costs $1, then the chosen plan begins on day eight. No free plan. Checked 2026-12-21.",
       "url": "https://aitoolsessentials.com/tools/sprites-ai/"
+    },
+    {
+      "name": "PlumbDraft",
+      "slug": "plumbdraft",
+      "category": "Creative",
+      "price": "Free Studio $0 (drafting and 2 AI sketch imports; watermarked PDF preview); Single Blueprint Pack $14 one-time; Builder 5-Project Pack $39 one-time ($7.80/plan); Studio Pro $29/month. 30-day no-questions-asked refund. Checked 2026-12-29.",
+      "url": "https://aitoolsessentials.com/tools/plumbdraft/"
     }
   ],
   "editorial_note": "AIToolsEssentials separates editorial scoring from affiliate and sponsor relationships."

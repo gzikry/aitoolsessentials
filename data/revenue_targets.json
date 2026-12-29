@@ -2790,5 +2790,29 @@
     "status": "not_started",
     "next_action": "Check for an official affiliate program only after the independent listing is live; do not offer placements or change the editorial score.",
     "notes": "No affiliate URL or sponsored relationship is established. This listing is editorial and links to the official domain."
+  },
+  {
+    "tool_slug": "plumbdraft",
+    "tool_name": "PlumbDraft",
+    "priority": "low",
+    "category": "Creative",
+    "recommended_networks_to_check": [
+      "Direct vendor program (none verified)"
+    ],
+    "search_queries": [
+      "PlumbDraft affiliate program",
+      "floor plan CAD MCP affiliate"
+    ],
+    "target_pages": [
+      "/tools/plumbdraft/"
+    ],
+    "best_audiences": [
+      "Remodelers and builders",
+      "Homeowners planning an ADU or addition",
+      "AI agents doing floor-plan drafting"
+    ],
+    "status": "not_started",
+    "next_action": "Check for an official affiliate or partner program only after the independent listing is live; do not offer placements or change the editorial score.",
+    "notes": "One-time packs and a monthly Pro tier; no affiliate URL is established. The listing is editorial and links to the official domain."
   }
 ]

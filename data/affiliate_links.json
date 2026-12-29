@@ -1337,6 +1337,15 @@
       "public_href": "/go/sprites-ai/",
       "partner": false
     },
+    "plumbdraft": {
+      "name": "PlumbDraft",
+      "slug": "plumbdraft",
+      "official": "https://www.plumbdraft.com/",
+      "destination": "https://www.plumbdraft.com/?utm_source=aitoolsessentials&utm_medium=calculator&utm_campaign=keep_test_cut",
+      "affiliate_url": "",
+      "public_href": "/go/plumbdraft/",
+      "partner": false
+    },
     "windsurf": {
       "name": "Windsurf",
       "slug": "windsurf",
