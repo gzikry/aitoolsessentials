@@ -600,7 +600,7 @@
     "features": [
       "Text-to-song generation with vocals, lyrics, and full arrangements",
       "Free tier with 50 credits per day",
-      "Pro and Premier plans with commercial use rights",
+      "Pro, Premier and Platinum plans with commercial use rights",
       "Suno Studio: a web-based generative audio workstation with MIDI, effects, and automation"
     ],
     "best_for": "Content creators, Podcast intros, Marketing music",
@@ -628,16 +628,16 @@
       ]
     ],
     "summary": "AI music generation with vocals, lyrics, and full song production.",
-    "price": "Free plan; Pro $8/mo ($96/yr); Premier $24/mo ($288/yr) (annual billing)",
-    "pricing_checked_date": "2026-09-12",
+    "price": "Free plan; Pro $8/mo ($96/yr); Premier $24/mo ($288/yr); Platinum $100/mo ($1,200/yr) (annual billing)",
+    "pricing_checked_date": "2026-12-29",
     "hands_on_status": "protocol_ready_not_published",
     "hands_on_priority": "standard",
     "key_features": [
       "Text-to-song generation with vocals, lyrics, and full arrangements",
       "Free tier with 50 credits per day",
-      "Pro and Premier plans with commercial use rights",
+      "Pro, Premier and Platinum plans with commercial use rights",
       "Suno Studio: a web-based generative audio workstation with MIDI, effects, and automation",
-      "Stem separation (2 types on Pro, 3 on Premier)",
+      "Stem separation (2 types on Pro, 3 on Premier and Platinum)",
       "Custom lyrics, personas, and voice recording on paid tiers"
     ],
     "use_cases": [
@@ -649,7 +649,7 @@
     "pros": [
       "Strong vocal generation and full-song structure",
       "Free tier is usable for genuine evaluation (50 credits/day)",
-      "Commercial use rights are explicit on Pro and Premier",
+      "Commercial use rights are explicit on Pro, Premier and Platinum",
       "Suno Studio adds DAW-style editing rather than generation alone"
     ],
     "cons": [
@@ -759,7 +759,7 @@
     ],
     "summary": "AI music generation focused on high-fidelity tracks and genre control.",
     "price": "Free plan; Standard $8/mo ($96/yr); Pro $24/mo ($288/yr) (annual billing)",
-    "pricing_checked_date": "2026-09-12",
+    "pricing_checked_date": "2026-12-29",
     "hands_on_status": "protocol_ready_not_published",
     "hands_on_priority": "standard",
     "key_features": [
