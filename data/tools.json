@@ -9688,5 +9688,69 @@
     "hands_on_status": "not_tested",
     "hands_on_priority": "standard",
     "rating_rationale": "Job fit 4.1: the described research-to-creative-to-campaign workflow addresses a real small-team bottleneck and offers explicit approval controls. Output quality cannot be rated from our own renders because no account, ad creative or campaign was tested. Adoption 3.9: the published integrations and MCP route are useful, but connecting live ad accounts and tuning approval limits adds risk and setup. Cost 3.6: a paid $1 trial, $29\u2013$99 Build range, larger Launch range and separate ad-platform spend require careful checkout review. Editorial 3.9 overall, below established marketing tools until core claims are independently evidenced; vendor-spend and customer claims do not affect the score."
+  },
+  {
+    "slug": "plumbdraft",
+    "name": "PlumbDraft",
+    "category": "Creative",
+    "best_for": "Homeowners, remodelers, builders and AI agents that need a US-imperial floor-plan starting point, a material takeoff and editable DXF/PDF deliverables without a permanent subscription",
+    "price": "Free Studio $0 (drafting and 2 AI sketch imports; watermarked PDF preview); Single Blueprint Pack $14 one-time; Builder 5-Project Pack $39 one-time ($7.80/plan); Studio Pro $29/month. 30-day no-questions-asked refund. Checked 2026-12-29.",
+    "rating": 3.9,
+    "official": "https://www.plumbdraft.com/",
+    "summary": "PlumbDraft turns hand sketches or room dimensions into US-imperial 2D/3D floor plans, with 2,650 templates, 195 building-code calculators, a deterministic IRC/NKBA/ADA clearance linter, and exports to a two-sheet Blueprint PDF, layered AutoCAD DXF, watertight 3D STL, SVG and a 16-inch O.C. material takeoff CSV. Free Studio drafts without an account and includes two AI hand-sketch/photo-to-CAD imports; paid packs add clean exports and more sketch/API credits. Outputs are conceptual space planning, not a stamped architectural, engineering or survey deliverable. No account, upload, export or checkout was tested.",
+    "use_cases": [
+      "Starting a room layout, ADU, garage conversion or remodel from a napkin sketch or measured dimensions",
+      "Producing a client-facing floor plan and material takeoff for a listing or estimate",
+      "Drafting and checking a plan in Claude, Cursor or a custom agent through the published MCP/REST API",
+      "Comparing a free plan layout with a paid export before committing to a one-time purchase"
+    ],
+    "pros": [
+      "Free browser CAD and 3D inspection without an account, with two AI sketch imports",
+      "One-time packs with no recurring charge and a 30-day no-questions-asked refund; Studio Pro is cancel anytime",
+      "The operator, address and California governing law are stated in the Terms, and the Privacy Policy names the transient vision path and no-training position",
+      "Clean PDF, DXF, STL, SVG and takeoff exports are included in paid packs, with API/MCP access on Builder and Studio Pro",
+      "The site clearly labels the output as conceptual space planning rather than a stamped or engineering deliverable"
+    ],
+    "cons": [
+      "No hands-on account, upload, export, API call or checkout test was performed, so file compatibility and AI-import quality are unverified",
+      "The AI vision provider is named only as unnamed third-party infrastructure, and the Privacy Policy discloses GA4/Google Ads conversion tracking without a rendered consent banner",
+      "Shared preview links do not expire automatically and remain viewable/forkable by anyone with the URL; deletion requires an email request",
+      "AI sketch imports are limited on the free tier and paid packs, so a large sketch campaign may need the Builder or Studio plan",
+      "Outputs are not stamped architectural or engineering documents, so the tool cannot replace licensed review or permitting"
+    ],
+    "key_features": [
+      "2,650 US-imperial floor-plan templates and 195 code/calculator tools",
+      "2D imperial CAD, 3D extruded viewer and wall/room editing in the browser",
+      "Deterministic IRC/NKBA/ADA clearance audit and ergonomic checks",
+      "Live material takeoff with flooring, drywall, paint, trim and estimated materials",
+      "Two-sheet Blueprint PDF, layered R12 DXF, 3000px PNG/SVG, watertight STL and takeoff CSV",
+      "AI hand-sketch/photo-to-CAD imports, REST API and hosted MCP"
+    ],
+    "faq": [
+      [
+        "Is PlumbDraft free?",
+        "Free Studio supports browser drafting and 3D inspection, with two AI sketch imports and a watermarked PDF preview. Paid packs are $14 one-time, $39 for five projects, or $29/month for Studio Pro."
+      ],
+      [
+        "Are the drawings stamped architectural blueprints?",
+        "No. The site states the output is conceptual space planning and is not a licensed architectural stamp, structural engineering drawing, MEP design or land survey."
+      ],
+      [
+        "Do I need an account?",
+        "Free Studio drafting is described as requiring no account. Paid one-time checkout is also described as no-account; we did not test the purchase flow."
+      ],
+      [
+        "What happens to uploaded sketches?",
+        "The Privacy Policy says uploaded sketches are processed transiently, may pass through unnamed third-party vision infrastructure, are not saved by PlumbDraft after conversion, and are not used for training. Saved floor plans remain until deletion; shared preview links do not expire automatically."
+      ],
+      [
+        "What is the refund policy?",
+        "One-time packs and the first Studio Pro month are covered by a 30-day no-questions-asked refund guarantee; refunds are issued to the original payment method."
+      ]
+    ],
+    "trial_checklist": "Use Free Studio with two sketch imports and one measured-room draft to check calibration and the clearance report. Export the watermarked preview and compare the DXF/PDF layer names with your CAD workflow. If it fits, buy the $14 Single Pack for one project and verify the clean PDF, DXF, STL and takeoff before using it for a client. Test a shared-link URL and confirm deletion with support if needed; do not rely on the link expiring.",
+    "hands_on_status": "not_tested",
+    "hands_on_priority": "standard",
+    "rating_rationale": "Job fit 4.2: it targets a concrete US-imperial planning workflow with templates, checks, takeoffs and API access, and the free tier makes the core usable. Transparency 3.8: the operator, address, law and data path are stated, but the vision provider is unnamed, analytics consent is disclosed rather than shown, and shared links never expire automatically. Cost 4.0: the free tier and one-time packs avoid a subscription, although a large sketch or API workflow needs a paid tier. Output quality 3.7: no file was generated or opened, so DXF/STL compatibility and sketch accuracy remain unverified. Editorial 3.9 overall, held to the existing Creative distribution; the disclosure issues keep it below a proven leader."
   }
 ]
