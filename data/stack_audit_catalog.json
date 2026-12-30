@@ -3687,6 +3687,32 @@
       "affiliate_status": null,
       "affiliate": false,
       "sponsored": false
+    },
+    {
+      "slug": "plura-askplura",
+      "name": "Plura (askplura.com)",
+      "category": "General AI Assistant",
+      "official_url": "https://askplura.com/",
+      "review_url": "/tools/plura-askplura/",
+      "price_label": "Free $0 forever (3 AIs at once, 15 compares a day, 5 folders, 10 saved prompts, 30-day chat search); Pro $9/month, $59/year (about $5/month), or $79 one-time lifetime for the first 100 licenses, then $99. All payments non-refundable. Checked 2026-12-29.",
+      "pricing_summary": "Official site checked 2026-12-29 PST. The pricing block is the '#pricing' section of the homepage; the /pricing path serves that same document and the nav links to /#pricing. Free $0 forever - 3 AIs at once, 15 compares a day, 5 folders, 10 saved prompts, search over the last 30 days, export one chat at a time. Pro $9/month, $59/year shown as 'about $5 a month', and $79 one-time lifetime 'for the first 100 licenses, then $99' - all 6 AIs, unlimited compares, folders and prompts, full-history search, bulk export, prompt variables. Payments are non-refundable per the pricing block, /terms and /refund; checkout happens inside the extension through Dodo Payments, the named merchant of record. No checkout or purchase was tested.",
+      "pricing_url": "https://askplura.com/#pricing",
+      "pricing_checked_date": "2026-12-29",
+      "price_confidence": "official_summary",
+      "numeric_list_price_usd": null,
+      "promotion_mentioned": false,
+      "suggested_use_cases": [
+        "writing",
+        "research",
+        "coding",
+        "data",
+        "local"
+      ],
+      "capability_confidence": "keyword",
+      "capabilities_known": true,
+      "affiliate_status": null,
+      "affiliate": false,
+      "sponsored": false
     }
   ]
 }

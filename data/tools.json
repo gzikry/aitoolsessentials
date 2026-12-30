@@ -9752,5 +9752,80 @@
     "hands_on_status": "not_tested",
     "hands_on_priority": "standard",
     "rating_rationale": "Job fit 4.2: it targets a concrete US-imperial planning workflow with templates, checks, takeoffs and API access, and the free tier makes the core usable. Transparency 3.8: the operator, address, law and data path are stated, but the vision provider is unnamed, analytics consent is disclosed rather than shown, and shared links never expire automatically. Cost 4.0: the free tier and one-time packs avoid a subscription, although a large sketch or API workflow needs a paid tier. Output quality 3.7: no file was generated or opened, so DXF/STL compatibility and sketch accuracy remain unverified. Editorial 3.9 overall, held to the existing Creative distribution; the disclosure issues keep it below a proven leader."
+  },
+  {
+    "slug": "plura-askplura",
+    "name": "Plura (askplura.com)",
+    "category": "General AI Assistant",
+    "best_for": "People who already pay for two or more AI chat assistants and want the same prompt answered in all of them, side by side, without pasting it into tabs or buying API credits",
+    "price": "Free $0 forever (3 AIs at once, 15 compares a day, 5 folders, 10 saved prompts, 30-day chat search); Pro $9/month, $59/year (about $5/month), or $79 one-time lifetime for the first 100 licenses, then $99. All payments non-refundable. Checked 2026-12-29.",
+    "rating": 4.1,
+    "official": "https://askplura.com/",
+    "summary": "Plura is a desktop browser extension for Edge and Firefox that sends one prompt to ChatGPT, Claude, Gemini, Perplexity, Grok and DeepSeek inside your own logged-in accounts and lays the answers side by side, with no API keys and no credits to buy. Follow-ups continue in each provider's own chat, and a local index gives one search, one folder system and export (Markdown, PDF, JSON or text) across all six sites. Chats, prompts and the search index stay in browser extension storage; the extension's only outbound calls are license checks with Dodo Payments, anonymous usage counters and plain-data selector updates. Chrome is not available yet - the site says its listing is coming. The Terms name Abhishek BR, described on /about as one independent maker in India, with India and Karnataka courts as the governing law. No extension was installed and no purchase was tested.",
+    "use_cases": [
+      "Comparing ChatGPT, Claude, Gemini, Grok, Perplexity and DeepSeek on your own prompts instead of on benchmark tables",
+      "Running one prompt across several paid assistants before deciding which subscription earns its renewal",
+      "Searching, folder-organising and exporting chats that currently live in six different sites",
+      "Keeping one prompt library with fill-in variables that works on every connected AI"
+    ],
+    "pros": [
+      "Solves a real and common cost problem: one prompt to up to six assistants you already pay for, with no API keys and no credits bought on top",
+      "The Terms name the operator (Abhishek BR), the governing law (India) and the venue (Karnataka courts) - more counterparty information than most submissions carry",
+      "Privacy is specific rather than boilerplate: it names its only three outbound paths (Dodo Payments license check, anonymous usage counts, plain-data selector reports) and states that prompts and answers never leave the device",
+      "The refund position agrees across the pricing block, the Terms and /refund: every payment is non-refundable, Dodo Payments is named as merchant of record, and chargebacks are described",
+      "A genuinely usable free tier - 3 AIs at once, 15 compares a day, 5 folders, 10 saved prompts and 30 days of searchable history",
+      "Live listings on both Microsoft Edge Add-ons and Firefox Add-ons, linked from the site, with an explicit not-affiliated notice for all six AI providers"
+    ],
+    "cons": [
+      "No extension was installed and no compare, export or purchase was tested, so selector reliability on each AI site and answer-capture quality remain unverified",
+      "Edge and Firefox only: the Chrome listing is not live yet, and as a desktop extension it cannot be used on a phone or tablet",
+      "Firefox cannot show live panes - it opens each AI in its own tab and brings the answers back, so the side-by-side view is weaker there",
+      "Every payment is non-refundable, including the $79/$99 lifetime license, so a Pro decision has to be made on the free tier first",
+      "It works by driving your logged-in sessions and reading chat lists from each AI site's own endpoints, so a provider changing its pages or blocking extensions can break features or put an account at risk; the site says as much and guarantees nothing",
+      "On Chrome and Edge the anonymous usage counters are on by default (Firefox makes them opt-in) - an opt-out, not prior consent",
+      "Solo operator: an individual is named, but no registered company, postal address or company number is published anywhere, and the Firefox Add-ons developer name (SoberScroll) differs from the operator name in the Terms",
+      "Unproven in public: the Firefox listing is version 0.1.3, published 2026-12-06, with no ratings and about one average daily user at check time",
+      "Shares the name \"Plura\" with an unrelated enterprise AI call-centre product at plura.ai, which is why this listing carries the domain",
+      "The \"first 100 licenses\" lifetime tier is a scarcity claim the site does not substantiate"
+    ],
+    "key_features": [
+      "One prompt to up to six AI chats (ChatGPT, Claude, Gemini, Perplexity, Grok, DeepSeek) inside your own accounts",
+      "Side-by-side answer panes with per-chat follow-ups in Edge and Chrome-style browsers, and a tab-based equivalent in Firefox",
+      "On-device search index across every connected AI's chat history",
+      "One folder structure spanning chats from different providers, with export as Markdown, PDF, JSON or text",
+      "Prompt library with {{variables}} and a panel on each AI site (Pro)",
+      "Backup and restore of folders, prompts and compare history to a file",
+      "Per-AI selector health badge, with corrected selectors fetched as plain data rather than code"
+    ],
+    "faq": [
+      [
+        "Does Plura need API keys or credits?",
+        "No. It sends your prompt inside your own logged-in ChatGPT, Claude, Gemini, Perplexity, Grok or DeepSeek session, so you keep whatever plan you already pay for there. Plura sells only itself."
+      ],
+      [
+        "How much does Plura cost?",
+        "Free forever covers 3 AIs at once, 15 compares a day, 5 folders, 10 saved prompts, 30 days of searchable history and one-chat-at-a-time export. Pro is $9/month, $59/year (about $5/month) or $79 one-time for the first 100 lifetime licenses and $99 after that, and adds all six AIs, unlimited compares, folders and prompts, full-history search, bulk export and prompt variables."
+      ],
+      [
+        "Is it refundable?",
+        "No. The pricing block, the Terms and the /refund page all state that payments are non-refundable, lifetime included. Cancelling a monthly or yearly plan stops the next renewal and Pro runs to the end of the paid period. Dodo Payments is the merchant of record."
+      ],
+      [
+        "Which browsers and devices does it work on?",
+        "Microsoft Edge and Firefox today, with the Chrome listing described as coming. It is a desktop extension, so no mobile use, and Firefox opens each AI in its own tab instead of live panes."
+      ],
+      [
+        "Where do my chats go?",
+        "Prompts, answers, folders, saved prompts and the search index stay in browser extension storage. The policy lists three outbound calls: a license check with Dodo Payments about every three days while a key is stored, anonymous usage counts and selector reports to askplura.com, and a download of selector data. The site states that nothing you write or read in an AI is sent to Plura and that nothing is used to train models."
+      ],
+      [
+        "Who runs Plura?",
+        "The Terms name Abhishek BR, described on /about as one independent maker in India, with the laws of India and Karnataka courts as governing law. No registered company or postal address is published, and support runs through the address published on /about."
+      ]
+    ],
+    "trial_checklist": "Install the free extension from the Edge Add-ons or Firefox Add-ons listing the site links, sign in to two or three AIs as usual, and run your own prompts rather than the demo ones. Check that follow-ups land in each provider's own chat history, that local search finds an old chat, and that one export opens correctly in your editor. Open the settings and decide about the anonymous usage counters before using it for work. Stay on free until the 3-AI and 15-compares limits actually bite; Pro is non-refundable, so the free tier is the only trial you get.",
+    "hands_on_status": "not_tested",
+    "hands_on_priority": "standard",
+    "rating_rationale": "Job fit 4.3: it turns a common and expensive habit - paying for several assistants and pasting the same prompt into each - into one screen, using accounts the buyer already has. Transparency 4.3: an individual operator, governing law and venue are named, the privacy policy enumerates its only three outbound paths, and the refund position agrees across pricing, Terms and a dedicated page with the merchant of record disclosed. Cost 3.9: the free tier is real, but every plan including lifetime is non-refundable and Pro's value depends on how often the free limits bite. Proof 3.4: nothing was installed or purchased, the Firefox build is 0.1.3 with no ratings and about one average daily user, Chrome is unavailable, and the approach depends on page structures the AI providers control. Editorial 4.1 overall - above a listing made on documentation alone, held below the proven leaders by the absence of any hands-on or public track record."
   }
 ]

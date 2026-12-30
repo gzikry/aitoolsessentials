@@ -2814,5 +2814,30 @@
     "status": "not_started",
     "next_action": "Check for an official affiliate or partner program only after the independent listing is live; do not offer placements or change the editorial score.",
     "notes": "One-time packs and a monthly Pro tier; no affiliate URL is established. The listing is editorial and links to the official domain."
+  },
+  {
+    "tool_slug": "plura-askplura",
+    "tool_name": "Plura (askplura.com)",
+    "priority": "low",
+    "category": "General AI Assistant",
+    "recommended_networks_to_check": [
+      "Direct vendor program (none verified)"
+    ],
+    "search_queries": [
+      "Plura affiliate program",
+      "askplura affiliate",
+      "AI chat comparison extension affiliate program"
+    ],
+    "target_pages": [
+      "/tools/plura-askplura/"
+    ],
+    "best_audiences": [
+      "People paying for two or more AI chat subscriptions",
+      "Readers deciding which assistant subscription to keep",
+      "Small teams standardising on one or two assistants"
+    ],
+    "status": "not_started",
+    "next_action": "Email the vendor about affiliate or partner terms only after the independent listing is live; do not offer placements and do not change the editorial score.",
+    "notes": "/affiliates, /partners and /referral all return 404 and no tracking URL is published, so no affiliate URL was invented. The listing is editorial and links to the official domain."
   }
 ]
