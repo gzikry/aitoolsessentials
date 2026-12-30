@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29",
+  "generated_at": "2026-12-30",
   "policy": "Normalized Stack Audit contract generated from data/tools.json and data/tool_sources.json. Numeric spend is never invented. Missing price or capability yields Review. Affiliate and sponsor flags are disclosure-only and never change score, inclusion, or recommendations. The viral.js $20/$35 heuristic is not used.",
   "rules": {
     "version": 1,
@@ -3707,6 +3707,32 @@
         "coding",
         "data",
         "local"
+      ],
+      "capability_confidence": "keyword",
+      "capabilities_known": true,
+      "affiliate_status": null,
+      "affiliate": false,
+      "sponsored": false
+    },
+    {
+      "slug": "noota",
+      "name": "Noota",
+      "category": "Meetings",
+      "official_url": "https://www.noota.io/",
+      "review_url": "/tools/noota/",
+      "price_label": "€0 Free (300 minutes of meeting recording a month, or unlimited with a connected calendar set to join all meetings; 1 month storage); Pro €29 per user/month, €19 billed annually; Business €49 per user/month, €39 billed annually; Enterprise on request (50+ seats); Taalent recruitment add-on €139 per user/month, €99 annually. Checked 2026-12-30.",
+      "pricing_summary": "Official pricing page read 2026-12-30. Free €0 per user/month, no card: 'Unlimited meeting notes*' where the footnote requires a connected calendar with 'Join all meetings' enabled (summary auto-shared with all participants) and otherwise caps live and standard recording at 300 minutes per month; 1 month storage; web, mobile and desktop apps; voice dictation; MCP; limited email agent; EU hosting and no AI training. Pro €29/user/month, or €19/user/month billed annually (shown as -34%): unlimited notes, 6 months storage, CRM sync, note visibility, AI summary rewrite, PDF/Word/TXT export. Business €49/user/month, or €39 billed annually (-20%): unlimited email agent, automations, model choice, unlimited storage, admin controls, team dashboards, unlimited AI credits, API access, custom templates and vocabulary. Enterprise: quoted for 50+ seats, sovereign SecNumCloud hosting and SSO. Recruitment module Taalent is an add-on at €139/user/month or €99 billed annually. All prices in EUR. No checkout or purchase was tested.",
+      "pricing_url": "https://www.noota.io/pricing",
+      "pricing_checked_date": "2026-12-30",
+      "price_confidence": "official_summary",
+      "numeric_list_price_usd": null,
+      "promotion_mentioned": false,
+      "suggested_use_cases": [
+        "writing",
+        "research",
+        "audio",
+        "meetings",
+        "automation"
       ],
       "capability_confidence": "keyword",
       "capabilities_known": true,

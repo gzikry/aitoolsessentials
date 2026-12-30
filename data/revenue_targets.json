@@ -2839,5 +2839,30 @@
     "status": "not_started",
     "next_action": "Email the vendor about affiliate or partner terms only after the independent listing is live; do not offer placements and do not change the editorial score.",
     "notes": "/affiliates, /partners and /referral all return 404 and no tracking URL is published, so no affiliate URL was invented. The listing is editorial and links to the official domain."
+  },
+  {
+    "tool_slug": "noota",
+    "tool_name": "Noota",
+    "priority": "low",
+    "category": "Meetings",
+    "recommended_networks_to_check": [
+      "In-house affiliate programme (noota.io/affiliate, 20% for 12 months)"
+    ],
+    "search_queries": [
+      "Noota affiliate program",
+      "noota.io referral",
+      "AI meeting notetaker affiliate program"
+    ],
+    "target_pages": [
+      "/tools/noota/"
+    ],
+    "best_audiences": [
+      "Teams standardising on one meeting notetaker",
+      "Buyers who need EU-only meeting processing",
+      "Recruiters weighing the Taalent add-on against a separate ATS tool"
+    ],
+    "status": "not_started",
+    "next_action": "George applies to the in-house programme at https://www.noota.io/affiliate (20% for 12 months); record the approved tracking link only after it is issued, and never infer one.",
+    "notes": "/affiliate publishes the commission and an audience discount code, so the programme is joinable, but the application needs an account and that is George's lane. No placement was offered and the editorial score is unaffected."
   }
 ]

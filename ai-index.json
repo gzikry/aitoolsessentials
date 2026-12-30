@@ -1,8 +1,8 @@
 {
   "site": "AIToolsEssentials",
   "domain": "https://aitoolsessentials.com",
-  "generated": "2026-12-29",
-  "tools_count": 150,
+  "generated": "2026-12-30",
+  "tools_count": 151,
   "core_pages": [
     {
       "title": "Stack Builder",
@@ -1085,6 +1085,13 @@
       "category": "General AI Assistant",
       "price": "Free $0 forever (3 AIs at once, 15 compares a day, 5 folders, 10 saved prompts, 30-day chat search); Pro $9/month, $59/year (about $5/month), or $79 one-time lifetime for the first 100 licenses, then $99. All payments non-refundable. Checked 2026-12-29.",
       "url": "https://aitoolsessentials.com/tools/plura-askplura/"
+    },
+    {
+      "name": "Noota",
+      "slug": "noota",
+      "category": "Meetings",
+      "price": "\u20ac0 Free (300 minutes of meeting recording a month, or unlimited with a connected calendar set to join all meetings; 1 month storage); Pro \u20ac29 per user/month, \u20ac19 billed annually; Business \u20ac49 per user/month, \u20ac39 billed annually; Enterprise on request (50+ seats); Taalent recruitment add-on \u20ac139 per user/month, \u20ac99 annually. Checked 2026-12-30.",
+      "url": "https://aitoolsessentials.com/tools/noota/"
     }
   ],
   "editorial_note": "AIToolsEssentials separates editorial scoring from affiliate and sponsor relationships."
