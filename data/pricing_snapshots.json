@@ -626,6 +626,11 @@
       "date": "2026-12-29",
       "digest": "Free $0 forever (3 AIs at once, 15 compares a day, 5 folders, 10 saved prompts, 30-day search); Pro $9/month, $59/year (about $5/month), $79 one-time lifetime for the first 100 licenses then $99; all payments non-refundable, Dodo Payments is merchant of record. Checked 2026-12-29 PST.",
       "verified_against": "https://askplura.com/#pricing"
+    },
+    "noota": {
+      "date": "2026-12-30",
+      "digest": "Free \u20ac0 (300 minutes a month, or unlimited recording with a connected calendar and 'Join all meetings' enabled, summary auto-shared with all participants; 1 month storage); Pro \u20ac29/user/month or \u20ac19 billed annually; Business \u20ac49 or \u20ac39 billed annually; Enterprise quoted for 50+ seats; Taalent add-on \u20ac139/user/month or \u20ac99 annually. All prices EUR, checked 2026-12-30.",
+      "verified_against": "https://www.noota.io/pricing"
     }
   },
   "changes": [
@@ -1183,5 +1188,5 @@
       "note": "ChatGPT: recorded pricing updated since the 2026-11-14 check, re-verified 2026-12-29. Pro is now shown as From $100/month with a choice of 3 usage tiers. The comparison table lists monthly API credits of $100 with Pro 100, $200 with Pro 200, or $500 with Pro 500. The page does not show dollar prices for Pro 200 or Pro 500. Free, Go and Plus did not move."
     }
   ],
-  "updated": "2026-12-29"
+  "updated": "2026-12-30"
 }

@@ -9827,5 +9827,74 @@
     "hands_on_status": "not_tested",
     "hands_on_priority": "standard",
     "rating_rationale": "Job fit 4.3: it turns a common and expensive habit - paying for several assistants and pasting the same prompt into each - into one screen, using accounts the buyer already has. Transparency 4.3: an individual operator, governing law and venue are named, the privacy policy enumerates its only three outbound paths, and the refund position agrees across pricing, Terms and a dedicated page with the merchant of record disclosed. Cost 3.9: the free tier is real, but every plan including lifetime is non-refundable and Pro's value depends on how often the free limits bite. Proof 3.4: nothing was installed or purchased, the Firefox build is 0.1.3 with no ratings and about one average daily user, Chrome is unavailable, and the approach depends on page structures the AI providers control. Editorial 4.1 overall - above a listing made on documentation alone, held below the proven leaders by the absence of any hands-on or public track record."
+  },
+  {
+    "slug": "noota",
+    "name": "Noota",
+    "category": "Meetings",
+    "best_for": "Teams that want meeting notes without a bot joining the call, and that care where the audio is processed: EU hosting, named model providers and a no-training commitment on every plan including Free",
+    "price": "\u20ac0 Free (300 minutes of meeting recording a month, or unlimited with a connected calendar set to join all meetings; 1 month storage); Pro \u20ac29 per user/month, \u20ac19 billed annually; Business \u20ac49 per user/month, \u20ac39 billed annually; Enterprise on request (50+ seats); Taalent recruitment add-on \u20ac139 per user/month, \u20ac99 annually. Checked 2026-12-30.",
+    "rating": 4.2,
+    "official": "https://www.noota.io/",
+    "summary": "Noota is a French AI meeting assistant: it records and transcribes meetings through a desktop app without sending a bot into the call, then writes the summary, the decisions, the action items and a follow-up email, and keeps a searchable library of what was said. Around the notetaker it sells an email agent, voice dictation in any app, a task system, agents that answer from your own meetings, an MCP server and an API. The commercial case is where it runs: meeting data is stored in the EU (Google Cloud in Belgium and the Netherlands, or Scaleway in Paris on the sovereign option), models come from named providers (Google Vertex AI in the EU, Mistral, Anthropic) under a stated zero-retention arrangement, and the privacy page commits to never training on customer content on any plan. The operator is named on the Terms as NOOTA SAS, 13 rue Sainte Ursule, 31000 Toulouse, RCS Toulouse 888 965 951, with French law and the French courts. ISO 27001 and SOC 2 Type II are stated on the security page with the audit report said to be available in the trust centre; the certificate itself was not opened. No account was created and no meeting was recorded, transcribed or purchased.",
+    "use_cases": [
+      "Recording client calls and interviews without a bot appearing in the participant list",
+      "Turning a meeting into decisions, action items and a follow-up email in one pass",
+      "Keeping meeting content inside the EU, with named model providers and a contractual no-training position",
+      "Giving a public-sector or regulated team a sovereign environment (Scaleway, Paris) instead of US-owned infrastructure"
+    ],
+    "pros": [
+      "The contracting party is named: NOOTA SAS, RCS Toulouse 888 965 951, registered office in Toulouse, French law and French courts, with a DPA and a dpo@ address published",
+      "The privacy page states a no-training commitment covering every plan including Free, and says AI providers are contractually bound to zero data retention rather than leaving it to a generic clause",
+      "Processors and locations are named per environment: Google Cloud (Belgium, Netherlands) with Vertex AI and Mistral in the standard one, Scaleway in Paris with French and European subprocessors on the sovereign one",
+      "Retention is expressed as numbers: Free meeting content archived after 30 days, deleted meetings erased from production and backups in under 24 hours, account closure cleaned up within 30 days, security logs kept 12 months",
+      "A real free tier with no card, so the 300-minute limit and the summary quality can be judged before paying",
+      "Bot-free capture through the desktop app, plus a text-only mode that keeps the transcript without storing audio or video"
+    ],
+    "cons": [
+      "The Free plan's headline is 'Unlimited meeting notes*': unlimited recording needs a connected calendar with 'Join all meetings' enabled, and the meeting summary is then automatically shared with every participant; otherwise live and standard recording is capped at 300 minutes a month. The asterisk does the work that the headline does not",
+      "Nothing was installed or run: no recording, transcript, summary, email draft, agent answer or checkout was tested, so transcript accuracy, speaker labelling and the bot-free desktop capture are unverified here",
+      "ISO 27001 and SOC 2 Type II are stated on /security with the audit report said to sit behind trust.noota.io; we could not open the certificate or the report, so both are recorded as the vendor's stated claim, not as a fact we verified",
+      "The sovereignty story is fully true only on the sovereign environment, which is Enterprise-only and activated through sales; the standard environment that a Pro or Business buyer gets runs on Google Cloud with Google, Anthropic and Mistral models and the Recall.ai meeting bot - EU-located, but not EU-owned",
+      "Free-plan meeting content is archived after 30 days, and the 1-day-to-3-year retention control is an Enterprise admin feature, so Pro and Business teams get the default, not a per-workspace deletion policy",
+      "Per-seat cost compounds: Pro at \u20ac29/user/month (\u20ac19 annual), Business at \u20ac49 (\u20ac39), and the Taalent recruitment module is a further \u20ac139/user/month (\u20ac99 annual) rather than a Business feature",
+      "Recording other people puts the notification and consent duty on the buyer; the product supplies host controls and a text-only mode, but no compliance workflow that discharges it",
+      "The 4.7 ratings on the homepage (315 and 109 reviews) are the vendor's own marketing figures, not a result measured here"
+    ],
+    "key_features": [
+      "Bot-free recording through the Noota desktop app, or a capture bot depending on workspace setting",
+      "Transcript, summary, decisions, action items and a drafted follow-up email per meeting",
+      "Email agent that sorts and drafts replies, and voice dictation into any application",
+      "Ask Noota agents that answer from your own meeting history, plus a task system and an MCP server for ChatGPT/Claude-style clients",
+      "EU hosting with two environments: standard (Google Cloud, Belgium/Netherlands) or sovereign (Scaleway, Paris, Enterprise)",
+      "Named model providers under a stated zero-retention arrangement, with no training on customer content on any plan",
+      "Calendar connection, CRM and work-tool sync on paid plans, plus API access and webhooks on Business"
+    ],
+    "faq": [
+      [
+        "What does the Noota free plan actually include?",
+        "Recording is capped at 300 minutes a month unless you connect a calendar with 'Join all meetings' enabled, in which case recording is unlimited and each summary is automatically shared with all participants. Free also includes a month of storage, the web, mobile and desktop apps, voice dictation, MCP and a limited email agent. The vendor confirmed this reading of the pricing block."
+      ],
+      [
+        "Does Noota send a bot into my meetings?",
+        "Not on the desktop path: the app captures the audio locally, which is the point of the 'bot-free' claim. A capture bot still exists and is used in the sovereign environment, and the meeting bot in the standard environment is run by Recall.ai in Europe. Whether the bot-free path works on your call stack is exactly what an untested review cannot tell you."
+      ],
+      [
+        "Where is meeting data processed?",
+        "In the EU, per the privacy page: Google Cloud in Belgium and the Netherlands with Vertex AI (EU) and Mistral models in the standard environment, or Scaleway in Paris with Mistral and open-weight models hosted in France on the sovereign one. The sovereign environment is Enterprise-only and has to be activated with sales."
+      ],
+      [
+        "Is Noota ISO 27001 and SOC 2 Type II certified?",
+        "That is what /security states, and it says the third-party audit report is available at trust.noota.io. We did not open the certificate or the report in this review, so treat it as the vendor's stated claim rather than a verified attestation."
+      ],
+      [
+        "How much does Noota cost?",
+        "Free is \u20ac0 with no card. Pro is \u20ac29 per user a month, or \u20ac19 a month billed annually. Business is \u20ac49, or \u20ac39 billed annually. Enterprise is quoted for 50+ seats. The Taalent recruitment module is an add-on at \u20ac139 per user a month, or \u20ac99 billed annually. Prices were read on the official pricing page on 2026-12-30 and no checkout was run."
+      ]
+    ],
+    "trial_checklist": "Install the desktop app and record one real call you would otherwise have to write up yourself, then read the transcript cold: check speaker labels, names, numbers and whether the summary leaves out the decision you actually made. Connect a calendar only after you have seen the 300-minute cap, because connecting it is what turns the free plan into unlimited recording and auto-shares every summary with all participants. Ask a question against your own meeting history to see whether the agent answers from the transcript or invents. Export a report and open the follow-up email draft to judge how much editing it needs. Decide about Pro only when 300 minutes or the one-month storage bites, and price the sovereign environment separately if your buyer requires EU-owned infrastructure.",
+    "hands_on_status": "not_tested",
+    "hands_on_priority": "medium",
+    "rating_rationale": "Job fit 4.3: the product covers the whole after-meeting job - transcript, summary, decisions, action items, follow-up email - and the bot-free desktop path solves a real objection that other notetakers have to explain away. Trust and transparency 4.6: the operator, registry number, registered office, governing law and forum are named; processors and their locations are listed per environment; retention is given as numbers; a no-training commitment is stated for every plan; a DPO address and a DPA are published. Cost 3.9: the free tier is real but conditional, per-seat pricing stacks across Pro, Business and the Taalent add-on, and the 1-day-to-3-year retention control is Enterprise-only. Proof 3.2: nothing was installed, recorded or purchased, no certificate or audit report was opened, and the ratings on the homepage are the vendor's own figures. Editorial 4.2 - the strongest documentation package in the meeting-assistant group, held below the leaders by having no hands-on evidence behind it."
   }
 ]
