@@ -621,6 +621,11 @@
       "date": "2026-12-29",
       "digest": "Free Studio $0; Single Blueprint Pack $14 one-time; Builder 5-Project Pack $39 one-time ($7.80/plan); Studio Pro $29/month. One-time packs do not auto-renew; Studio Pro cancel anytime; 30-day no-questions-asked refund covers one-time packs and the first Pro month. Checked 2026-12-29 PST.",
       "verified_against": "https://www.plumbdraft.com/pricing"
+    },
+    "plura-askplura": {
+      "date": "2026-12-29",
+      "digest": "Free $0 forever (3 AIs at once, 15 compares a day, 5 folders, 10 saved prompts, 30-day search); Pro $9/month, $59/year (about $5/month), $79 one-time lifetime for the first 100 licenses then $99; all payments non-refundable, Dodo Payments is merchant of record. Checked 2026-12-29 PST.",
+      "verified_against": "https://askplura.com/#pricing"
     }
   },
   "changes": [

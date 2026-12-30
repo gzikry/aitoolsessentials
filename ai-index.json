@@ -2,7 +2,7 @@
   "site": "AIToolsEssentials",
   "domain": "https://aitoolsessentials.com",
   "generated": "2026-12-29",
-  "tools_count": 149,
+  "tools_count": 150,
   "core_pages": [
     {
       "title": "Stack Builder",
@@ -1078,6 +1078,13 @@
       "category": "Creative",
       "price": "Free Studio $0 (drafting and 2 AI sketch imports; watermarked PDF preview); Single Blueprint Pack $14 one-time; Builder 5-Project Pack $39 one-time ($7.80/plan); Studio Pro $29/month. 30-day no-questions-asked refund. Checked 2026-12-29.",
       "url": "https://aitoolsessentials.com/tools/plumbdraft/"
+    },
+    {
+      "name": "Plura (askplura.com)",
+      "slug": "plura-askplura",
+      "category": "General AI Assistant",
+      "price": "Free $0 forever (3 AIs at once, 15 compares a day, 5 folders, 10 saved prompts, 30-day chat search); Pro $9/month, $59/year (about $5/month), or $79 one-time lifetime for the first 100 licenses, then $99. All payments non-refundable. Checked 2026-12-29.",
+      "url": "https://aitoolsessentials.com/tools/plura-askplura/"
     }
   ],
   "editorial_note": "AIToolsEssentials separates editorial scoring from affiliate and sponsor relationships."

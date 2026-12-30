@@ -1346,6 +1346,15 @@
       "public_href": "/go/plumbdraft/",
       "partner": false
     },
+    "plura-askplura": {
+      "name": "Plura (askplura.com)",
+      "slug": "plura-askplura",
+      "official": "https://askplura.com/",
+      "destination": "https://askplura.com/?utm_source=aitoolsessentials&utm_medium=calculator&utm_campaign=keep_test_cut",
+      "affiliate_url": "",
+      "public_href": "/go/plura-askplura/",
+      "partner": false
+    },
     "windsurf": {
       "name": "Windsurf",
       "slug": "windsurf",
